@@ -1,0 +1,10 @@
+traffic: 300,000 views a day, 3.47/s (envelope 3/s), peak 34.7/s reads + 2.9/s writes; read:write 12:1
+storage estimate: 96 B a booking, 2.4 MB a day, 0.88 GB a year
+storage measured: 186 B a booking (table 80 + indexes 106); 1.70 GB a year
+answer size: estimate 200 B, measured 980 B; bandwidth at peak 34.0 KB/s
+attachments: 2,500 files a day, 5.0 GB a day, 1.82 TB a year, 2,083x the bookings; upload peak 579 KB/s
+servers: 37.6/s at the peak / 1,462/s per copy -> 1 copy; 3 for failure
+chat: 400,000,000 messages a day, 4,630/s (envelope 4,000), peak 13,889/s, 40 GB a day, 14.6 TB a year
+physics: 8,773 km each way, fastest round trip 88 ms (Dean's table: 150 ms)
+ladder: lock 70 ns, compress 6 us, container 49 us, memory1mb 52 us, ssdRandom4k 132 us, fsync4k 199 us, postgres 227 us, ssdSeq1mb 543 us, http 1.4 ms
+vs 2009: disk seek 10 ms / SSD random 4 KB 132 us = 76x faster; 1 MB from disk 20 ms / from SSD 543 us = 37x

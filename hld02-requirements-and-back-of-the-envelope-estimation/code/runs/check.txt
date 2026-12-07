@@ -1,0 +1,8 @@
+one booking        estimate 96 B   measured 186 B   (1.9x)
+bookings a year    estimate 0.9 GB   measured 1.7 GB
+one read's answer  estimate 200 B   measured 980 B   (4.9x)
+bandwidth at peak  estimate 6.9 KB/s   measured 34.0 KB/s
+latency budget     200 ms (assume)
+  our request      1.4 ms = 0.7% of it
+  ocean, floor     88 ms = 44% of it; two of them 88%
+  ocean, Dean      150 ms = 75% of it

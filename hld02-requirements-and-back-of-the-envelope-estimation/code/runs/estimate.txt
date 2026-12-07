@@ -1,0 +1,31 @@
+TRAFFIC
+  views a day        50,000 people x 6 views = 300,000
+  bookings a day     50,000 people x 0.5 bookings = 25,000
+  read : write       300,000 : 25,000 = 12 : 1
+  reads per second   300,000 / 86,400 s = 3.47   (envelope: / 100,000 = 3)
+  writes per second  25,000 / 86,400 s = 0.29   (envelope: 0.25)
+  at the peak (x10)   reads 34.7 / s, writes 2.9 / s
+STORAGE
+  one booking        8 + 8 + 8 + 8 + 16 = 48 B, x2 for overhead = 96 B
+  a day              25,000 x 96 B = 2.4 MB
+  a year             x 365 = 876.0 MB
+BANDWIDTH
+  at the peak        34.7 reads / s x 200 B = 6.9 KB / s
+SERVERS
+  for the load       37.6 requests / s / 1,462 per copy -> 1 copy
+  for failure        3 copies (HLD01)
+CHANGE REQUEST: attachments
+  files a day        25,000 x 10% = 2,500
+  a day              2,500 x 2.0 MB = 5.0 GB
+  a year             x 365 = 1.8 TB
+  vs the bookings    5.0 GB / 2.4 MB = 2,083 x
+  upload bandwidth   5.0 GB / 86,400 s = 57.9 KB / s, x10 at the peak = 578.7 KB / s
+INTERVIEW CORNER: a chat app
+  messages a day     10,000,000 users x 40 = 400,000,000
+  per second         / 86,400 s = 4,630   (envelope: / 100,000 = 4,000)
+  at the peak (x3)    13,889 / s   (envelope: 12,000)
+  storage            400,000,000 x 100 B = 40.0 GB a day, 14.6 TB a year
+PHYSICS: San Francisco -> Amsterdam -> San Francisco
+  distance           8,773 km each way (great circle)
+  light in fiber     about 2/3 of 299,792 km/s = 200,000 km/s (assume)
+  fastest round trip 2 x 8,773 km / 200,000 km/s = 88 ms

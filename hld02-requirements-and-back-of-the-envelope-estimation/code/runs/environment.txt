@@ -1,0 +1,6 @@
+Docker engine 29.8.2
+Docker VM: 24 CPUs, 16619585536 bytes of memory
+Host CPU: 13th Gen Intel(R) Core(TM) i7-13700HX
+Python 3.14.10
+6.18.33.2-microsoft-standard-WSL2
+/dev/sdd       ext4 1055762868 27294840 974764556   3% /disk

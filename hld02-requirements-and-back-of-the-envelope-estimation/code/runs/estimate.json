@@ -1,0 +1,73 @@
+{
+ "assume": {
+  "people": 50000,
+  "viewsPerPerson": 6,
+  "bookingsPerPerson": 0.5,
+  "peakFactor": 10,
+  "fieldBytes": {
+   "id": 8,
+   "room": 8,
+   "start": 8,
+   "end": 8,
+   "booked by": 16
+  },
+  "overhead": 2,
+  "responseBytes": 200,
+  "attachShare": 0.1,
+  "attachBytes": 2000000
+ },
+ "measuredInHld01": {
+  "oneCopyPerS": 1462
+ },
+ "traffic": {
+  "viewsPerDay": 300000,
+  "bookingsPerDay": 25000.0,
+  "readWriteRatio": 12.0,
+  "readsAvgPerS": 3.4722222222222223,
+  "readsAvgEnvelope": 3.0,
+  "writesAvgPerS": 0.28935185185185186,
+  "writesAvgEnvelope": 0.25,
+  "readsPeakPerS": 34.72222222222222,
+  "writesPeakPerS": 2.8935185185185186
+ },
+ "storage": {
+  "rawBytes": 48,
+  "rowBytes": 96,
+  "perDay": 2400000.0,
+  "perYear": 876000000.0
+ },
+ "bandwidth": {
+  "peakBytesPerS": 6944.444444444444
+ },
+ "servers": {
+  "copiesForLoad": 1,
+  "copiesForFailure": 3
+ },
+ "attachments": {
+  "filesPerDay": 2500.0,
+  "perDay": 5000000000.0,
+  "perYear": 1825000000000.0,
+  "timesBookings": 2083.3333333333335,
+  "avgBytesPerS": 57870.37037037037,
+  "peakBytesPerS": 578703.7037037037
+ },
+ "chat": {
+  "users": 10000000,
+  "messagesEach": 40,
+  "messageBytes": 100,
+  "peakFactor": 3,
+  "messagesPerDay": 400000000,
+  "avgPerS": 4629.62962962963,
+  "avgEnvelope": 4000.0,
+  "peakPerS": 13888.888888888889,
+  "peakEnvelope": 12000.0,
+  "perDay": 40000000000,
+  "perYear": 14600000000000
+ },
+ "physics": {
+  "km": 8773.485143469245,
+  "cKmPerS": 299792.458,
+  "fiberKmPerS": 200000,
+  "roundTripMs": 87.73485143469244
+ }
+}

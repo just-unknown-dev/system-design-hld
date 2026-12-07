@@ -1,0 +1,60 @@
+{
+ "rungs": {
+  "lock": {
+   "n": 2000000,
+   "medianNs": 70.002,
+   "p99Ns": 207.34
+  },
+  "compress": {
+   "n": 5000,
+   "medianNs": 6239.0,
+   "p99Ns": 30817.0
+  },
+  "memory1mb": {
+   "n": 2000,
+   "medianNs": 51781.0,
+   "p99Ns": 107846.0
+  },
+  "container": {
+   "n": 5000,
+   "medianNs": 48656.0,
+   "p99Ns": 193301.0
+  },
+  "postgres": {
+   "n": 3000,
+   "medianNs": 227494.0,
+   "p99Ns": 613767.0
+  },
+  "http": {
+   "n": 2000,
+   "medianNs": 1421335.0,
+   "p99Ns": 2121278.0
+  },
+  "ssdRandom4k": {
+   "n": 3000,
+   "medianNs": 131785.0,
+   "p99Ns": 322137.0
+  },
+  "ssdSeq1mb": {
+   "n": 500,
+   "medianNs": 543121.0,
+   "p99Ns": 1234250.0
+  },
+  "fsync4k": {
+   "n": 500,
+   "medianNs": 198924.0,
+   "p99Ns": 1183643.0
+  }
+ },
+ "labels": {
+  "lock": "lock + unlock a mutex (Python)",
+  "compress": "compress 1 KB (zlib)",
+  "memory1mb": "copy 1 MB in memory",
+  "container": "round trip to another container",
+  "postgres": "Postgres query by primary key",
+  "http": "HTTP request through the load balancer",
+  "ssdRandom4k": "read 4 KB at a random spot on the SSD",
+  "ssdSeq1mb": "read 1 MB in a row from the SSD",
+  "fsync4k": "write 4 KB and fsync it"
+ }
+}

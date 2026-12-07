@@ -1,0 +1,7 @@
+100,000 bookings in 100 rooms (PostgreSQL 16.8)
+  one row's data      65 B on average
+  the table           7,995,392 B = 80 B per booking
+  index bookings_pkey            2,260,992 B = 23 B per booking
+  index bookings_room_name_during_excl 8,290,304 B = 83 B per booking
+  all indexes         10,551,296 B = 106 B per booking
+  total               18,587,648 B = 186 B per booking

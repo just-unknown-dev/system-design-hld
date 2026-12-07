@@ -1,0 +1,29 @@
+# HLD02: HLD01's booking system (included as it is, same pinned images), plus what the measurements need:
+#   echo   a tiny TCP echo server, the far end of the "round trip to another container" rung
+#   bench  runs the measurement scripts in bench/ (HLD01's app image: Python 3.14.10 + psycopg 3.3.8)
+#   disk   a Docker volume on the VM's own disk, for the SSD rungs (O_DIRECT needs a real filesystem)
+name: hld02
+
+include:
+  - ../../hld01-what-is-high-level-design/code/compose.yaml
+
+services:
+  echo:
+    image: hld01-app
+    command: ["python", "/bench/echo_server.py"]
+    volumes:
+      - ./bench:/bench:ro
+
+  bench:
+    image: hld01-app
+    profiles: ["bench"]
+    working_dir: /bench
+    environment:
+      DATABASE_URL: postgresql://postgres:hld01-local-only@db/booking
+    volumes:
+      - ./bench:/bench:ro
+      - ./runs:/runs
+      - disk:/disk
+
+volumes:
+  disk: {}

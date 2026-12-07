@@ -1,0 +1,13 @@
+{
+ "rows": 100000,
+ "rooms": 100,
+ "tableBytes": 7995392,
+ "indexBytes": 10551296,
+ "totalBytes": 18587648,
+ "avgRowDataBytes": 64.98997,
+ "indexes": {
+  "bookings_pkey": 2260992,
+  "bookings_room_name_during_excl": 8290304
+ },
+ "postgres": "16.8"
+}
