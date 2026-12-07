@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /app
+collecting ... collected 11 items
+
+lld01/test_booking.py::test_overlapping_slots_clash PASSED               [  9%]
+lld01/test_booking.py::test_back_to_back_slots_do_not_clash PASSED       [ 18%]
+lld01/test_booking.py::test_a_slot_must_end_after_it_starts PASSED       [ 27%]
+lld01/test_booking.py::test_double_booking_is_refused PASSED             [ 36%]
+lld01/test_booking.py::test_back_to_back_bookings_are_allowed PASSED     [ 45%]
+lld01/test_booking.py::test_only_the_booker_can_cancel PASSED            [ 54%]
+lld01/test_booking.py::test_free_rooms_checks_seats_and_clashes PASSED   [ 63%]
+lld01/test_schema.py::test_the_clash_query_finds_an_overlap PASSED       [ 72%]
+lld01/test_schema.py::test_back_to_back_is_not_a_clash_in_sql_either PASSED [ 81%]
+lld01/test_schema.py::test_the_database_rejects_a_backwards_booking PASSED [ 90%]
+lld01/test_schema.py::test_the_database_rejects_an_unknown_room PASSED   [100%]
+
+============================== 11 passed in 0.05s ==============================

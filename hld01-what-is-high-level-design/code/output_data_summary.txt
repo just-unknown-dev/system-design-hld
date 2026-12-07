@@ -1,0 +1,9 @@
+peak (35/s, one copy): median 1.36 ms, p99 3.46 ms, failed 0 of 2100
+flat out, one copy: 1462/s (42x the 35/s peak), p99 208 ms, failed 0 of 43900
+flat out, three copies: 3335/s (2.28x one copy), p99 187 ms, failed 0 of 100205
+outage, one copy: killed at 12.22 s, started at 27.81 s; failed 1572 of 3949
+outage, three copies: killed at 12.13 s, started at 28.04 s; failed 0 of 4001, slow (over 500 ms) 32
+cold open memory-1: ['100 pairs of overlapping bookings: 0 double booked', 'both requests reached the same copy in 100 of 100 pairs']
+cold open memory-3: ['100 pairs of overlapping bookings: 91 double booked', 'both requests reached the same copy in 9 of 100 pairs']
+cold open postgres-3: ['100 pairs of overlapping bookings: 0 double booked', 'both requests reached the same copy in 9 of 100 pairs']
+tests: LLD01 11 passed in 0.05s; shared 4 passed in 0.41s

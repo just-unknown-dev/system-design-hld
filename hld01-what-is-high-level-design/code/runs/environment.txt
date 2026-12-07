@@ -1,0 +1,14 @@
+Docker engine 29.8.2
+Docker VM: 24 CPUs, 8176463872 bytes of memory
+Host CPU: 13th Gen Intel(R) Core(TM) i7-13700HX
+Python 3.14.10
+
+postgres (PostgreSQL) 16.8
+k6 v2.3.0 (commit/e088784614, go1.27.1, linux/amd64)
+iniconfig==2.3.1
+packaging==26.3
+pluggy==1.7.0
+psycopg==3.3.8
+psycopg-binary==3.3.8
+Pygments==2.21.0
+pytest==9.2.0

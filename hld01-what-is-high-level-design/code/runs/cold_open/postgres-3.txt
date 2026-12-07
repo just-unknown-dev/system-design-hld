@@ -1,0 +1,2 @@
+201  served by app-1  {"id": 1, "room": "4B", "person": "Ana"}
+409  served by app-2  {"error": "4B is already booked"}

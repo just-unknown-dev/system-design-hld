@@ -1,0 +1,61 @@
+# HLD01: the booking system, zoomed out. Every image is pinned to the exact build used for the video.
+#   One copy:     COPIES=1 STORE=postgres docker compose up -d db app-1 lb
+#   Three copies: COPIES=3 STORE=postgres docker compose up -d db app-1 app-2 app-3 lb
+#   STORE=memory runs LLD01's service as it is (bookings in each copy's memory).
+name: hld01
+
+x-app: &app
+  build: ./app
+  image: hld01-app
+  environment:
+    STORE: ${STORE:-memory}
+    DATABASE_URL: postgresql://postgres:hld01-local-only@db/booking
+  depends_on:
+    db:
+      condition: service_healthy
+
+services:
+  db:
+    # PostgreSQL 16.8
+    image: postgres:16.8-alpine@sha256:3b057e1c2c6dfee60a30950096f3fab33be141dbb0fdd7af3d477083de94166c
+    environment:
+      POSTGRES_PASSWORD: hld01-local-only
+      POSTGRES_DB: booking
+    volumes:
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    tmpfs:
+      - /var/lib/postgresql/data   # a fresh, empty database every time it starts
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "booking"]
+      interval: 1s
+      retries: 30
+
+  # Three copies of the same booking service, one name each.
+  app-1: {<<: *app, hostname: app-1}
+  app-2: {<<: *app, hostname: app-2}
+  app-3: {<<: *app, hostname: app-3}
+
+  lb:
+    # nginx 1.31.8, round robin over the copies listed in lb/nginx-<COPIES>.conf
+    image: nginx:alpine@sha256:785835ea65db4bba6f021acc0f3be91b0fef76a53fe41f8588c6698d2aed0606
+    volumes:
+      - ./lb/nginx-${COPIES:-3}.conf:/etc/nginx/nginx.conf:ro
+    ports:
+      - "18080:80"
+
+  tools:
+    # The same image, for one-off scripts (cold_open.py, the tests): docker compose run --rm tools ...
+    image: hld01-app
+    profiles: ["tools"]
+    environment:
+      STORE: postgres
+      DATABASE_URL: postgresql://postgres:hld01-local-only@db/booking
+
+  k6:
+    # k6 2.3.0, the load generator (only runs when asked: docker compose run --rm k6 ...)
+    image: grafana/k6@sha256:3e4186aea62e11a45560bfc51e19eeafe82fc07ce069c78aff44b7ff893d9a5e
+    profiles: ["load"]
+    volumes:
+      - ./load:/load:ro
+      - ./runs:/runs
+    working_dir: /load

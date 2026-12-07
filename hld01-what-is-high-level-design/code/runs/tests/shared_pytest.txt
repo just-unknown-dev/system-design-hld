@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /app
+collecting ... collected 4 items
+
+test_shared.py::test_double_booking_is_refused_across_copies PASSED      [ 25%]
+test_shared.py::test_back_to_back_bookings_are_allowed PASSED            [ 50%]
+test_shared.py::test_free_rooms_sees_bookings_from_every_copy PASSED     [ 75%]
+test_shared.py::test_thirty_requests_at_once_one_booking PASSED          [100%]
+
+============================== 4 passed in 0.41s ===============================

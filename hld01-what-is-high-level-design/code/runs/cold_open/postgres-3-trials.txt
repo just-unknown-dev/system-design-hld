@@ -1,0 +1,2 @@
+100 pairs of overlapping bookings: 0 double booked
+both requests reached the same copy in 9 of 100 pairs
