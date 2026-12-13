@@ -1,0 +1,26 @@
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    logged_out.....................: 95     2.108227/s
+    served.........................: 13115  291.046328/s
+
+    HTTP
+    http_req_duration..............: avg=5.6ms    min=302.7µs  med=1.27ms   p(95)=3.06ms   p(99)=5.52ms   max=1s     
+      { expected_response:true }...: avg=1.6ms    min=302.7µs  med=1.26ms   p(95)=2.98ms   p(99)=4.65ms   max=68.02ms
+    http_req_failed................: 0.71%  95 out of 13270
+    http_reqs......................: 13270  294.486067/s
+
+    EXECUTION
+    iteration_duration.............: avg=206.11ms min=200.37ms med=201.68ms p(95)=203.43ms p(99)=206.57ms max=1.2s   
+    iterations.....................: 13115  291.046328/s
+    vus............................: 60     min=60          max=60
+    vus_max........................: 60     min=60          max=60
+
+    NETWORK
+    data_received..................: 3.4 MB 75 kB/s
+    data_sent......................: 1.8 MB 41 kB/s
+
+
+

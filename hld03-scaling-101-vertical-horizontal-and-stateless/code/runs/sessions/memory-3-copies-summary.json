@@ -1,0 +1,21 @@
+{
+  "setup": {
+    "SESSIONS": "memory",
+    "LB": "rr-3",
+    "APP_CPUS": "1",
+    "copies": 3
+  },
+  "pages": 8940,
+  "ok": 3010,
+  "logged_out": 5930,
+  "failed": 0,
+  "users": 60,
+  "users_logged_out": 60,
+  "logins": 5990,
+  "served_by": {
+    "app-1": 2987,
+    "app-2": 2944,
+    "app-3": 3009
+  },
+  "redis_sessions": 0
+}

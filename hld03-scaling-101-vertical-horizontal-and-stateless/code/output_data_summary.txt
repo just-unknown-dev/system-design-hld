@@ -1,0 +1,36 @@
+HLD03 numbers (from runs/):
+
+scale up, 1 copy, 1 CPU: 978.5 / s (med 45.046 ms, p99 307.001 ms), failed 0
+scale up, 1 copy, 2 CPU: 1,397.8 / s (med 40.898 ms, p99 214.389 ms), failed 0
+scale up, 1 copy, 4 CPU: 1,427.6 / s (med 40.979 ms, p99 206.159 ms), failed 0
+scale up, 1 copy, 8 CPU: 1,383.7 / s (med 41.686 ms, p99 214.028 ms), failed 0
+scale out, 1 copies x 1 CPU: 1,129.4 / s (med 39.979 ms, p99 259.684 ms), failed 0
+scale out, 2 copies x 1 CPU: 1,922.0 / s (med 5.159 ms, p99 266.149 ms), failed 0
+scale out, 3 copies x 1 CPU: 2,477.2 / s (med 1.351 ms, p99 264.636 ms), failed 0
+scale out, 4 copies x 1 CPU: 2,827.4 / s (med 1.505 ms, p99 276.104 ms), failed 0
+
+memory-1-copy: 0 of 8,940 pages logged out (0.0 %), 0 of 60 users; failed 0; logins 60; served {'app-1': 100.0}; redis sessions 0; events []
+memory-add-copy: 3,043 of 11,907 pages logged out (25.6 %), 60 of 60 users; failed 0; logins 3,103; served {'app-1': 70.4, 'app-2': 29.6}; redis sessions 0; events [(18.22, 'app-2 added')]
+   before: {'pages': 5100, 'loggedOut': 0, 'loggedOutPct': 0.0, 'servedPct': {'app-1': 100.0, 'app-2': 0.0}}
+   after:  {'from': 19, 'pages': 6507, 'loggedOut': 2934, 'loggedOutPct': 45.1, 'servedPct': {'app-1': 47.6, 'app-2': 52.4}}
+memory-2-copies: 4,044 of 8,940 pages logged out (45.2 %), 60 of 60 users; failed 0; logins 4,104; served {'app-1': 49.6, 'app-2': 50.4}; redis sessions 0; events []
+memory-3-copies: 5,930 of 8,940 pages logged out (66.3 %), 60 of 60 users; failed 0; logins 5,990; served {'app-1': 33.4, 'app-2': 32.9, 'app-3': 33.7}; redis sessions 0; events []
+sticky-3-copies: 0 of 8,940 pages logged out (0.0 %), 0 of 60 users; failed 0; logins 60; served {'app-1': 33.3, 'app-2': 35.0, 'app-3': 31.7}; redis sessions 0; events []
+sticky-kill: 21 of 13,279 pages logged out (0.2 %), 21 of 60 users; failed 0; logins 81; served {'app-1': 46.0, 'app-2': 12.8, 'app-3': 41.2}; redis sessions 0; events [(16.56, 'app-2 killed'), (31.52, 'app-2 started')]
+sticky-deploy: 95 of 13,115 pages logged out (0.7 %), 60 of 60 users; failed 0; logins 155; served {'app-1': 32.6, 'app-2': 32.9, 'app-3': 34.4}; redis sessions 0; events [(13.02, 'app-1 restarted'), (23.04, 'app-2 restarted'), (33.06, 'app-3 restarted')]
+sticky-add-copy: 0 of 13,380 pages logged out (0.0 %), 0 of 60 users; failed 0; logins 60; served {'app-1': 31.7, 'app-2': 35.0, 'app-3': 33.3, 'app-4': 0.0}; redis sessions 0; events [(17.45, 'app-4 added')]
+   before: {'pages': 4980, 'loggedOut': 0, 'loggedOutPct': 0.0, 'servedPct': {'app-1': 31.7, 'app-2': 35.0, 'app-3': 33.3, 'app-4': 0.0}}
+   after:  {'from': 18, 'pages': 8100, 'loggedOut': 0, 'loggedOutPct': 0.0, 'servedPct': {'app-1': 31.7, 'app-2': 35.0, 'app-3': 33.3, 'app-4': 0.0}}
+redis-add-copy: 0 of 11,880 pages logged out (0.0 %), 0 of 60 users; failed 0; logins 60; served {'app-1': 72.6, 'app-2': 27.4}; redis sessions 60; events [(18.05, 'app-2 added')]
+   before: {'pages': 5340, 'loggedOut': 0, 'loggedOutPct': 0.0, 'servedPct': {'app-1': 100.0, 'app-2': 0.0}}
+   after:  {'from': 19, 'pages': 6240, 'loggedOut': 0, 'loggedOutPct': 0.0, 'servedPct': {'app-1': 50.0, 'app-2': 50.0}}
+redis-3-copies: 0 of 8,940 pages logged out (0.0 %), 0 of 60 users; failed 0; logins 60; served {'app-1': 33.3, 'app-2': 33.3, 'app-3': 33.3}; redis sessions 60; events []
+redis-kill: 0 of 13,080 pages logged out (0.0 %), 0 of 60 users; failed 0; logins 60; served {'app-1': 40.9, 'app-2': 18.2, 'app-3': 40.9}; redis sessions 60; events [(17.23, 'app-2 killed'), (32.14, 'app-2 started')]
+redis-deploy: 0 of 13,080 pages logged out (0.0 %), 0 of 60 users; failed 0; logins 60; served {'app-1': 33.4, 'app-2': 33.3, 'app-3': 33.3}; redis sessions 60; events [(13.39, 'app-1 restarted'), (23.48, 'app-2 restarted'), (33.35, 'app-3 restarted')]
+redis-add-4th: 0 of 13,380 pages logged out (0.0 %), 0 of 60 users; failed 0; logins 60; served {'app-1': 28.4, 'app-2': 28.4, 'app-3': 28.3, 'app-4': 14.9}; redis sessions 60; events [(18.73, 'app-4 added')]
+   before: {'pages': 5145, 'loggedOut': 0, 'loggedOutPct': 0.0, 'servedPct': {'app-1': 33.3, 'app-2': 33.4, 'app-3': 33.3, 'app-4': 0.0}}
+   after:  {'from': 19, 'pages': 7951, 'loggedOut': 0, 'loggedOutPct': 0.0, 'servedPct': {'app-1': 25.0, 'app-2': 25.0, 'app-3': 25.0, 'app-4': 25.0}}
+
+cost, logins in memory: med 0.687 ms, p95 1.085 ms, p99 1.319 ms, 300.7 / s
+cost, logins in redis: med 0.861 ms, p95 1.33 ms, p99 1.619 ms, 300.7 / s
+HLD01 outage: {'1-copy': {'requests': 3949, 'failed': 1572}, '3-copies': {'requests': 4001, 'failed': 0}}; HLD01 one copy flat out 1461.8 / s

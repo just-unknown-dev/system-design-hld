@@ -1,0 +1,21 @@
+{
+  "setup": {
+    "SESSIONS": "redis",
+    "LB": "rr-3",
+    "APP_CPUS": "1",
+    "copies": 3
+  },
+  "pages": 13080,
+  "ok": 13080,
+  "logged_out": 0,
+  "failed": 0,
+  "users": 60,
+  "users_logged_out": 0,
+  "logins": 60,
+  "served_by": {
+    "app-1": 5350,
+    "app-2": 2377,
+    "app-3": 5353
+  },
+  "redis_sessions": 60
+}

@@ -1,0 +1,75 @@
+# HLD03: HLD01's booking service with logins, scaled up (more CPUs for one copy) and out (more copies).
+#   SESSIONS=memory|redis  where each copy keeps logins (app/sessions.py)
+#   LB=rr-1 … rr-4, sticky-3, sticky-4   the load balancer's config (lb/<LB>.conf)
+#   APP_CPUS=1   the CPUs each copy may use (Docker's limit: a smaller or bigger machine)
+#   Example: SESSIONS=redis LB=rr-3 docker compose up -d db redis app-1 app-2 app-3 lb
+# Every image is pinned to the exact build used for the video. Keep the episode folders side by side:
+# the booking service and the database schema come from HLD01's folder.
+name: hld03
+
+x-app: &app
+  build: ./app
+  image: hld03-app
+  cpus: ${APP_CPUS:-1}
+  environment:
+    STORE: postgres
+    DATABASE_URL: postgresql://postgres:hld03-local-only@db/booking
+    SESSIONS: ${SESSIONS:-memory}
+    REDIS_URL: redis://redis:6379/0
+  depends_on:
+    db:
+      condition: service_healthy
+
+services:
+  base:
+    # HLD01's booking service image (hld01-app), which ours builds on: docker compose build base
+    build: ../../hld01-what-is-high-level-design/code/app
+    image: hld01-app
+    profiles: ["build"]
+
+  db:
+    # PostgreSQL 16.8, HLD01's schema (rooms and bookings)
+    image: postgres:16.8-alpine@sha256:3b057e1c2c6dfee60a30950096f3fab33be141dbb0fdd7af3d477083de94166c
+    environment:
+      POSTGRES_PASSWORD: hld03-local-only
+      POSTGRES_DB: booking
+    volumes:
+      - ../../hld01-what-is-high-level-design/code/db/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    tmpfs:
+      - /var/lib/postgresql/data   # a fresh, empty database every time it starts
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "booking"]
+      interval: 1s
+      retries: 30
+
+  redis:
+    # Redis 8.12.2, the shared session store (in memory only: nothing saved to disk)
+    image: redis:alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+
+  # Up to four copies of the same service, one name each.
+  app-1: {<<: *app, hostname: app-1}
+  app-2: {<<: *app, hostname: app-2}
+  app-3: {<<: *app, hostname: app-3}
+  app-4: {<<: *app, hostname: app-4}
+
+  lb:
+    # nginx 1.31.8 with lb/<LB>.conf. Switch it live:
+    #   docker compose exec lb sh -c "cp /etc/nginx/lb/rr-4.conf /etc/nginx/nginx.conf && nginx -s reload"
+    image: nginx:alpine@sha256:785835ea65db4bba6f021acc0f3be91b0fef76a53fe41f8588c6698d2aed0606
+    environment:
+      LB: ${LB:-rr-3}
+    volumes:
+      - ./lb:/etc/nginx/lb:ro
+    command: ["sh", "-c", "cp /etc/nginx/lb/$$LB.conf /etc/nginx/nginx.conf && exec nginx -g 'daemon off;'"]
+    ports:
+      - "18083:80"
+
+  k6:
+    # k6 2.3.0, the load generator (only runs when asked: docker compose run --rm k6 ...)
+    image: grafana/k6@sha256:3e4186aea62e11a45560bfc51e19eeafe82fc07ce069c78aff44b7ff893d9a5e
+    profiles: ["load"]
+    volumes:
+      - ./load:/load:ro
+      - ./runs:/runs
+    working_dir: /load

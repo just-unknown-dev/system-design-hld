@@ -1,0 +1,3 @@
+1797151268.394 app-1 restarted
+1797151278.478 app-2 restarted
+1797151288.346 app-3 restarted
