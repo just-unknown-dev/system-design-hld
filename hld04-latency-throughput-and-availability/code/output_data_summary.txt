@@ -1,0 +1,59 @@
+HLD04 numbers (from runs/):
+
+closed, 1 users: 75.0 / s, avg 13.06 ms (med 13.01, p99 16.7), in the system = 75.0 x 13.06 ms = 0.98
+closed, 2 users: 77.06 / s, avg 25.7 ms (med 25.64, p99 32.25), in the system = 77.06 x 25.7 ms = 1.98
+closed, 4 users: 76.95 / s, avg 51.68 ms (med 51.95, p99 63.25), in the system = 76.95 x 51.68 ms = 3.98
+closed, 8 users: 76.19 / s, avg 104.52 ms (med 105.15, p99 126.88), in the system = 76.19 x 104.52 ms = 7.96
+closed, 16 users: 77.38 / s, avg 205.67 ms (med 203.17, p99 247.71), in the system = 77.38 x 205.67 ms = 15.91
+closed, 32 users: 74.76 / s, avg 423.37 ms (med 429.53, p99 490.43), in the system = 74.76 x 423.37 ms = 31.65
+
+open 10/s (60 s, round 1): 601 requests, 9.93 / s, busy 15.2 %, avg 16.61 med 15.64 p95 25.88 p99 32.55 p99.9 44.15 max 44.59 ms; failed 0; over {'50': 0, '100': 0, '200': 0, '500': 0, '1000': 0}
+    round 1: busy 15.2 %, 9.93 / s, med 15.64 p99 32.55 max 44.59 ms
+    round 2: busy 19.0 %, 9.8 / s, med 18.69 p99 81.81 max 160.95 ms
+    round 3: busy 17.8 %, 9.87 / s, med 18.37 p99 45.23 max 52.87 ms
+open 20/s (60 s, round 1): 1200 requests, 19.77 / s, busy 30.3 %, avg 18.52 med 15.79 p95 30.93 p99 42.18 p99.9 61.19 max 64.78 ms; failed 0; over {'50': 7, '100': 0, '200': 0, '500': 0, '1000': 0}
+    round 1: busy 30.3 %, 19.77 / s, med 15.79 p99 42.18 max 64.78 ms
+    round 2: busy 42.8 %, 19.28 / s, med 19.77 p99 1619.96 max 1809.57 ms
+    round 3: busy 37.7 %, 19.39 / s, med 20.56 p99 66.42 max 114.15 ms
+open 30/s (60 s, round 1): 1800 requests, 29.23 / s, busy 45.1 %, avg 22.34 med 16.38 p95 46.39 p99 63.47 p99.9 81.37 max 83.74 ms; failed 0; over {'50': 64, '100': 0, '200': 0, '500': 0, '1000': 0}
+    round 1: busy 45.1 %, 29.23 / s, med 16.38 p99 63.47 max 83.74 ms
+    round 2: busy 55.7 %, 28.87 / s, med 23.01 p99 306.51 max 381.38 ms
+    round 3: busy 52.0 %, 29.1 / s, med 21.45 p99 105.29 max 164.08 ms
+open 40/s (60 s, round 1): 2401 requests, 37.88 / s, busy 57.3 %, avg 25.66 med 20.17 p95 53.08 p99 73.64 p99.9 96.96 max 109.86 ms; failed 0; over {'50': 161, '100': 1, '200': 0, '500': 0, '1000': 0}
+    round 1: busy 57.3 %, 37.88 / s, med 20.17 p99 73.64 max 109.86 ms
+    round 2: busy 75.4 %, 38.69 / s, med 40.29 p99 812.74 max 939.72 ms
+    round 3: busy 64.2 %, 39.37 / s, med 24.69 p99 86.4 max 131.79 ms
+open 50/s (60 s, round 1): 3000 requests, 47.98 / s, busy 72.8 %, avg 32.0 med 27.41 p95 67.81 p99 94.49 p99.9 122.93 max 135.06 ms; failed 0; over {'50': 452, '100': 21, '200': 0, '500': 0, '1000': 0}
+    round 1: busy 72.8 %, 47.98 / s, med 27.41 p99 94.49 max 135.06 ms
+    round 2: busy 81.0 %, 48.99 / s, med 39.98 p99 180.36 max 226.68 ms
+    round 3: busy 77.5 %, 48.6 / s, med 33.46 p99 142.66 max 210.58 ms
+open 55/s (60 s, round 1): 3301 requests, 53.81 / s, busy 84.4 %, avg 52.09 med 41.85 p95 125.19 p99 173.42 p99.9 200.92 max 205.75 ms; failed 0; over {'50': 1349, '100': 371, '200': 4, '500': 0, '1000': 0}
+    round 1: busy 84.4 %, 53.81 / s, med 41.85 p99 173.42 max 205.75 ms
+    round 2: busy 98.4 %, 52.13 / s, med 2090.29 p99 3600.02 max 3655.96 ms
+    round 3: busy 87.2 %, 52.21 / s, med 70.15 p99 379.28 max 494.47 ms
+open 60/s (60 s, round 1): 3600 requests, 57.5 / s, busy 91.6 %, avg 128.1 med 104.88 p95 317.18 p99 405.39 p99.9 472.92 max 509.8 ms; failed 0; over {'50': 2798, '100': 1868, '200': 770, '500': 2, '1000': 0}
+    round 1: busy 91.6 %, 57.5 / s, med 104.88 p99 405.39 max 509.8 ms
+    round 2: busy 99.4 %, 37.72 / s, med 14686.77 p99 26507.62 max 26559.26 ms
+    round 3: busy 99.1 %, 53.35 / s, med 2756.95 p99 6909.15 max 6978.61 ms
+open 65/s (60 s, round 1): 3901 requests, 54.88 / s, busy 99.1 %, avg 4930.25 med 4815.8 p95 10176.43 p99 10498.42 p99.9 10633.0 max 10638.47 ms; failed 0; over {'50': 3872, '100': 3810, '200': 3686, '500': 3283, '1000': 3154}
+    round 1: busy 99.1 %, 54.88 / s, med 4815.8 p99 10498.42 max 10638.47 ms
+    round 2: busy 99.4 %, 52.22 / s, med 8798.62 p99 12442.03 max 12721.23 ms
+    round 3: busy 99.5 %, 54.1 / s, med 7324.04 p99 11228.48 max 11264.03 ms
+open 70/s (60 s, round 1): 4034 requests, 53.58 / s, busy 99.2 %, avg 7488.69 med 6237.44 p95 14641.91 p99 14844.14 p99.9 14895.63 max 14902.71 ms; failed 0; over {'50': 4007, '100': 3970, '200': 3930, '500': 3825, '1000': 3593}
+    round 1: busy 99.2 %, 53.58 / s, med 6237.44 p99 14844.14 max 14902.71 ms
+open 80/s (60 s, round 1): 4286 requests, 56.24 / s, busy 99.6 %, avg 11297.22 med 13410.27 p95 16638.55 p99 16888.65 p99.9 16944.41 max 16961.36 ms; failed 0; over {'50': 4276, '100': 4269, '200': 4251, '500': 4197, '1000': 4135}
+    round 1: busy 99.6 %, 56.24 / s, med 13410.27 p99 16888.65 max 16961.36 ms
+open 36/s (120 s): 4321 requests, 35.59 / s, busy 51.9 %, avg 22.2 med 16.27 p95 45.51 p99 63.76 p99.9 120.55 max 153.63 ms; failed 0; over {'50': 165, '100': 6, '200': 0, '500': 0, '1000': 0}
+
+SLO p99 <= 200 ms: {'p99Ms': 200, 'rate': 55, 'perSecond': 53.81, 'busyPct': 84.4, 'p99AtRate': 173.42, 'missRate': 60, 'missP99Ms': 405.39, 'maxPerSecond': 57.5}
+overload 80/s per second (first, mid, last): {'t': 0, 'requests': 58, 'medMs': 145.8, 'maxMs': 382.68}, {'t': 30, 'requests': 69, 'medMs': 13729.56, 'maxMs': 13841.83}, {'t': 59, 'requests': 51, 'medMs': 16019.05, 'maxMs': 16220.21}
+
+deps one: 59,403 of 60,001 pages worked (99.003 %), failed 598 (0.997 %), predicted 99.0 %; med 0.82 ms p99 2.26 ms; dropped 0
+deps three: 58,200 of 60,001 pages worked (96.998 %), failed 1,801 (3.002 %), predicted 97.03 %; med 1.94 ms p99 13.09 ms; dropped 0
+deps threeSpares: 59,982 of 60,001 pages worked (99.968 %), failed 19 (0.032 %), predicted 99.97 %; med 1.56 ms p99 5.51 ms; dropped 0
+
+nines 99.0 %: 5259.6 min a year, 432.0 min a month, 864.0 s a day
+nines 99.9 %: 525.96 min a year, 43.2 min a month, 86.4 s a day
+nines 99.99 %: 52.6 min a year, 4.32 min a month, 8.64 s a day
+nines 99.999 %: 5.26 min a year, 0.43 min a month, 0.86 s a day
+budget {'slo': 99.9, 'monthMin': 43.2, 'oneIn': 1000}

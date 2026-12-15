@@ -1,0 +1,8 @@
+{
+  "rate": 10,
+  "seconds": 60,
+  "requests": 601,
+  "busy_s": 9.22,
+  "span_s": 60.534,
+  "utilization": 0.1523
+}

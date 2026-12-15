@@ -15,6 +15,7 @@ Every number in the videos comes from a real run of this code: each episode's ru
 | HLD01 · What Is High-Level Design? | [`hld01-what-is-high-level-design/`](hld01-what-is-high-level-design/) |
 | HLD02 · Requirements & Back-of-the-Envelope Estimation | [`hld02-requirements-and-back-of-the-envelope-estimation/`](hld02-requirements-and-back-of-the-envelope-estimation/) |
 | HLD03 · Scaling 101: Vertical, Horizontal & Stateless | [`hld03-scaling-101-vertical-horizontal-and-stateless/`](hld03-scaling-101-vertical-horizontal-and-stateless/) |
+| HLD04 · Latency, Throughput & Availability | [`hld04-latency-throughput-and-availability/`](hld04-latency-throughput-and-availability/) |
 
 The series is mapped at 38 episodes; each one's folder is added here when the episode comes out. Each episode folder holds a `code/` folder; its `README.md` lists every file and the commands to run them.
 
@@ -24,6 +25,7 @@ The series is mapped at 38 episodes; each one's folder is added here when the ep
 - **Python 3.10 or newer** on the host for `run_experiments.py` and the checkers (standard library only, no packages).
 - HLD02's stack includes HLD01's (`include:` in its `compose.yaml`), so keep the episode folders side by side, as they are here.
 - HLD03's service image builds on HLD01's: `run_experiments.py` builds both, and its `code/README.md` shows the two build commands for trying it by hand.
+- HLD04 runs HLD01's service image (`hld01-app`) with one worker: build it once with `docker compose build base` in HLD04's `code/` folder (its `code/README.md` shows the commands).
 
 ## Notes
 
