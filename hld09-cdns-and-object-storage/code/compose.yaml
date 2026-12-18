@@ -1,0 +1,118 @@
+# HLD09: profile photos. Blobs in the database vs an object store; presigned uploads; nginx as a CDN edge.
+#   docker compose up -d --wait db store app      the booking database (two copies: photos inside / names only),
+#                                                 the object store (SeaweedFS, S3 API) and the photos app
+#   docker compose up -d far edge-a edge-b        two CDN edges (nginx) in front of the store, which is made
+#                                                 far away by far.py (+80 ms a trip, simulated)
+#   docker compose run --rm tools python ...      the checks in app/ (uploads, multipart, the edge)
+#   docker compose run --rm k6 run ...            the load (load/*.js)
+# Every image is pinned to the exact build used for the video. Keep the episode folders side by side: the
+# booking database comes from HLD01's schema and HLD04's busy office, and the app image starts from HLD01's.
+name: hld09
+
+x-app: &app
+  # HLD01's booking service image + boto3 (app/Dockerfile): docker compose build app
+  image: hld09-app
+  volumes:
+    - ./app:/app/hld09:ro
+  environment:
+    BLOBS_URL: postgresql://postgres:hld09-local-only@db/blobs
+    KEYS_URL: postgresql://postgres:hld09-local-only@db/keys
+    S3_URL: http://store:8333
+    CDN_URL: http://edge-a
+
+x-edge: &edge
+  # nginx 1.31.8 as a CDN edge (edge/nginx.conf); its cache lives in memory, so a restart empties it
+  image: nginx:alpine@sha256:785835ea65db4bba6f021acc0f3be91b0fef76a53fe41f8588c6698d2aed0606
+  cpus: 1
+  mem_limit: 512m
+  volumes:
+    - ./edge/nginx.conf:/etc/nginx/nginx.conf:ro
+  tmpfs:
+    - /var/cache/edge
+  depends_on: [far]
+
+services:
+  base:
+    # HLD01's booking service image (hld01-app): docker compose build base
+    build: ../../hld01-what-is-high-level-design/code/app
+    image: hld01-app
+    profiles: ["build"]
+
+  db:
+    # PostgreSQL 16.8: two databases with HLD01's rooms and HLD04's bookings (db/init.sh), plus a users table
+    image: postgres:16.8-alpine@sha256:3b057e1c2c6dfee60a30950096f3fab33be141dbb0fdd7af3d477083de94166c
+    cpus: 2
+    mem_limit: 1g
+    environment:
+      POSTGRES_PASSWORD: hld09-local-only
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init.sh:/docker-entrypoint-initdb.d/init.sh:ro
+      - ./db/users-blobs.sql:/seed/users-blobs.sql:ro
+      - ./db/users-keys.sql:/seed/users-keys.sql:ro
+      - ../../hld01-what-is-high-level-design/code/db/schema.sql:/seed/schema.sql:ro
+      - ../../hld04-latency-throughput-and-availability/code/db/seed.sql:/seed/seed.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "keys"]  # over TCP: ready once seeded
+      interval: 1s
+      retries: 60
+
+  store:
+    # SeaweedFS 4.58: master, volume server, filer and S3 gateway in one process. Only the app's key may write
+    # (store/s3.json); the bucket policy (set by app/load_photos.py) lets anyone read a photo.
+    image: chrislusf/seaweedfs@sha256:f26673b1a6c7545d8b68f70513ebe07b71d2c5d1173357039e5b679bcb5ea168
+    command: ["server", "-dir=/data", "-ip=store", "-ip.bind=0.0.0.0", "-s3", "-s3.config=/etc/hld09/s3.json",
+              "-master.volumeSizeLimitMB=256"]
+    cpus: 2
+    mem_limit: 1g
+    volumes:
+      - storedata:/data
+      - ./store/s3.json:/etc/hld09/s3.json:ro
+
+  app:
+    # the photos app (app/photos.py), one copy, 1 CPU
+    <<: *app
+    build: ./app
+    cpus: 1
+    command: ["python", "photos.py"]
+    depends_on:
+      db:
+        condition: service_healthy
+      store:
+        condition: service_started
+
+  far:
+    # the distance to the origin (far/far.py): +80 ms a trip, simulated; counts every trip
+    image: python:3.14-slim@sha256:930e1abba7c4e8f96ed93e8012c35d174d7732752731bbd5e8e757d7ec6f3966
+    cpus: 1
+    volumes:
+      - ./far:/far:ro
+    command: ["python", "/far/far.py"]
+    environment:
+      ORIGIN: store:8333
+      DELAY_MS: "80"
+    depends_on: [store]
+
+  edge-a: {<<: *edge, hostname: edge-a}
+  edge-b: {<<: *edge, hostname: edge-b}
+
+  tools:
+    # the checks (app/*.py), run on demand: docker compose run --rm tools python <script>
+    <<: *app
+    profiles: ["tools"]
+    volumes:
+      - ./app:/app/hld09:ro
+      - ./runs:/runs
+
+  k6:
+    # k6 2.3.0, the load generator (only runs when asked: docker compose run --rm k6 ...)
+    image: grafana/k6@sha256:3e4186aea62e11a45560bfc51e19eeafe82fc07ce069c78aff44b7ff893d9a5e
+    profiles: ["load"]
+    volumes:
+      - ./load:/load:ro
+      - ./runs:/runs
+    working_dir: /load
+
+volumes:
+  pgdata:
+  storedata:

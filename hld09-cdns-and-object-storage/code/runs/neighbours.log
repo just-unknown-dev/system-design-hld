@@ -1,0 +1,36 @@
+2026-12-15 23:08:50 env start: hld07-lb-1 hld07-app-3-1 hld07-app-2-1 hld07-app-1-1 just-asset-store-publish-1
+2026-12-15 23:09:01 env end: hld07-lb-1 hld07-app-2-1 hld07-app-3-1 hld07-app-1-1 just-asset-store-publish-1
+2026-12-15 23:09:02 blobs start: hld07-lb-1 hld07-app-2-1 hld07-app-3-1 hld07-app-1-1 just-asset-store-publish-1
+2026-12-15 23:14:21 blobs end: hld07-lb-1 hld07-app-3-1 hld07-app-2-1 hld07-app-1-1 just-asset-store-publish-1
+2026-12-15 23:14:21 uploads start: hld07-lb-1 hld07-app-3-1 hld07-app-2-1 hld07-app-1-1 just-asset-store-publish-1
+2026-12-15 23:14:55 uploads end: hld07-app-2-1 just-asset-store-publish-1
+2026-12-15 23:14:55 multipart start: hld07-app-1-1 hld07-app-2-1 just-asset-store-publish-1
+2026-12-15 23:15:17 multipart end: hld07-k6-run-9c44cc082e18 hld07-lb-1 hld07-app-1-1 hld07-app-2-1 hld07-app-3-1 just-asset-store-publish-1
+2026-12-15 23:15:17 edge start: hld07-k6-run-9c44cc082e18 hld07-lb-1 hld07-app-1-1 hld07-app-2-1 hld07-app-3-1 just-asset-store-publish-1
+2026-12-15 23:19:00 edge end: hld07-lb-1 hld07-app-3-1 hld07-app-2-1 hld07-app-1-1 just-asset-store-publish-1
+2026-12-15 23:20:01 note: hld07's load ran through every group above (its k6 and three app copies at 20-260 % CPU), so blobs, uploads and edge are measured again below; env and multipart (versions and exact counts) are kept from this run
+2026-12-15 23:59:11 note: a first re-measure (gate from 23:30) waited for quiet until 23:58 (HLD08's and then HLD07's load kept running) and was stopped before measuring anything
+2026-12-16 00:01:40 quiet: others at 0.0 % CPU, after 146 samples
+2026-12-16 00:01:41 blobs start: just-asset-store-publish-1
+2026-12-16 00:02:51 before blobs: quiet (others at 0.0 % CPU) after 41 s
+2026-12-16 00:02:51 blobs start: just-asset-store-publish-1
+2026-12-16 00:03:50 before uploads: quiet (others at 0.0 % CPU) after 34 s
+2026-12-16 00:03:50 uploads start: just-asset-store-publish-1
+2026-12-16 00:04:25 uploads end: just-asset-store-publish-1
+2026-12-16 00:05:04 before edge: quiet (others at 0.0 % CPU) after 33 s
+2026-12-16 00:05:05 edge start: just-asset-store-publish-1
+2026-12-16 00:05:37 before blobs (again): quiet (others at 0.0 % CPU) after 40 s
+2026-12-16 00:05:38 blobs start: just-asset-store-publish-1
+2026-12-16 00:10:31 blobs end: just-asset-store-publish-1
+2026-12-16 00:11:18 before the diagnostic: quiet (others at 0.0 % CPU) after 33 s
+2026-12-16 00:12:22 note: the stopped re-measure's inner command kept running and measured blobs from 00:01:41 while the next gated call (00:02:09) started its own blobs on the same stack: both failed; a third call (blobs, 00:05:38) then shared the stack with the second call's edge group, which failed. Only uploads (00:03:50-00:04:25) ran alone. blobs, uploads and edge are all measured again below in one gated call
+2026-12-16 00:24:38 before blobs: quiet (others at 0.0 % CPU) after 33 s
+2026-12-16 00:24:38 blobs start: just-asset-store-publish-1
+2026-12-16 00:28:46 blobs end: just-asset-store-publish-1
+2026-12-16 00:29:23 before uploads: quiet (others at 0.0 % CPU) after 32 s
+2026-12-16 00:29:24 uploads start: just-asset-store-publish-1
+2026-12-16 00:29:47 uploads end: just-asset-store-publish-1
+2026-12-16 00:30:25 before edge: quiet (others at 0.0 % CPU) after 33 s
+2026-12-16 00:30:25 edge start: just-asset-store-publish-1
+2026-12-16 00:33:47 edge end: just-asset-store-publish-1
+2026-12-16 00:34:25 before the diagnostic: quiet (others at 0.0 % CPU) after 33 s

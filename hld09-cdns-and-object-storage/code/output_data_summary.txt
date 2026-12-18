@@ -1,0 +1,57 @@
+HLD09 numbers (from runs/):
+
+photos: 1000 users, 215.4 MB in all, average 215 KB (104,222 to 339,276 bytes)
+database blobs: 10.1 MB before, 234.3 MB after; users table 224.16 MB
+database keys: 10.1 MB before, 10.3 MB after; users table 0.16 MB
+growth (blobs): x23.1
+pg_dump blobs plain: fastest 0.91 s (round 2), 431.4 MB; rounds 1.05 s, 0.91 s, 3.12 s
+pg_dump blobs custom: fastest 12.89 s (round 2), 244.9 MB; rounds 13.97 s, 12.89 s, 13.08 s
+pg_dump blobs custom-uncompressed: fastest 1.02 s (round 2), 431.4 MB; rounds 1.06 s, 1.02 s, 3.12 s
+pg_dump keys plain: fastest 0.07 s (round 2), 0.7 MB; rounds 0.09 s, 0.07 s, 0.07 s
+pg_dump keys custom: fastest 0.07 s (round 1), 0.1 MB; rounds 0.07 s, 0.07 s, 0.07 s
+pg_dump keys custom-uncompressed: fastest 0.07 s (round 1), 0.8 MB; rounds 0.07 s, 0.07 s, 0.08 s
+plain dump / photos = 2.0
+serve db: 1426.8 / s, med 3.2 p99 46.0 ms, 307.4 MB/s, 215,449 B a request (round 1); rounds 1426.8/s p99 46.0; 1315.8/s p99 46.01; 1160.5/s p99 47.05
+serve url: 1937.1 / s, med 2.78 p99 34.38 ms, 0.4 MB/s, 206 B a request (round 1); rounds 1937.1/s p99 34.38; 1557.7/s p99 36.07; 1446.3/s p99 36.69
+serve url/db: x1.4
+
+upload proxied: per photo in 216,422 B, out 65 B, to store 216,422 B, through the app 432,908 B, CPU 5.85 ms (round 1); rounds 5.85 ms, 6.42 ms, 6.05 ms
+upload presigned: per photo in 157 B, out 581 B, to store 0 B, through the app 738 B, CPU 5.06 ms (round 3); rounds 6.21 ms, 6.4 ms, 5.06 ms
+rule: as signed: 200 None (None) [store]
+rule: another user's name in the URL: 403 SignatureDoesNotMatch (The request signature we calculated does not match the signature you provided. Check your key and signing method.) [store]
+rule: a bigger file: 403 SignatureDoesNotMatch (The request signature we calculated does not match the signature you provided. Check your key and signing method.) [store]
+rule: a different type: 403 SignatureDoesNotMatch (The request signature we calculated does not match the signature you provided. Check your key and signing method.) [store]
+rule: no signature: 403 AccessDenied (Access Denied.) [store]
+rule: expired (signed for 2 s, used after 3 s): 403 AccessDenied (Request has expired) [store]
+rule: a 6 MB photo (the app won't sign it): 413 None (not a photo we accept) [app]
+
+multipart: 64.0 MB in 8 parts of 8.0 MB, cut at 44.0 MB
+  one PUT: first 44.0 MB (status None), kept False, again 64.0 MB (status 200), in all 108.0 MB, complete True
+  multipart: before cut 44.0 MB, parts ok [1, 2, 3, 4, 5], listed [1, 2, 3, 4, 5], kept [1, 2, 3, 4, 5], missing [6, 7, 8], after cut 24.0 MB, in all 68.0 MB, etag 05b5a6998689d72c985497727c313f48-8, complete True
+
+edge cold: med 82.81 p99 83.55 ms (round 1), cache {'MISS': 100}, origin trips 100; rounds med 82.81 p99 83.55 trips 100; med 82.86 p99 83.97 trips 100; med 82.88 p99 83.75 trips 100
+edge warm: med 0.22 p99 0.36 ms (round 1), cache {'HIT': 100}, origin trips 0; rounds med 0.22 p99 0.36 trips 0; med 0.24 p99 0.59 trips 0; med 0.21 p99 0.46 trips 0
+crowd lock on: origin trips [100, 100, 100] for 10000 requests; hit % [99.0, 99.0, 99.0]; most for one photo [1, 1, 1]
+crowd lock off: origin trips [145, 144, 145] for 10000 requests; hit % [98.55, 98.56, 98.55]; most for one photo [7, 7, 8]
+change: TTL 10 s, stale for 10.98 s after the new photo; new name: 0.09 s
+  0.08 s  first request: MISS old 84.64 ms
+  0.09 s  second request: HIT old 1.16 ms
+  0.17 s  first request, key without the query string: MISS old 83.32 ms
+  0.18 s  right after the new photo: HIT old 1.07 ms
+  0.26 s  with ?v=2: MISS new 83.22 ms
+  0.26 s  with ?v=2, key without the query string: HIT old 1.01 ms
+  11.16 s  first new photo: EXPIRED new 85.71 ms
+  11.16 s  after the switch: HIT new 1.76 ms
+  22.24 s  a TTL later, unchanged: REVALIDATED new 84.34 ms
+  22.25 s  after the revalidation: HIT new 1.2 ms
+  22.34 s  a new photo under a new name: MISS newer 83.77 ms
+  waiting: 43 requests, ['HIT', 'HIT', 'HIT'] ... HIT old
+  trip 0.0 s edge-a /photos/demo/7.png -> 200 137,252 B (If-None-Match False)
+  trip 0.09 s edge-a /photos/demo/7.png -> 200 137,252 B (If-None-Match False)
+  trip 0.18 s edge-a /photos/demo/7.png?v=2 -> 200 260,629 B (If-None-Match False)
+  trip 11.08 s edge-a /photos/demo/7.png -> 200 260,629 B (If-None-Match True)
+  trip 22.16 s edge-a /photos/demo/7.png -> 304 0 B (If-None-Match True)
+  trip 22.25 s edge-a /photos/demo/7-10c1c20fadd0acf9.png -> 200 298,217 B (If-None-Match False)
+two edges (round 3): pre-warm {'edge-b': 100}, users {'edge-a': 100}, total {'edge-b': 100, 'edge-a': 100}; a med 82.73 p99 83.7 {'MISS': 100}; b med 0.29 p99 0.53 {'HIT': 100}
+
+estimate (computed): {'users': 50000000, 'photoKB': 200, 'dailyActivePct': 20, 'photosSeenPerDay': 50, 'secondsPerDay': 100000, 'peakX': 2, 'hitPct': 99, 'storageTB': 10.0, 'viewsPerDay': 500000000, 'viewsPerSecond': 5000, 'peakPerSecond': 10000, 'originPerSecond': 100}

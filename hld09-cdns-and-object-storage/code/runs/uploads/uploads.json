@@ -1,0 +1,124 @@
+{
+ "runs": [
+  {
+   "round": 1,
+   "way": "proxied",
+   "photos": 50,
+   "photoBytes": 10821088,
+   "bytesIn": 10821088,
+   "bytesOut": 3241,
+   "bytesToStore": 10821088,
+   "cpuSeconds": 0.2926,
+   "wallSeconds": 0.729
+  },
+  {
+   "round": 1,
+   "way": "presigned",
+   "photos": 50,
+   "photoBytes": 10821088,
+   "bytesIn": 7841,
+   "bytesOut": 29073,
+   "bytesToStore": 0,
+   "cpuSeconds": 0.3107,
+   "wallSeconds": 0.9853
+  },
+  {
+   "round": 2,
+   "way": "proxied",
+   "photos": 50,
+   "photoBytes": 10821088,
+   "bytesIn": 10821088,
+   "bytesOut": 3241,
+   "bytesToStore": 10821088,
+   "cpuSeconds": 0.321,
+   "wallSeconds": 0.8173
+  },
+  {
+   "round": 2,
+   "way": "presigned",
+   "photos": 50,
+   "photoBytes": 10821088,
+   "bytesIn": 7841,
+   "bytesOut": 29073,
+   "bytesToStore": 0,
+   "cpuSeconds": 0.3201,
+   "wallSeconds": 1.0036
+  },
+  {
+   "round": 3,
+   "way": "proxied",
+   "photos": 50,
+   "photoBytes": 10821088,
+   "bytesIn": 10821088,
+   "bytesOut": 3241,
+   "bytesToStore": 10821088,
+   "cpuSeconds": 0.3023,
+   "wallSeconds": 0.7788
+  },
+  {
+   "round": 3,
+   "way": "presigned",
+   "photos": 50,
+   "photoBytes": 10821088,
+   "bytesIn": 7841,
+   "bytesOut": 29073,
+   "bytesToStore": 0,
+   "cpuSeconds": 0.2532,
+   "wallSeconds": 0.8095
+  }
+ ],
+ "rules": [
+  {
+   "case": "as signed",
+   "status": 200,
+   "who": "store",
+   "code": null,
+   "message": null
+  },
+  {
+   "case": "another user's name in the URL",
+   "status": 403,
+   "who": "store",
+   "code": "SignatureDoesNotMatch",
+   "message": "The request signature we calculated does not match the signature you provided. Check your key and signing method."
+  },
+  {
+   "case": "a bigger file",
+   "status": 403,
+   "who": "store",
+   "code": "SignatureDoesNotMatch",
+   "message": "The request signature we calculated does not match the signature you provided. Check your key and signing method."
+  },
+  {
+   "case": "a different type",
+   "status": 403,
+   "who": "store",
+   "code": "SignatureDoesNotMatch",
+   "message": "The request signature we calculated does not match the signature you provided. Check your key and signing method."
+  },
+  {
+   "case": "no signature",
+   "status": 403,
+   "who": "store",
+   "code": "AccessDenied",
+   "message": "Access Denied."
+  },
+  {
+   "case": "expired (signed for 2 s, used after 3 s)",
+   "status": 403,
+   "who": "store",
+   "code": "AccessDenied",
+   "message": "Request has expired"
+  },
+  {
+   "case": "a 6 MB photo (the app won't sign it)",
+   "status": 413,
+   "who": "app",
+   "code": null,
+   "message": "not a photo we accept"
+  }
+ ],
+ "uploadSeconds": 300,
+ "maxBytes": 5000000,
+ "tooBigBytes": 6000000
+}

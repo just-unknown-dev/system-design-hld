@@ -1,0 +1,26 @@
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    edge_HIT.......................: 9856   4459.437868/s
+    edge_MISS......................: 144    65.154125/s
+
+    HTTP
+    http_req_duration..............: avg=4.33ms min=97.87µs  med=2.56ms p(90)=3.06ms p(95)=3.25ms p(99)=82.54ms max=1.1s
+      { expected_response:true }...: avg=4.33ms min=97.87µs  med=2.56ms p(90)=3.06ms p(95)=3.25ms p(99)=82.54ms max=1.1s
+    http_req_failed................: 0.00%  0 out of 10000
+    http_reqs......................: 10000  4524.591993/s
+
+    EXECUTION
+    iteration_duration.............: avg=4.4ms  min=143.21µs med=2.62ms p(90)=3.13ms p(95)=3.33ms p(99)=82.64ms max=1.1s
+    iterations.....................: 10000  4524.591993/s
+    vus............................: 20     min=20         max=20
+    vus_max........................: 20     min=20         max=20
+
+    NETWORK
+    data_received..................: 2.0 GB 918 MB/s
+    data_sent......................: 1.1 MB 482 kB/s
+
+
+

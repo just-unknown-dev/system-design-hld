@@ -1,0 +1,10 @@
+{
+ "photos": 100,
+ "totalBytes": 21412008,
+ "minBytes": 113405,
+ "avgBytes": 214120,
+ "maxBytes": 338624,
+ "where": [
+  "keys"
+ ]
+}

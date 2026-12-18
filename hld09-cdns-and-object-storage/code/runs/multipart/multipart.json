@@ -1,0 +1,88 @@
+{
+ "sizeBytes": 64000000,
+ "partBytes": 8000000,
+ "parts": 8,
+ "cutAtBytes": 44000000,
+ "onePut": {
+  "firstTry": {
+   "status": null,
+   "bytesSent": 44000000
+  },
+  "keptAfterCut": false,
+  "secondTry": {
+   "status": 200,
+   "bytesSent": 64000000
+  },
+  "bytesSentInAll": 108000000,
+  "complete": true
+ },
+ "multipart": {
+  "partsBeforeCut": [
+   {
+    "part": 1,
+    "status": 200
+   },
+   {
+    "part": 2,
+    "status": 200
+   },
+   {
+    "part": 3,
+    "status": 200
+   },
+   {
+    "part": 4,
+    "status": 200
+   },
+   {
+    "part": 5,
+    "status": 200
+   }
+  ],
+  "bytesSentBeforeCut": 44000000,
+  "listedAfterCut": [
+   {
+    "part": 1,
+    "size": 8000000,
+    "etag": "021cd8fab7ba1b78987f8ef2bf152ac0"
+   },
+   {
+    "part": 2,
+    "size": 8000000,
+    "etag": "af29d0d1b68bd373d6cfd25b3d1f1995"
+   },
+   {
+    "part": 3,
+    "size": 8000000,
+    "etag": "8fa4c80b292547c05edc5a11a3535426"
+   },
+   {
+    "part": 4,
+    "size": 8000000,
+    "etag": "d610698bfc419bf87c70d1dcaec4c60b"
+   },
+   {
+    "part": 5,
+    "size": 8000000,
+    "etag": "2814fc4a2930ebdb32806a7ad3341992"
+   }
+  ],
+  "kept": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "missing": [
+   6,
+   7,
+   8
+  ],
+  "bytesSentAfterCut": 24000000,
+  "bytesSentInAll": 68000000,
+  "etag": "05b5a6998689d72c985497727c313f48-8",
+  "complete": true,
+  "sizeBytes": 64000000
+ }
+}

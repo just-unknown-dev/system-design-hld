@@ -1,0 +1,12 @@
+{
+ "prewarm": {
+  "edge-b": 100
+ },
+ "users": {
+  "edge-a": 100
+ },
+ "total": {
+  "edge-b": 100,
+  "edge-a": 100
+ }
+}

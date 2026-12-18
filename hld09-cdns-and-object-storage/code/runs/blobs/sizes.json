@@ -1,0 +1,32 @@
+[
+ {
+  "stage": "bookings only",
+  "blobs": {
+   "databaseBytes": 10129891,
+   "usersBytes": 16384,
+   "bookings": 10058,
+   "users": 0
+  },
+  "keys": {
+   "databaseBytes": 10129891,
+   "usersBytes": 16384,
+   "bookings": 10058,
+   "users": 0
+  }
+ },
+ {
+  "stage": "1000 users with photos",
+  "blobs": {
+   "databaseBytes": 234271203,
+   "usersBytes": 224157696,
+   "bookings": 10058,
+   "users": 1000
+  },
+  "keys": {
+   "databaseBytes": 10277347,
+   "usersBytes": 155648,
+   "bookings": 10058,
+   "users": 1000
+  }
+ }
+]

@@ -1,0 +1,9 @@
+{
+  "identities": [
+    {
+      "name": "booking-app",
+      "credentials": [{"accessKey": "hld09-app", "secretKey": "hld09-local-only-secret"}],
+      "actions": ["Admin", "Read", "Write", "List", "Tagging"]
+    }
+  ]
+}

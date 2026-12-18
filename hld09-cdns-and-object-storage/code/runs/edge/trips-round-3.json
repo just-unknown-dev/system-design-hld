@@ -1,0 +1,12 @@
+{
+ "cold": {
+  "count": 100,
+  "byStatus": {
+   "200": 100
+  }
+ },
+ "warm": {
+  "count": 0,
+  "byStatus": {}
+ }
+}

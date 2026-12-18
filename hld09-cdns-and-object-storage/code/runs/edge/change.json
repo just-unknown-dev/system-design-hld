@@ -1,0 +1,551 @@
+{
+ "ttlSeconds": 10,
+ "uploadedAt": 0.18,
+ "staleSeconds": 10.98,
+ "renamedAt": 22.25,
+ "newNameSeconds": 0.09,
+ "steps": [
+  {
+   "step": "first request",
+   "path": "/photos/demo/7.png",
+   "t": 0.08,
+   "status": 200,
+   "cache": "MISS",
+   "picture": "old",
+   "ms": 84.64
+  },
+  {
+   "step": "second request",
+   "path": "/photos/demo/7.png",
+   "t": 0.09,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.16
+  },
+  {
+   "step": "first request, key without the query string",
+   "path": "/noquery/photos/demo/7.png",
+   "t": 0.17,
+   "status": 200,
+   "cache": "MISS",
+   "picture": "old",
+   "ms": 83.32
+  },
+  {
+   "step": "right after the new photo",
+   "path": "/photos/demo/7.png",
+   "t": 0.18,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.07
+  },
+  {
+   "step": "with ?v=2",
+   "path": "/photos/demo/7.png?v=2",
+   "t": 0.26,
+   "status": 200,
+   "cache": "MISS",
+   "picture": "new",
+   "ms": 83.22
+  },
+  {
+   "step": "with ?v=2, key without the query string",
+   "path": "/noquery/photos/demo/7.png?v=2",
+   "t": 0.26,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.01
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 0.26,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 0.86
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 0.51,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.29
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 0.76,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.82
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 1.02,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.38
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 1.27,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.34
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 1.52,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.56
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 1.77,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.41
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 2.02,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.25
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 2.27,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.25
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 2.53,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.19
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 2.78,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.26
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 3.03,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.23
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 3.28,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.17
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 3.53,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.2
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 3.78,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.35
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 4.03,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.4
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 4.29,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.39
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 4.54,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.44
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 4.79,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.18
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 5.04,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.28
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 5.29,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.25
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 5.54,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.14
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 5.79,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.46
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 6.05,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.31
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 6.3,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.29
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 6.55,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.59
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 6.8,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.11
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 7.05,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.17
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 7.3,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.12
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 7.55,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.36
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 7.81,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.29
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 8.06,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.41
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 8.31,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.21
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 8.56,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.33
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 8.81,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.44
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 9.06,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.75
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 9.32,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.5
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 9.57,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.66
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 9.82,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.34
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 10.07,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.26
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 10.32,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.39
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 10.57,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.34
+  },
+  {
+   "step": "waiting",
+   "path": "/photos/demo/7.png",
+   "t": 10.82,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "old",
+   "ms": 1.4
+  },
+  {
+   "step": "first new photo",
+   "path": "/photos/demo/7.png",
+   "t": 11.16,
+   "status": 200,
+   "cache": "EXPIRED",
+   "picture": "new",
+   "ms": 85.71
+  },
+  {
+   "step": "after the switch",
+   "path": "/photos/demo/7.png",
+   "t": 11.16,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "new",
+   "ms": 1.76
+  },
+  {
+   "step": "a TTL later, unchanged",
+   "path": "/photos/demo/7.png",
+   "t": 22.24,
+   "status": 200,
+   "cache": "REVALIDATED",
+   "picture": "new",
+   "ms": 84.34
+  },
+  {
+   "step": "after the revalidation",
+   "path": "/photos/demo/7.png",
+   "t": 22.25,
+   "status": 200,
+   "cache": "HIT",
+   "picture": "new",
+   "ms": 1.2
+  },
+  {
+   "step": "a new photo under a new name",
+   "path": "/photos/demo/7-10c1c20fadd0acf9.png",
+   "t": 22.34,
+   "status": 200,
+   "cache": "MISS",
+   "picture": "newer",
+   "ms": 83.77
+  }
+ ],
+ "trips": [
+  {
+   "t": 0.0,
+   "edge": "edge-a",
+   "method": "GET",
+   "path": "/photos/demo/7.png",
+   "status": 200,
+   "bytes": 137252,
+   "ifNoneMatch": false
+  },
+  {
+   "t": 0.09,
+   "edge": "edge-a",
+   "method": "GET",
+   "path": "/photos/demo/7.png",
+   "status": 200,
+   "bytes": 137252,
+   "ifNoneMatch": false
+  },
+  {
+   "t": 0.18,
+   "edge": "edge-a",
+   "method": "GET",
+   "path": "/photos/demo/7.png?v=2",
+   "status": 200,
+   "bytes": 260629,
+   "ifNoneMatch": false
+  },
+  {
+   "t": 11.08,
+   "edge": "edge-a",
+   "method": "GET",
+   "path": "/photos/demo/7.png",
+   "status": 200,
+   "bytes": 260629,
+   "ifNoneMatch": true
+  },
+  {
+   "t": 22.16,
+   "edge": "edge-a",
+   "method": "GET",
+   "path": "/photos/demo/7.png",
+   "status": 304,
+   "bytes": 0,
+   "ifNoneMatch": true
+  },
+  {
+   "t": 22.25,
+   "edge": "edge-a",
+   "method": "GET",
+   "path": "/photos/demo/7-10c1c20fadd0acf9.png",
+   "status": 200,
+   "bytes": 298217,
+   "ifNoneMatch": false
+  }
+ ]
+}
