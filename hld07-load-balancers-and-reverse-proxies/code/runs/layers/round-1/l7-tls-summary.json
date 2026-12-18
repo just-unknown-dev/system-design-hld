@@ -1,0 +1,46 @@
+{
+ "name": "layers/round-1/l7-tls",
+ "requests": 501,
+ "perSecond": 40.65,
+ "failed": 0,
+ "slow": 0,
+ "slowMs": 1000,
+ "medMs": 1.2,
+ "p99Ms": 3.36,
+ "maxMs": 4.62,
+ "copies": {
+  "app-1": {
+   "requests": 167,
+   "sharePct": 33.33,
+   "medMs": 1.2,
+   "p99Ms": 3.57,
+   "maxMs": 4.62
+  },
+  "app-2": {
+   "requests": 167,
+   "sharePct": 33.33,
+   "medMs": 1.21,
+   "p99Ms": 3.45,
+   "maxMs": 4.49
+  },
+  "app-3": {
+   "requests": 167,
+   "sharePct": 33.33,
+   "medMs": 1.19,
+   "p99Ms": 3.3,
+   "maxMs": 3.36
+  }
+ },
+ "statuses": {
+  "GET 200": 501
+ },
+ "mode": "l7-tls",
+ "newConnections": 203,
+ "connMedMs": 7.25,
+ "tlsMedMs": 3.17,
+ "totalMedMs": 1.38,
+ "reusedMedMs": 1.17,
+ "otherStacks": [
+  "just-asset-store"
+ ]
+}

@@ -1,0 +1,26 @@
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=12.3ms  min=9.29ms med=11.78ms p(90)=14.86ms p(95)=17.03ms p(99)=19.71ms max=32.8ms 
+      { expected_response:true }...: avg=12.3ms  min=9.29ms med=11.78ms p(90)=14.86ms p(95)=17.03ms p(99)=19.71ms max=32.8ms 
+    http_req_failed................: 0.00%  0 out of 1050
+    http_reqs......................: 1050   69.936229/s
+
+    EXECUTION
+    dropped_iterations.............: 2      0.133212/s
+    iteration_duration.............: avg=12.52ms min=9.45ms med=11.99ms p(90)=15.07ms p(95)=17.27ms p(99)=20.02ms max=33.02ms
+    iterations.....................: 1050   69.936229/s
+    vus............................: 0      min=0         max=0
+    vus_max........................: 3      min=3         max=3
+
+    NETWORK
+    data_received..................: 231 kB 15 kB/s
+    data_sent......................: 65 kB  4.3 kB/s
+
+
+
+ Container hld07-k6-run-7bd811b5dc46 Creating 
+ Container hld07-k6-run-7bd811b5dc46 Created 
+Insufficient VUs, reached 1 active VUs and cannot initialize more

@@ -1,0 +1,26 @@
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=14.37ms min=10.12ms med=12.89ms p(90)=20.04ms p(95)=23.12ms p(99)=28.5ms  max=48.11ms
+      { expected_response:true }...: avg=14.37ms min=10.12ms med=12.89ms p(90)=20.04ms p(95)=23.12ms p(99)=28.5ms  max=48.11ms
+    http_req_failed................: 0.00%  0 out of 1027
+    http_reqs......................: 1027   68.403795/s
+
+    EXECUTION
+    dropped_iterations.............: 25     1.665136/s
+    iteration_duration.............: avg=14.61ms min=10.26ms med=13.13ms p(90)=20.37ms p(95)=23.58ms p(99)=28.83ms max=48.51ms
+    iterations.....................: 1027   68.403795/s
+    vus............................: 0      min=0         max=0
+    vus_max........................: 3      min=3         max=3
+
+    NETWORK
+    data_received..................: 226 kB 15 kB/s
+    data_sent......................: 64 kB  4.2 kB/s
+
+
+
+ Container hld07-k6-run-bdf2a8940d68 Creating 
+ Container hld07-k6-run-bdf2a8940d68 Created 
+Insufficient VUs, reached 1 active VUs and cannot initialize more

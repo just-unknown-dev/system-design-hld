@@ -1,0 +1,126 @@
+{
+ "name": "fail/round-2/crash-no-retry",
+ "requests": 1201,
+ "perSecond": 38.35,
+ "failed": 2,
+ "slow": 0,
+ "slowMs": 500,
+ "medMs": 20.26,
+ "p99Ms": 141.86,
+ "maxMs": 318.7,
+ "copies": {
+  "app-1": {
+   "requests": 542,
+   "sharePct": 45.13,
+   "medMs": 21.33,
+   "p99Ms": 166.67,
+   "maxMs": 318.7
+  },
+  "app-2": {
+   "requests": 114,
+   "sharePct": 9.49,
+   "medMs": 11.11,
+   "p99Ms": 14.19,
+   "maxMs": 14.86
+  },
+  "app-3": {
+   "requests": 543,
+   "sharePct": 45.21,
+   "medMs": 22.02,
+   "p99Ms": 141.86,
+   "maxMs": 276.54
+  }
+ },
+ "statuses": {
+  "POST 201": 227,
+  "GET 200": 972,
+  "POST 502": 2
+ },
+ "upstream": "failover-no-retry",
+ "how": "crash",
+ "events": [
+  {
+   "t": 1797355622176.1707,
+   "action": "crash",
+   "copy": "app-2",
+   "atS": 9.13
+  }
+ ],
+ "bookings": {
+  "posts": 229,
+  "clientOk": 227,
+  "clientFailed": 2,
+  "failedButBooked": 0,
+  "failedByCopy": {
+   "app-1": 0,
+   "app-2": 0,
+   "app-3": 0
+  },
+  "bookedTwice": 0,
+  "notBooked": 2
+ },
+ "addresses": {
+  "172.20.0.3:8000": "app-1",
+  "172.20.0.2:8000": "app-2",
+  "172.20.0.5:8000": "app-3"
+ },
+ "rate": 40,
+ "postPct": 20,
+ "failAtS": 8,
+ "backAfterS": null,
+ "before": {
+  "requests": 344,
+  "medMs": 11.04,
+  "p99Ms": 14.57,
+  "failed": 1
+ },
+ "nginx": {
+  "requests": 1201,
+  "retried": 0,
+  "noLiveCopy": 0,
+  "byFirstTry": {
+   "app-1": 542,
+   "app-2": 116,
+   "app-3": 543
+  },
+  "errorsAtS": [
+   9.132,
+   20.136
+  ]
+ },
+ "nginxSample": [
+  {
+   "t": 1797355622178.0,
+   "s": 502,
+   "m": "POST",
+   "secs": 0.01,
+   "tried": [
+    "app-2"
+   ],
+   "ustat": [
+    "502"
+   ],
+   "id": "fail-round-2-crash-no-retry-117-1",
+   "raw": "1797355622.178 0.010 502 POST \"172.20.0.2:8000\" \"502\" fail-round-2-crash-no-retry-117-1",
+   "atS": 9.132
+  },
+  {
+   "t": 1797355633182.0,
+   "s": 502,
+   "m": "POST",
+   "secs": 0.0,
+   "tried": [
+    "app-2"
+   ],
+   "ustat": [
+    "502"
+   ],
+   "id": "fail-round-2-crash-no-retry-77-4",
+   "raw": "1797355633.182 0.000 502 POST \"172.20.0.2:8000\" \"502\" fail-round-2-crash-no-retry-77-4",
+   "atS": 20.136
+  }
+ ],
+ "otherStacks": [
+  "just-asset-store"
+ ]
+}

@@ -1,0 +1,3 @@
+2026/12/15 17:19:28 [emerg] 17#17: unknown directive "health_check" in /etc/nginx/lb/active-health-check.conf:21
+nginx: [emerg] unknown directive "health_check" in /etc/nginx/lb/active-health-check.conf:21
+nginx: configuration file /etc/nginx/lb/active-health-check.conf test failed

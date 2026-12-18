@@ -1,0 +1,11 @@
+http://lb/page
+200 X-Served-By: app-1
+{"copy": "app-1", "user_came_in_over": "http"}
+
+https://lb/page
+200 X-Served-By: app-2
+{"copy": "app-2", "user_came_in_over": "https"}
+
+http://lb:81/page
+200 X-Served-By: app-1
+{"copy": "app-1"}

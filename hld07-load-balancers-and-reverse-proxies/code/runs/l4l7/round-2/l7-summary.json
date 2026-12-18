@@ -1,0 +1,67 @@
+{
+ "name": "l4l7/round-2/l7",
+ "requests": 1050,
+ "perSecond": 69.94,
+ "failed": 0,
+ "slow": 0,
+ "slowMs": 1000,
+ "medMs": 11.78,
+ "p99Ms": 19.77,
+ "maxMs": 32.8,
+ "copies": {
+  "app-1": {
+   "requests": 350,
+   "sharePct": 33.33,
+   "medMs": 11.82,
+   "p99Ms": 19.66,
+   "maxMs": 24.87
+  },
+  "app-2": {
+   "requests": 350,
+   "sharePct": 33.33,
+   "medMs": 11.8,
+   "p99Ms": 20.75,
+   "maxMs": 21.49
+  },
+  "app-3": {
+   "requests": 350,
+   "sharePct": 33.33,
+   "medMs": 11.7,
+   "p99Ms": 19.77,
+   "maxMs": 32.8
+  }
+ },
+ "statuses": {
+  "GET 200": 1050
+ },
+ "mode": "l7",
+ "clients": {
+  "busy": {
+   "requests": 599,
+   "copies": {
+    "app-1": 209,
+    "app-2": 184,
+    "app-3": 206
+   }
+  },
+  "medium": {
+   "requests": 300,
+   "copies": {
+    "app-1": 98,
+    "app-2": 107,
+    "app-3": 95
+   }
+  },
+  "quiet": {
+   "requests": 151,
+   "copies": {
+    "app-1": 43,
+    "app-2": 59,
+    "app-3": 49
+   }
+  }
+ },
+ "otherStacks": [
+  "just-asset-store"
+ ]
+}

@@ -1,0 +1,93 @@
+# HLD07: nginx in front of copies of a small Python service (app/app.py).
+#   docker compose up -d --wait app-1 app-2 app-3 lb     three copies behind the load balancer
+#   docker compose run --rm k6 run traffic.js             load (load/*.js)
+# Each copy is a separate container with its own CPU limit:
+#   APP<n>_CPUS     CPUs it may use (default 1)
+#   APP<n>_WORK     rounds of work per request (default WORK: about 10 ms of one CPU; a slower machine gets more, a faster one less)
+# Every image is pinned to the exact build used for the video.
+name: hld07
+
+x-copy: &copy
+  image: python:3.14-slim@sha256:930e1abba7c4e8f96ed93e8012c35d174d7732752731bbd5e8e757d7ec6f3966
+  volumes:
+    - ./app:/app:ro
+    - certs:/certs:ro   # the load balancer's certificate, to check it when a copy calls https://lb itself
+  working_dir: /app
+  command: ["sh", "machine.sh"]   # python app.py on a "machine" that outlives it (app/machine.sh)
+  mem_limit: 256m
+  healthcheck:
+    test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=2)"]
+    interval: 1s
+    retries: 30
+
+services:
+  app-1:
+    <<: *copy
+    hostname: app-1
+    cpus: ${APP1_CPUS:-1}
+    environment: {WORK: "${APP1_WORK:-${WORK:-300000}}"}
+  app-2:
+    <<: *copy
+    hostname: app-2
+    cpus: ${APP2_CPUS:-1}
+    environment: {WORK: "${APP2_WORK:-${WORK:-300000}}"}
+  app-3:
+    <<: *copy
+    hostname: app-3
+    cpus: ${APP3_CPUS:-1}
+    environment: {WORK: "${APP3_WORK:-${WORK:-300000}}"}
+  app-4:
+    # only for the hashing runs (a fourth copy added)
+    <<: *copy
+    hostname: app-4
+    cpus: 1
+    environment: {WORK: "${WORK:-300000}"}
+
+  certs:
+    # makes the load balancer's self-signed certificate (python:3.14-slim has the openssl tool; nginx:alpine doesn't)
+    image: python:3.14-slim@sha256:930e1abba7c4e8f96ed93e8012c35d174d7732752731bbd5e8e757d7ec6f3966
+    volumes:
+      - certs:/certs
+    command: ["sh", "-c", "test -f /certs/lb.crt || openssl req -x509 -newkey rsa:2048 -nodes -days 30 -subj /CN=lb -addext subjectAltName=DNS:lb,DNS:localhost -keyout /certs/lb.key -out /certs/lb.crt"]
+
+  lb:
+    # nginx 1.31.8: lb/nginx.conf, with lb/upstreams/$UPSTREAM.conf as its upstream (how it picks a copy). Switch live:
+    #   docker compose exec lb sh -c "cp /etc/nginx/lb/upstreams/least-conn.conf /etc/nginx/upstream.conf && nginx -s reload"
+    image: nginx:alpine@sha256:785835ea65db4bba6f021acc0f3be91b0fef76a53fe41f8588c6698d2aed0606
+    cpus: 2
+    mem_limit: 256m
+    environment:
+      UPSTREAM: ${UPSTREAM:-round-robin}
+    volumes:
+      - ./lb:/etc/nginx/lb:ro
+      - certs:/certs:ro
+    command: ["sh", "-c", "cp /etc/nginx/lb/nginx.conf /etc/nginx/nginx.conf && cp /etc/nginx/lb/upstreams/$$UPSTREAM.conf /etc/nginx/upstream.conf && exec nginx -g 'daemon off;'"]
+    ports:
+      - "18070:80"    # try it: curl -s localhost:18070/page
+      - "18071:443"   # curl --cacert lb.crt https://localhost:18071/page (README: how to get lb.crt)
+      - "18072:81"    # L4: curl -s localhost:18072/page
+    depends_on:
+      certs:
+        condition: service_completed_successfully
+      app-1:
+        condition: service_healthy
+      app-2:
+        condition: service_healthy
+      app-3:
+        condition: service_healthy
+
+  k6:
+    # k6 2.3.0, the load generator (only runs when asked: docker compose run --rm k6 ...)
+    image: grafana/k6@sha256:3e4186aea62e11a45560bfc51e19eeafe82fc07ce069c78aff44b7ff893d9a5e
+    profiles: ["load"]
+    cpus: 4
+    volumes:
+      - ./load:/load:ro
+      - ./runs:/runs
+      - certs:/certs:ro
+    environment:
+      SSL_CERT_FILE: /certs/lb.crt   # trust the load balancer's self-signed certificate (k6 checks it)
+    working_dir: /load
+
+volumes:
+  certs:

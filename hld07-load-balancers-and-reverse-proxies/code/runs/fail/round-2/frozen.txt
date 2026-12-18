@@ -1,0 +1,24 @@
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=74.2ms   min=8.62ms  med=22.72ms  p(90)=48.47ms p(95)=82.37ms p(99)=2.02s max=2.15s
+      { expected_response:true }...: avg=67.76ms  min=8.62ms  med=22.68ms  p(90)=47.07ms p(95)=80.08ms p(99)=2.02s max=2.15s
+    http_req_failed................: 0.33%  4 out of 1201
+    http_reqs......................: 1201   37.58721/s
+
+    EXECUTION
+    iteration_duration.............: avg=568.92ms min=13.94ms med=393.13ms p(90)=1.26s   p(95)=1.74s   p(99)=2.56s max=3.52s
+    iterations.....................: 1201   37.58721/s
+    vus............................: 2      min=2         max=46 
+    vus_max........................: 160    min=160       max=160
+
+    NETWORK
+    data_received..................: 267 kB 8.4 kB/s
+    data_sent......................: 106 kB 3.3 kB/s
+
+
+
+ Container hld07-k6-run-39a9b9defe1e Creating 
+ Container hld07-k6-run-39a9b9defe1e Created 

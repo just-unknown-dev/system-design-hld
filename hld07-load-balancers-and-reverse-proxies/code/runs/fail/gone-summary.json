@@ -1,0 +1,125 @@
+{
+ "name": "fail/gone",
+ "requests": 1200,
+ "perSecond": 38.22,
+ "failed": 0,
+ "slow": 1,
+ "slowMs": 500,
+ "medMs": 11.28,
+ "p99Ms": 48.43,
+ "maxMs": 1011.6,
+ "copies": {
+  "app-1": {
+   "requests": 542,
+   "sharePct": 45.17,
+   "medMs": 11.36,
+   "p99Ms": 48.43,
+   "maxMs": 100.53
+  },
+  "app-2": {
+   "requests": 115,
+   "sharePct": 9.58,
+   "medMs": 11.04,
+   "p99Ms": 17.71,
+   "maxMs": 20.1
+  },
+  "app-3": {
+   "requests": 543,
+   "sharePct": 45.25,
+   "medMs": 11.29,
+   "p99Ms": 58.63,
+   "maxMs": 1011.6
+  }
+ },
+ "statuses": {
+  "GET 200": 979,
+  "POST 201": 221
+ },
+ "upstream": "failover",
+ "how": "kill",
+ "events": [
+  {
+   "t": 1797356022391.4055,
+   "action": "kill",
+   "copy": "app-2",
+   "atS": 9.062
+  }
+ ],
+ "bookings": {
+  "posts": 221,
+  "clientOk": 221,
+  "clientFailed": 0,
+  "failedButBooked": 0,
+  "failedByCopy": {
+   "app-1": 0,
+   "app-3": 0
+  },
+  "bookedTwice": 0,
+  "notBooked": null
+ },
+ "addresses": {
+  "172.20.0.2:8000": "app-1",
+  "172.20.0.3:8000": "app-2",
+  "172.20.0.4:8000": "app-3"
+ },
+ "rate": 40,
+ "postPct": 20,
+ "failAtS": 8,
+ "backAfterS": null,
+ "before": {
+  "requests": 347,
+  "medMs": 11.01,
+  "p99Ms": 17.71,
+  "failed": 0
+ },
+ "nginx": {
+  "requests": 1200,
+  "retried": 2,
+  "noLiveCopy": 0,
+  "byFirstTry": {
+   "app-1": 542,
+   "app-2": 117,
+   "app-3": 541
+  },
+  "errorsAtS": []
+ },
+ "nginxSample": [
+  {
+   "t": 1797356022403.0,
+   "s": 200,
+   "m": "GET",
+   "secs": 0.022,
+   "tried": [
+    "app-2",
+    "app-3"
+   ],
+   "ustat": [
+    "502",
+    "200"
+   ],
+   "id": "",
+   "raw": "1797356022.403 0.022 200 GET \"172.20.0.3:8000, 172.20.0.4:8000\" \"502, 200\" -",
+   "atS": 9.074
+  },
+  {
+   "t": 1797356034056.0,
+   "s": 200,
+   "m": "GET",
+   "secs": 1.011,
+   "tried": [
+    "app-2",
+    "app-3"
+   ],
+   "ustat": [
+    "504",
+    "200"
+   ],
+   "id": "",
+   "raw": "1797356034.056 1.011 200 GET \"172.20.0.3:8000, 172.20.0.4:8000\" \"504, 200\" -",
+   "atS": 20.727
+  }
+ ],
+ "otherStacks": [
+  "just-asset-store"
+ ]
+}

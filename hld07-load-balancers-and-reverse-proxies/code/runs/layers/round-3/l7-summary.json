@@ -1,0 +1,46 @@
+{
+ "name": "layers/round-3/l7",
+ "requests": 501,
+ "perSecond": 41.33,
+ "failed": 0,
+ "slow": 0,
+ "slowMs": 1000,
+ "medMs": 0.62,
+ "p99Ms": 1.25,
+ "maxMs": 1.71,
+ "copies": {
+  "app-1": {
+   "requests": 167,
+   "sharePct": 33.33,
+   "medMs": 0.62,
+   "p99Ms": 1.16,
+   "maxMs": 1.71
+  },
+  "app-2": {
+   "requests": 167,
+   "sharePct": 33.33,
+   "medMs": 0.62,
+   "p99Ms": 1.11,
+   "maxMs": 1.27
+  },
+  "app-3": {
+   "requests": 167,
+   "sharePct": 33.33,
+   "medMs": 0.62,
+   "p99Ms": 1.41,
+   "maxMs": 1.54
+  }
+ },
+ "statuses": {
+  "GET 200": 501
+ },
+ "mode": "l7",
+ "newConnections": 201,
+ "connMedMs": 0.52,
+ "tlsMedMs": 0.0,
+ "totalMedMs": 0.74,
+ "reusedMedMs": 0.62,
+ "otherStacks": [
+  "just-asset-store"
+ ]
+}

@@ -1,0 +1,67 @@
+HLD07 numbers (from runs/; every timed method shown by its fastest round by p99 unless said):
+
+environment:
+  Docker engine 29.9.3
+  Docker VM: 24 CPUs, 16619593728 bytes of memory
+  Host CPU: 13th Gen Intel(R) Core(TM) i7-13700HX
+  nginx version: nginx/1.31.8
+  Python 3.14.10
+  k6 v2.3.0 (commit/e088784614, go1.27.1, linux/amd64)
+  one request's work (WORK=300000): fastest 9.85 ms, median 11.06 ms of 50
+
+layers.direct: total median 0.47 ms (request 0.38, connect+TLS median 0.46 over 200 new connections, TLS 0.0, reused 0.41), p99 0.68; rounds 0.88, 0.5, 0.47
+layers.l4: total median 0.59 ms (request 0.52, connect+TLS median 0.46 over 201 new connections, TLS 0.0, reused 0.5), p99 1.14; rounds 0.59, 1.13, 1.06
+layers.l7: total median 0.63 ms (request 0.55, connect+TLS median 0.52 over 200 new connections, TLS 0.0, reused 0.54), p99 1.3; rounds 0.72, 0.63, 0.74
+layers.tls: total median 0.78 ms (request 0.66, connect+TLS median 3.6 over 200 new connections, TLS 1.54, reused 0.68), p99 1.46; rounds 1.38, 0.78, 0.81
+layers.tlsNew: total median 4.24 ms (request 0.68, connect+TLS median 3.48 over 501 new connections, TLS 1.51, reused 0.0), p99 2.04; rounds 4.24, 8.9, 9.07
+layers.addedL7Ms 0.16 · addedL4Ms 0.12 · tlsNewVsReused 6.2x
+
+slow.equal (60/s, round 2): 1201 requests, med 9.24 p99 13.46 max 25.96 ms, failed 0; app-1 401 (33.39 %, p99 13.12); app-2 400 (33.31 %, p99 14.41); app-3 400 (33.31 %, p99 13.16)
+    rounds p99: 24.41, 13.46, 82.83
+slow.roundRobin (60/s, round 2): 1201 requests, med 12.5 p99 374.04 max 598.24 ms, failed 0; app-1 401 (33.39 %, p99 19.46); app-2 400 (33.31 %, p99 17.8); app-3 400 (33.31 %, p99 500.76)
+    rounds p99: 16181.68, 374.04, 4590.99
+slow.leastConn (60/s, round 1): 1201 requests, med 11.31 p99 78.34 max 109.8 ms, failed 0; app-1 470 (39.13 %, p99 22.91); app-2 471 (39.22 %, p99 24.72); app-3 260 (21.65 %, p99 96.6)
+    rounds p99: 78.34, 100.94, 79.72
+slow.randomTwo (60/s, round 1): 1201 requests, med 12.21 p99 98.77 max 171.78 ms, failed 0; app-1 469 (39.05 %, p99 31.62); app-2 466 (38.8 %, p99 35.38); app-3 266 (22.15 %, p99 118.72)
+    rounds p99: 98.77, 152.47, 135.47
+
+weights.roundRobin: flat out 187.96/s (rounds 187.96, 172.63, 153.24); at 120/s med 15.01 p99 96.49 max 192.62 (rounds 111.89, 183.92, 96.49); app-1 801 (33.36 %); app-2 800 (33.32 %); app-3 800 (33.32 %)
+weights.weighted: flat out 236.5/s (rounds 236.5, 182.02, 210.64); at 120/s med 12.16 p99 37.63 max 64.87 (rounds 37.63, 122.83, 100.42); app-1 1201 (50.02 %); app-2 600 (24.99 %); app-3 600 (24.99 %)
+weights.leastConn: flat out 247.7/s (rounds 247.7, 203.17, 206.16); at 120/s med 11.85 p99 31.7 max 56.73 (rounds 31.7, 46.35, 145.05); app-1 981 (40.88 %); app-2 716 (29.83 %); app-3 703 (29.29 %)
+
+hash.moved.hashAdd: 736 of 1000 users (73.6 %), expected 75.0 % (computed)
+hash.moved.hashRemove: 666 of 1000 users (66.6 %), expected 66.7 % (computed)
+hash.moved.consistentAdd: 231 of 1000 users (23.1 %), expected 25.0 % (computed)
+hash.moved.consistentRemove: 312 of 1000 users (31.2 %), expected 33.3 % (computed)
+hash.share: {"hash-3": {"app-1": 310, "app-2": 362, "app-3": 328}, "hash-4": {"app-1": 250, "app-2": 250, "app-3": 250, "app-4": 250}, "hash-2": {"app-1": 500, "app-2": 500}, "consistent-3": {"app-1": 354, "app-2": 334, "app-3": 312}, "consistent-4": {"app-1": 259, "app-2": 264, "app-3": 246, "app-4": 231}, "consistent-2": {"app-1": 470, "app-2": 530}}
+
+l4l7.l4: busiest copy 56.55 % (range [55.31, 56.55]), quietest 14.45 % (range [14.45, 15.0]); app-1 301 (29.0 %); app-2 587 (56.55 %); app-3 150 (14.45 %)
+l4l7.l7: busiest copy 33.4 % (range [33.33, 33.4]), quietest 33.3 % (range [33.3, 33.33]); app-1 345 (33.4 %); app-2 344 (33.3 %); app-3 344 (33.3 %)
+
+fail.crashNoRetry (round 1): 1200 requests, failed 3, slow (> 500 ms) 0, p99 111.55 max 210.48; statuses {'GET 200': 930, 'POST 201': 267, 'GET 502': 3}
+    bookings {'posts': 267, 'clientOk': 267, 'clientFailed': 0, 'failedButBooked': 0, 'failedByCopy': {'app-1': 0, 'app-2': 0, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': 0}
+    nginx {'requests': 1200, 'retried': 0, 'noLiveCopy': 0, 'byFirstTry': {'app-1': 540, 'app-2': 119, 'app-3': 541}, 'errorsAtS': [9.119, 19.261, 30.285]}; events crash at 9.086 s
+    round 1: failed 3, slow 0, bookings {'posts': 267, 'clientOk': 267, 'clientFailed': 0, 'failedButBooked': 0, 'failedByCopy': {'app-1': 0, 'app-2': 0, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': 0}
+    round 2: failed 2, slow 0, bookings {'posts': 229, 'clientOk': 227, 'clientFailed': 2, 'failedButBooked': 0, 'failedByCopy': {'app-1': 0, 'app-2': 0, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': 2}
+    round 3: failed 3, slow 0, bookings {'posts': 238, 'clientOk': 237, 'clientFailed': 1, 'failedButBooked': 0, 'failedByCopy': {'app-1': 0, 'app-2': 0, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': 1}
+fail.crash (round 2): 1200 requests, failed 0, slow (> 500 ms) 0, p99 92.53 max 165.84; statuses {'POST 201': 225, 'GET 200': 975}
+    bookings {'posts': 225, 'clientOk': 225, 'clientFailed': 0, 'failedButBooked': 0, 'failedByCopy': {'app-1': 0, 'app-2': 0, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': 0}
+    nginx {'requests': 1200, 'retried': 3, 'noLiveCopy': 0, 'byFirstTry': {'app-1': 540, 'app-2': 121, 'app-3': 539}, 'errorsAtS': []}; events crash at 9.058 s
+    round 1: failed 0, slow 0, bookings {'posts': 273, 'clientOk': 273, 'clientFailed': 0, 'failedButBooked': 0, 'failedByCopy': {'app-1': 0, 'app-2': 0, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': 0}
+    round 2: failed 0, slow 0, bookings {'posts': 225, 'clientOk': 225, 'clientFailed': 0, 'failedButBooked': 0, 'failedByCopy': {'app-1': 0, 'app-2': 0, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': 0}
+    round 3: failed 0, slow 0, bookings {'posts': 245, 'clientOk': 245, 'clientFailed': 0, 'failedButBooked': 0, 'failedByCopy': {'app-1': 0, 'app-2': 0, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': 0}
+fail.frozen (round 1): 1201 requests, failed 6, slow (> 500 ms) 22, p99 2012.49 max 2063.66; statuses {'GET 200': 956, 'POST 201': 239, 'POST 504': 6}
+    bookings {'posts': 245, 'clientOk': 239, 'clientFailed': 6, 'failedButBooked': 6, 'failedByCopy': {'app-1': 0, 'app-2': 6, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': 0}
+    nginx {'requests': 1201, 'retried': 21, 'noLiveCopy': 0, 'byFirstTry': {'app-1': 492, 'app-2': 217, 'app-3': 492}, 'errorsAtS': [11.35, 11.377, 11.513, 11.651, 11.892, 12.054]}; events pause at 8.472 s, unpause at 23.813 s
+    round 1: failed 6, slow 22, bookings {'posts': 245, 'clientOk': 239, 'clientFailed': 6, 'failedButBooked': 6, 'failedByCopy': {'app-1': 0, 'app-2': 6, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': 0}
+    round 2: failed 4, slow 25, bookings {'posts': 254, 'clientOk': 250, 'clientFailed': 4, 'failedButBooked': 4, 'failedByCopy': {'app-1': 0, 'app-2': 4, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': 0}
+    round 3: failed 7, slow 20, bookings {'posts': 246, 'clientOk': 239, 'clientFailed': 7, 'failedButBooked': 7, 'failedByCopy': {'app-1': 0, 'app-2': 7, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': 0}
+fail.frozenRetryPost (round 3): 1201 requests, failed 0, slow (> 500 ms) 26, p99 2039.49 max 2184.22; statuses {'GET 200': 979, 'POST 201': 222}
+    bookings {'posts': 222, 'clientOk': 222, 'clientFailed': 0, 'failedButBooked': 0, 'failedByCopy': {'app-1': 0, 'app-2': 0, 'app-3': 0}, 'bookedTwice': 3, 'notBooked': 0}
+    nginx {'requests': 1201, 'retried': 25, 'noLiveCopy': 0, 'byFirstTry': {'app-1': 494, 'app-2': 217, 'app-3': 490}, 'errorsAtS': []}; events pause at 9.159 s, unpause at 24.474 s
+    round 1: failed 0, slow 30, bookings {'posts': 234, 'clientOk': 234, 'clientFailed': 0, 'failedButBooked': 0, 'failedByCopy': {'app-1': 0, 'app-2': 0, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': 0}
+    round 2: failed 0, slow 25, bookings {'posts': 280, 'clientOk': 280, 'clientFailed': 0, 'failedButBooked': 0, 'failedByCopy': {'app-1': 0, 'app-2': 0, 'app-3': 0}, 'bookedTwice': 9, 'notBooked': 0}
+    round 3: failed 0, slow 26, bookings {'posts': 222, 'clientOk': 222, 'clientFailed': 0, 'failedButBooked': 0, 'failedByCopy': {'app-1': 0, 'app-2': 0, 'app-3': 0}, 'bookedTwice': 3, 'notBooked': 0}
+fail.gone (round None): 1200 requests, failed 0, slow (> 500 ms) 1, p99 48.43 max 1011.6; statuses {'GET 200': 979, 'POST 201': 221}
+    bookings {'posts': 221, 'clientOk': 221, 'clientFailed': 0, 'failedButBooked': 0, 'failedByCopy': {'app-1': 0, 'app-3': 0}, 'bookedTwice': 0, 'notBooked': None}
+    nginx {'requests': 1200, 'retried': 2, 'noLiveCopy': 0, 'byFirstTry': {'app-1': 542, 'app-2': 117, 'app-3': 541}, 'errorsAtS': []}; events kill at 9.062 s

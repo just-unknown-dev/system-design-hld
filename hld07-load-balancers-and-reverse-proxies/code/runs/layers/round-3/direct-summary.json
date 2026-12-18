@@ -1,0 +1,32 @@
+{
+ "name": "layers/round-3/direct",
+ "requests": 501,
+ "perSecond": 44.24,
+ "failed": 0,
+ "slow": 0,
+ "slowMs": 1000,
+ "medMs": 0.38,
+ "p99Ms": 0.68,
+ "maxMs": 0.84,
+ "copies": {
+  "app-1": {
+   "requests": 501,
+   "sharePct": 100.0,
+   "medMs": 0.38,
+   "p99Ms": 0.68,
+   "maxMs": 0.84
+  }
+ },
+ "statuses": {
+  "GET 200": 501
+ },
+ "mode": "direct",
+ "newConnections": 200,
+ "connMedMs": 0.46,
+ "tlsMedMs": 0.0,
+ "totalMedMs": 0.47,
+ "reusedMedMs": 0.41,
+ "otherStacks": [
+  "just-asset-store"
+ ]
+}

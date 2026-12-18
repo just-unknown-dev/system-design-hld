@@ -1,0 +1,63 @@
+{
+ "name": "weights/round-2/round-robin-flat-out",
+ "requests": 1791,
+ "perSecond": 172.63,
+ "failed": 0,
+ "slow": 0,
+ "slowMs": 1000,
+ "medMs": 221.18,
+ "p99Ms": 555.16,
+ "maxMs": 688.47,
+ "copies": {
+  "app-1": {
+   "requests": 597,
+   "sharePct": 33.33,
+   "medMs": 7.79,
+   "p99Ms": 57.74,
+   "maxMs": 115.38
+  },
+  "app-2": {
+   "requests": 597,
+   "sharePct": 33.33,
+   "medMs": 238.64,
+   "p99Ms": 572.84,
+   "maxMs": 688.47
+  },
+  "app-3": {
+   "requests": 597,
+   "sharePct": 33.33,
+   "medMs": 277.68,
+   "p99Ms": 562.72,
+   "maxMs": 676.75
+  }
+ },
+ "statuses": {
+  "GET 200": 1791
+ },
+ "upstream": "round-robin",
+ "users": 32,
+ "seconds": 10,
+ "work": {
+  "app-1": {
+   "answered": 597,
+   "busySeconds": 4.594,
+   "msPerRequest": 7.69,
+   "busyPct": 44.3
+  },
+  "app-2": {
+   "answered": 597,
+   "busySeconds": 10.237,
+   "msPerRequest": 17.15,
+   "busyPct": 98.7
+  },
+  "app-3": {
+   "answered": 597,
+   "busySeconds": 10.219,
+   "msPerRequest": 17.12,
+   "busyPct": 98.5
+  }
+ },
+ "otherStacks": [
+  "just-asset-store"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "name": "weights/round-1/weighted-flat-out",
+ "requests": 2398,
+ "perSecond": 236.5,
+ "failed": 0,
+ "slow": 0,
+ "slowMs": 1000,
+ "medMs": 132.36,
+ "p99Ms": 320.7,
+ "maxMs": 453.94,
+ "copies": {
+  "app-1": {
+   "requests": 1199,
+   "sharePct": 50.0,
+   "medMs": 147.03,
+   "p99Ms": 338.7,
+   "maxMs": 453.94
+  },
+  "app-2": {
+   "requests": 600,
+   "sharePct": 25.02,
+   "medMs": 128.84,
+   "p99Ms": 259.01,
+   "maxMs": 378.7
+  },
+  "app-3": {
+   "requests": 599,
+   "sharePct": 24.98,
+   "medMs": 81.31,
+   "p99Ms": 203.28,
+   "maxMs": 315.1
+  }
+ },
+ "statuses": {
+  "GET 200": 2398
+ },
+ "upstream": "weighted",
+ "users": 32,
+ "seconds": 10,
+ "work": {
+  "app-1": {
+   "answered": 1199,
+   "busySeconds": 9.846,
+   "msPerRequest": 8.21,
+   "busyPct": 97.1
+  },
+  "app-2": {
+   "answered": 600,
+   "busySeconds": 10.009,
+   "msPerRequest": 16.68,
+   "busyPct": 98.7
+  },
+  "app-3": {
+   "answered": 599,
+   "busySeconds": 9.939,
+   "msPerRequest": 16.59,
+   "busyPct": 98.0
+  }
+ },
+ "otherStacks": [
+  "just-asset-store"
+ ]
+}

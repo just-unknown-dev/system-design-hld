@@ -1,0 +1,142 @@
+{
+ "name": "fail/round-1/crash-no-retry",
+ "requests": 1200,
+ "perSecond": 36.02,
+ "failed": 3,
+ "slow": 0,
+ "slowMs": 500,
+ "medMs": 12.18,
+ "p99Ms": 111.55,
+ "maxMs": 210.48,
+ "copies": {
+  "app-1": {
+   "requests": 540,
+   "sharePct": 45.0,
+   "medMs": 12.88,
+   "p99Ms": 112.43,
+   "maxMs": 157.08
+  },
+  "app-2": {
+   "requests": 116,
+   "sharePct": 9.67,
+   "medMs": 10.84,
+   "p99Ms": 13.53,
+   "maxMs": 16.84
+  },
+  "app-3": {
+   "requests": 541,
+   "sharePct": 45.08,
+   "medMs": 13.09,
+   "p99Ms": 118.0,
+   "maxMs": 210.48
+  }
+ },
+ "statuses": {
+  "GET 200": 930,
+  "POST 201": 267,
+  "GET 502": 3
+ },
+ "upstream": "failover-no-retry",
+ "how": "crash",
+ "events": [
+  {
+   "t": 1797355411927.7139,
+   "action": "crash",
+   "copy": "app-2",
+   "atS": 9.086
+  }
+ ],
+ "bookings": {
+  "posts": 267,
+  "clientOk": 267,
+  "clientFailed": 0,
+  "failedButBooked": 0,
+  "failedByCopy": {
+   "app-1": 0,
+   "app-2": 0,
+   "app-3": 0
+  },
+  "bookedTwice": 0,
+  "notBooked": 0
+ },
+ "addresses": {
+  "172.20.0.3:8000": "app-1",
+  "172.20.0.2:8000": "app-2",
+  "172.20.0.4:8000": "app-3"
+ },
+ "rate": 40,
+ "postPct": 20,
+ "failAtS": 8,
+ "backAfterS": null,
+ "before": {
+  "requests": 348,
+  "medMs": 10.83,
+  "p99Ms": 13.57,
+  "failed": 0
+ },
+ "nginx": {
+  "requests": 1200,
+  "retried": 0,
+  "noLiveCopy": 0,
+  "byFirstTry": {
+   "app-1": 540,
+   "app-2": 119,
+   "app-3": 541
+  },
+  "errorsAtS": [
+   9.119,
+   19.261,
+   30.285
+  ]
+ },
+ "nginxSample": [
+  {
+   "t": 1797355411961.0,
+   "s": 502,
+   "m": "GET",
+   "secs": 0.0,
+   "tried": [
+    "app-2"
+   ],
+   "ustat": [
+    "502"
+   ],
+   "id": "",
+   "raw": "1797355411.961 0.000 502 GET \"172.20.0.2:8000\" \"502\" -",
+   "atS": 9.119
+  },
+  {
+   "t": 1797355422103.0,
+   "s": 502,
+   "m": "GET",
+   "secs": 0.0,
+   "tried": [
+    "app-2"
+   ],
+   "ustat": [
+    "502"
+   ],
+   "id": "",
+   "raw": "1797355422.103 0.000 502 GET \"172.20.0.2:8000\" \"502\" -",
+   "atS": 19.261
+  },
+  {
+   "t": 1797355433127.0,
+   "s": 502,
+   "m": "GET",
+   "secs": 0.0,
+   "tried": [
+    "app-2"
+   ],
+   "ustat": [
+    "502"
+   ],
+   "id": "",
+   "raw": "1797355433.127 0.000 502 GET \"172.20.0.2:8000\" \"502\" -",
+   "atS": 30.285
+  }
+ ],
+ "otherStacks": [
+  "just-asset-store"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "name": "slow/round-2/least-conn",
+ "requests": 1200,
+ "perSecond": 49.16,
+ "failed": 0,
+ "slow": 0,
+ "slowMs": 1000,
+ "medMs": 13.76,
+ "p99Ms": 100.94,
+ "maxMs": 151.85,
+ "copies": {
+  "app-1": {
+   "requests": 485,
+   "sharePct": 40.42,
+   "medMs": 13.13,
+   "p99Ms": 34.96,
+   "maxMs": 49.27
+  },
+  "app-2": {
+   "requests": 480,
+   "sharePct": 40.0,
+   "medMs": 13.3,
+   "p99Ms": 30.47,
+   "maxMs": 59.45
+  },
+  "app-3": {
+   "requests": 235,
+   "sharePct": 19.58,
+   "medMs": 55.12,
+   "p99Ms": 136.82,
+   "maxMs": 151.85
+  }
+ },
+ "statuses": {
+  "GET 200": 1200
+ },
+ "upstream": "least-conn",
+ "rate": 60,
+ "seconds": 20,
+ "work": {
+  "app-1": {
+   "answered": 485,
+   "busySeconds": 6.208,
+   "msPerRequest": 12.8,
+   "busyPct": 25.4
+  },
+  "app-2": {
+   "answered": 480,
+   "busySeconds": 6.166,
+   "msPerRequest": 12.85,
+   "busyPct": 25.3
+  },
+  "app-3": {
+   "answered": 235,
+   "busySeconds": 13.285,
+   "msPerRequest": 56.53,
+   "busyPct": 54.4
+  }
+ },
+ "otherStacks": [
+  "just-asset-store"
+ ]
+}
