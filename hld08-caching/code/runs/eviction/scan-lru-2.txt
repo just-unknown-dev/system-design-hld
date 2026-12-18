@@ -1,0 +1,1 @@
+eviction/scan-lru-2: hit rate 46.04 % (client 46.04 %; ordinary requests 57.55 %), 1941 keys kept, 53827 evicted, 18.4 s

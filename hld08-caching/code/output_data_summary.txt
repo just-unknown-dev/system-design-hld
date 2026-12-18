@@ -1,0 +1,61 @@
+HLD08 numbers (from runs/):
+
+compare alone (40/s, 45 s, round 2, the fastest by p99): 1801 requests, avg 20.36 med 16.38 p95 38.49 p99 105.86 p99.9 266.75 max 281.49 ms, failed 0; db 1801 queries (40.02 / s), db CPU 61.5 %, app CPU 11.7 %, query med 15.7 ms, Redis hit 0.0 % (0 / 0)
+    round 1: med 16.73 p99 161.82 max 299.13 ms, db 40.02 / s, db CPU 61.9 %, hit 0.0 %
+    round 2: med 16.38 p99 105.86 max 281.49 ms, db 40.02 / s, db CPU 61.5 %, hit 0.0 %
+    round 3: med 16.93 p99 144.36 max 226.78 ms, db 40.0 / s, db CPU 64.0 %, hit 0.0 %
+compare cached (40/s, 45 s, round 3, the fastest by p99): 1801 requests, avg 1.26 med 1.01 p95 1.46 p99 14.9 p99.9 24.79 max 33.56 ms, failed 0; db 20 queries (0.44 / s), db CPU 3.6 %, app CPU 10.9 %, query med 16.3 ms, Redis hit 98.89 % (1781 / 20)
+    round 1: med 1.0 p99 17.32 max 29.72 ms, db 0.47 / s, db CPU 3.7 %, hit 98.83 %
+    round 2: med 0.99 p99 16.47 max 84.99 ms, db 0.44 / s, db CPU 3.7 %, hit 98.89 %
+    round 3: med 1.01 p99 14.9 max 33.56 ms, db 0.44 / s, db CPU 3.6 %, hit 98.89 %
+computed: {'medTimesFaster': 16.2, 'p99TimesFaster': 7.1, 'queriesTimesFewer': 90}
+
+stampede aside (50/s, TTL 10 s, 3 x 40 s): 10 expiries, queries per expiry median 14.0 mean 16.7 min 1 max 36; db queries 170 for 6002 requests; counts {'miss': 170, 'db week': 170, 'hit': 5835}
+    bursts [4, 35, 18, 36, 23, 8, 26, 10, 6, 1]
+    best round 3: med 1.37 p99 1061.9 p99.9 2177.08 max 2200.25 ms
+    round 1: med 1.55 p99 2054.75 p99.9 3457.2 max 3507.39 ms, bursts [4, 35, 18]
+    round 2: med 1.56 p99 2536.74 p99.9 4445.03 max 4514.59 ms, bursts [36, 23, 8]
+    round 3: med 1.37 p99 1061.9 p99.9 2177.08 max 2200.25 ms, bursts [26, 10, 6, 1]
+    biggest burst: {'at': 7.81, 'size': 36, 'askedOverMs': 685.1, 'slowestQueryMs': 1699.5, 'longestWaitMs': 3596.1, 'round': 2, 'slowestRequestMs': 4514.6}
+stampede lock (50/s, TTL 10 s, 3 x 40 s): 12 expiries, queries per expiry median 1.0 mean 1.17 min 1 max 2; db queries 17 for 6001 requests; counts {'miss': 17, 'db week': 17, 'hit': 5987, 'wait': 1293}
+    bursts [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 2, 1]
+    best round 2: med 1.29 p99 53.08 p99.9 214.0 max 355.13 ms
+    round 1: med 1.45 p99 55.45 p99.9 115.14 max 139.2 ms, bursts [1, 1, 1, 1]
+    round 2: med 1.29 p99 53.08 p99.9 214.0 max 355.13 ms, bursts [1, 1, 2, 1]
+    round 3: med 2.5 p99 386.68 p99.9 591.01 max 1135.99 ms, bursts [1, 1, 2, 1]
+    biggest burst: {'at': 28.617, 'size': 2, 'askedOverMs': 277.7, 'slowestQueryMs': 225.8, 'longestWaitMs': 0.1, 'round': 2, 'slowestRequestMs': 355.1}
+stampede stale (50/s, TTL 10 s, 3 x 40 s): 12 expiries, queries per expiry median 1.0 mean 1.0 min 1 max 1; db queries 15 for 6003 requests; counts {'miss': 15, 'db week': 15, 'hit': 5915, 'stale': 76}
+    bursts [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    best round 2: med 1.28 p99 2.67 p99.9 87.09 max 125.49 ms
+    round 1: med 1.48 p99 3.46 p99.9 105.68 max 143.7 ms, bursts [1, 1, 1, 1]
+    round 2: med 1.28 p99 2.67 p99.9 87.09 max 125.49 ms, bursts [1, 1, 1, 1]
+    round 3: med 1.89 p99 4.31 p99.9 153.69 max 157.41 ms, bursts [1, 1, 1, 1]
+    biggest burst: {'at': 8.042, 'size': 1, 'askedOverMs': 0.0, 'slowestQueryMs': 90.9, 'longestWaitMs': 0.0, 'round': 1, 'slowestRequestMs': 93.2}
+stampede early (50/s, TTL 10 s, 3 x 40 s): 15 expiries, queries per expiry median 2 mean 11.67 min 1 max 54; db queries 178 for 6000 requests; counts {'miss': 146, 'db week': 178, 'hit': 5825, 'early': 32}
+    bursts [41, 2, 4, 1, 1, 2, 17, 1, 42, 4, 1, 2, 2, 1, 54]
+    best round 1: med 1.67 p99 3002.98 p99.9 4263.67 max 4319.86 ms
+    round 1: med 1.67 p99 3002.98 p99.9 4263.67 max 4319.86 ms, bursts [41, 2, 4, 1, 1]
+    round 2: med 1.49 p99 3474.47 p99.9 5056.7 max 5227.58 ms, bursts [2, 17, 1, 42, 4, 1]
+    round 3: med 1.35 p99 3716.85 p99.9 4749.61 max 4781.74 ms, bursts [2, 2, 1, 54]
+    biggest burst: {'at': 37.388, 'size': 54, 'askedOverMs': 1075.7, 'slowestQueryMs': 1759.0, 'longestWaitMs': 4317.1, 'round': 3, 'slowestRequestMs': 4781.7}
+one rebuild alone (one-query expiries, lock + stale): {'medMs': 111.3, 'minMs': 77.6, 'maxMs': 470.8, 'count': 22}
+early refresh: 4 of 15 expiries let a herd through (10+ queries), 9 sent 2 or fewer; queries from misses 146, early refreshes 32
+hot key: Redis GETs a second without a local copy {'redisGetsPerSecond': 200.0, 'redisGets': 6001, 'requests': 6000, 'localHits': 0, 'dbQueries': 32, 'medMs': 1.07, 'p99Ms': 14.33}, with a 1 s local copy {'redisGetsPerSecond': 1.9, 'redisGets': 58, 'requests': 6001, 'localHits': 5944, 'dbQueries': 28, 'medMs': 0.66, 'p99Ms': 5.87}
+jitter off: 147 queries, peak 13 in 100 ms, 28 in a second; p99 21.45 max 177.56 ms
+jitter on: 137 queries, peak 4 in 100 ms, 12 in a second; p99 17.32 max 45.43 ms
+
+prices ttl-60: 119 changes, 24176 reads (402.9 / s); stale reads 19940 (82.48 %), changes seen stale 119; window med 29921.8 p99 58971.1 max 59474.3 ms, over 1 s 117; hit 99.9 %, db price queries 24 (0.4 / s); read med 0.71 p99 1.63 ms
+prices ttl-1: 119 changes, 24176 reads (402.9 / s); stale reads 1173 (4.85 %), changes seen stale 107; window med 437.6 p99 942.4 max 952.1 ms, over 1 s 0; hit 95.17 %, db price queries 1167 (19.45 / s); read med 0.78 p99 1.96 ms
+prices delete: 119 changes, 24176 reads (402.9 / s); stale reads 0 (0.0 %), changes seen stale 0; window med 0.0 p99 0.0 max 0.0 ms, over 1 s 0; hit 99.4 %, db price queries 144 (2.4 / s); read med 0.73 p99 1.65 ms
+prices write-through: 119 changes, 24176 reads (402.9 / s); stale reads 0 (0.0 %), changes seen stale 0; window med 0.0 p99 0.0 max 0.0 ms, over 1 s 0; hit 99.9 %, db price queries 24 (0.4 / s); read med 0.74 p99 1.76 ms
+prices lease: 119 changes, 24176 reads (402.9 / s); stale reads 0 (0.0 %), changes seen stale 0; window med 0.0 p99 0.0 max 0.0 ms, over 1 s 0; hit 99.2 %, db price queries 146 (2.43 / s); read med 0.74 p99 1.76 ms
+
+race delete: 3355 changes, 78471 reads, stale sets (log) 3523, found by the writer 845, reader fills 24366, refused 0; rounds [(1107, 275, 1129), (1244, 291, 1123), (1172, 279, 1103)]
+    story (round 1, room-001): [{'ms': 0.0, 'who': 'reader', 'what': 'read', 'version': 1, 'seq': None}, {'ms': 29.93, 'who': 'writer', 'what': 'saved', 'version': 2, 'seq': None}, {'ms': 32.56, 'who': 'writer', 'what': 'deleted', 'version': 2, 'seq': 9}, {'ms': 34.54, 'who': 'reader', 'what': 'stored', 'version': 1, 'seq': 10}]
+race write-through: 3703 changes, 108742 reads, stale sets (log) 0, found by the writer 0, reader fills 24, refused 0; rounds [(0, 0, 1071), (0, 0, 1070), (0, 0, 1562)]
+race lease: 3470 changes, 45550 reads, stale sets (log) 0, found by the writer 0, reader fills 9016, refused 26159; rounds [(0, 0, 1178), (0, 0, 1159), (0, 0, 1133)]
+
+eviction zipf lru: hit [65.03, 64.77, 65.15] % (mean 64.98), ordinary requests [65.03, 64.77, 65.15] % (mean 64.98), keys kept [1941, 1941, 1941], evicted [34877, 35096, 34723]
+eviction zipf lfu: hit [70.41, 70.67, 70.62] % (mean 70.57), ordinary requests [70.41, 70.67, 70.62] % (mean 70.57), keys kept [1941, 1941, 1941], evicted [29460, 29196, 29249]
+eviction scan lru: hit [46.03, 46.04, 46.31] % (mean 46.13), ordinary requests [57.54, 57.55, 57.89] % (mean 57.66), keys kept [1940, 1941, 1940], evicted [53836, 53827, 53555]
+eviction scan lfu: hit [55.05, 55.14, 55.47] % (mean 55.22), ordinary requests [68.82, 68.93, 69.34] % (mean 69.03), keys kept [1940, 1941, 1941], evicted [44817, 44729, 44399]

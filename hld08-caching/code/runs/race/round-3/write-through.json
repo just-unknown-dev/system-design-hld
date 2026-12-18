@@ -1,0 +1,10 @@
+{
+ "seconds": 20.0,
+ "readers": 16,
+ "rooms": 1,
+ "reads": 31411,
+ "changes": 1562,
+ "checks": 1561,
+ "staleFound": 0,
+ "stale": []
+}

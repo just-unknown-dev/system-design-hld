@@ -1,0 +1,31 @@
+{
+ "service": {
+  "read": "aside",
+  "write": "lease",
+  "ttl": 60.0,
+  "counts": {
+   "miss": 11869,
+   "db price": 13028,
+   "hit": 3528,
+   "fill refused": 8713
+  }
+ },
+ "settings": {
+  "READ": "aside",
+  "TTL": "60",
+  "JITTER": "0",
+  "LOCAL_TTL": "0",
+  "WRITE": "lease",
+  "PRICE_TTL": "60",
+  "DB_POOL": "10",
+  "EVENTS": "1"
+ },
+ "log": {
+  "events": 26056,
+  "readerFills": 3156,
+  "refused": 8713,
+  "changes": 1159,
+  "staleSets": 0,
+  "firstStory": null
+ }
+}

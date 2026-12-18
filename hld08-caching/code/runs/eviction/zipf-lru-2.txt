@@ -1,0 +1,1 @@
+eviction/zipf-lru-2: hit rate 64.77 % (client 64.77 %; ordinary requests 64.77 %), 1941 keys kept, 35096 evicted, 14.9 s

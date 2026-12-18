@@ -1,0 +1,1 @@
+race/round-1/write-through: 38539 reads, 1071 changes, 1070 checks, 0 old prices found in the cache

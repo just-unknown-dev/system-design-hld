@@ -1,0 +1,24 @@
+{
+ "policy": "allkeys-lru",
+ "seed": 3,
+ "scan": false,
+ "scanEvery": 5,
+ "keys": 10000,
+ "zipfS": 0.9,
+ "warmup": 20000,
+ "requests": 100000,
+ "hits": 65147,
+ "hitPct": 65.15,
+ "ordinary": 100000,
+ "ordinaryHitPct": 65.15,
+ "redis": {
+  "keyspace_hits": 65147,
+  "keyspace_misses": 34853,
+  "evicted_keys": 34723
+ },
+ "redisHitPct": 65.15,
+ "maxmemory": 4194304,
+ "usedMemory": 4193560,
+ "keysKept": 1941,
+ "seconds": 15.8
+}

@@ -1,0 +1,49 @@
+{
+ "service": {
+  "read": "none",
+  "write": "ttl",
+  "ttl": 60.0,
+  "counts": {
+   "db day": 1800
+  }
+ },
+ "dbStatements": [
+  {
+   "calls": 1800,
+   "totalMs": 35678.76,
+   "meanMs": 19.822,
+   "query": "WITH hours AS ( SELECT $1::timestamp + make_interval(hours => hour"
+  },
+  {
+   "calls": 1,
+   "totalMs": 0.05,
+   "meanMs": 0.045,
+   "query": "SELECT pg_stat_statements_reset()"
+  }
+ ],
+ "redis": {
+  "keyspace_hits": "0",
+  "keyspace_misses": "0",
+  "evicted_keys": "0",
+  "expired_keys": "0",
+  "used_memory": "1528648",
+  "redis_version": "8.12.2",
+  "commands": {
+   "ping": "calls=49,usec=66,usec_per_call=1.35,rejected_calls=0,failed_calls=0",
+   "config|resetstat": "calls=1,usec=42,usec_per_call=42.00,rejected_calls=0,failed_calls=0"
+  }
+ },
+ "dbCpuS": 30.526,
+ "appCpuS": 5.719,
+ "wallS": 47.724,
+ "settings": {
+  "READ": "none",
+  "TTL": "60",
+  "JITTER": "0",
+  "LOCAL_TTL": "0",
+  "WRITE": "ttl",
+  "PRICE_TTL": "60",
+  "DB_POOL": "10",
+  "EVENTS": "0"
+ }
+}

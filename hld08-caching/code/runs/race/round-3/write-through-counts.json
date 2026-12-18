@@ -1,0 +1,30 @@
+{
+ "service": {
+  "read": "aside",
+  "write": "write-through",
+  "ttl": 60.0,
+  "counts": {
+   "db price": 1572,
+   "miss": 10,
+   "hit": 31401
+  }
+ },
+ "settings": {
+  "READ": "aside",
+  "TTL": "60",
+  "JITTER": "0",
+  "LOCAL_TTL": "0",
+  "WRITE": "write-through",
+  "PRICE_TTL": "60",
+  "DB_POOL": "10",
+  "EVENTS": "1"
+ },
+ "log": {
+  "events": 3144,
+  "readerFills": 10,
+  "refused": 0,
+  "changes": 1562,
+  "staleSets": 0,
+  "firstStory": null
+ }
+}

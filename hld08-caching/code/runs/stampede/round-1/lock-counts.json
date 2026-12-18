@@ -1,0 +1,58 @@
+{
+ "service": {
+  "read": "lock",
+  "write": "ttl",
+  "ttl": 10.0,
+  "counts": {
+   "miss": 5,
+   "db week": 5,
+   "hit": 1996,
+   "wait": 285
+  }
+ },
+ "dbStatements": [
+  {
+   "calls": 5,
+   "totalMs": 452.58,
+   "meanMs": 90.515,
+   "query": "WITH hours AS ( SELECT d + make_interval(hours => hour) AS start "
+  },
+  {
+   "calls": 1,
+   "totalMs": 0.05,
+   "meanMs": 0.051,
+   "query": "SELECT pg_stat_statements_reset()"
+  }
+ ],
+ "redis": {
+  "keyspace_hits": "2001",
+  "keyspace_misses": "290",
+  "evicted_keys": "0",
+  "expired_keys": "4",
+  "used_memory": "1746464",
+  "redis_version": "8.12.2",
+  "commands": {
+   "ping": "calls=46,usec=87,usec_per_call=1.89,rejected_calls=0,failed_calls=0",
+   "eval": "calls=5,usec=598,usec_per_call=119.60,rejected_calls=0,failed_calls=0",
+   "client|setinfo": "calls=12,usec=7,usec_per_call=0.58,rejected_calls=0,failed_calls=0",
+   "del": "calls=5,usec=19,usec_per_call=3.80,rejected_calls=0,failed_calls=0",
+   "config|resetstat": "calls=1,usec=190,usec_per_call=190.00,rejected_calls=0,failed_calls=0",
+   "get": "calls=2291,usec=12009,usec_per_call=5.24,rejected_calls=0,failed_calls=0",
+   "hello": "calls=6,usec=63,usec_per_call=10.50,rejected_calls=0,failed_calls=0",
+   "set": "calls=295,usec=774,usec_per_call=2.62,rejected_calls=0,failed_calls=0"
+  }
+ },
+ "dbCpuS": 1.879,
+ "appCpuS": 6.714,
+ "wallS": 42.85,
+ "settings": {
+  "READ": "lock",
+  "TTL": "10",
+  "JITTER": "0",
+  "LOCAL_TTL": "0",
+  "WRITE": "ttl",
+  "PRICE_TTL": "60",
+  "DB_POOL": "10",
+  "EVENTS": "0"
+ }
+}

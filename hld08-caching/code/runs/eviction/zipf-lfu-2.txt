@@ -1,0 +1,1 @@
+eviction/zipf-lfu-2: hit rate 70.67 % (client 70.67 %; ordinary requests 70.67 %), 1941 keys kept, 29196 evicted, 14.5 s

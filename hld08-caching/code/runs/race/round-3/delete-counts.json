@@ -1,0 +1,64 @@
+{
+ "service": {
+  "read": "aside",
+  "write": "delete",
+  "ttl": 60.0,
+  "counts": {
+   "db price": 9176,
+   "miss": 8073,
+   "hit": 17797
+  }
+ },
+ "settings": {
+  "READ": "aside",
+  "TTL": "60",
+  "JITTER": "0",
+  "LOCAL_TTL": "0",
+  "WRITE": "delete",
+  "PRICE_TTL": "60",
+  "DB_POOL": "10",
+  "EVENTS": "1"
+ },
+ "log": {
+  "events": 18352,
+  "readerFills": 8073,
+  "refused": 0,
+  "changes": 1103,
+  "staleSets": 1172,
+  "firstStory": {
+   "room": "room-001",
+   "storedVersion": 6733,
+   "newerVersion": 6734,
+   "steps": [
+    {
+     "ms": 0.0,
+     "who": "reader",
+     "what": "read",
+     "version": 6733,
+     "seq": null
+    },
+    {
+     "ms": 10.73,
+     "who": "writer",
+     "what": "saved",
+     "version": 6734,
+     "seq": null
+    },
+    {
+     "ms": 22.3,
+     "who": "writer",
+     "what": "deleted",
+     "version": 6734,
+     "seq": 14
+    },
+    {
+     "ms": 23.99,
+     "who": "reader",
+     "what": "stored",
+     "version": 6733,
+     "seq": 16
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1 @@
+race/round-2/delete: 26181 reads, 1123 changes, 1122 checks, 291 old prices found in the cache

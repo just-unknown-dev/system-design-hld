@@ -1,0 +1,59 @@
+{
+ "service": {
+  "read": "aside",
+  "write": "delete",
+  "ttl": 60.0,
+  "counts": {
+   "miss": 144,
+   "db price": 263,
+   "hit": 24032
+  }
+ },
+ "dbStatements": [
+  {
+   "calls": 144,
+   "totalMs": 2.7,
+   "meanMs": 0.019,
+   "query": "SELECT cents, version FROM prices WHERE room_name = $1"
+  },
+  {
+   "calls": 119,
+   "totalMs": 5.58,
+   "meanMs": 0.047,
+   "query": "UPDATE prices SET cents = $1, version = version + $3 WHERE room_name ="
+  },
+  {
+   "calls": 1,
+   "totalMs": 0.05,
+   "meanMs": 0.045,
+   "query": "SELECT pg_stat_statements_reset()"
+  }
+ ],
+ "redis": {
+  "keyspace_hits": "24032",
+  "keyspace_misses": "144",
+  "evicted_keys": "0",
+  "expired_keys": "0",
+  "used_memory": "1677656",
+  "redis_version": "8.12.2",
+  "commands": {
+   "get": "calls=24176,usec=82818,usec_per_call=3.43,rejected_calls=0,failed_calls=0",
+   "client|setinfo": "calls=16,usec=9,usec_per_call=0.56,rejected_calls=0,failed_calls=0",
+   "config|resetstat": "calls=1,usec=93,usec_per_call=93.00,rejected_calls=0,failed_calls=0",
+   "set": "calls=144,usec=1308,usec_per_call=9.08,rejected_calls=0,failed_calls=0",
+   "ping": "calls=61,usec=68,usec_per_call=1.11,rejected_calls=0,failed_calls=0",
+   "hello": "calls=8,usec=78,usec_per_call=9.75,rejected_calls=0,failed_calls=0",
+   "del": "calls=119,usec=1090,usec_per_call=9.16,rejected_calls=0,failed_calls=0"
+  }
+ },
+ "settings": {
+  "READ": "aside",
+  "TTL": "60",
+  "JITTER": "0",
+  "LOCAL_TTL": "0",
+  "WRITE": "delete",
+  "PRICE_TTL": "60",
+  "DB_POOL": "10",
+  "EVENTS": "0"
+ }
+}

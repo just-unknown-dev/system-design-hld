@@ -1,0 +1,1 @@
+prices/lease: 24176 reads (402.9 a second), 119 price changes

@@ -1,0 +1,1 @@
+eviction/scan-lfu-2: hit rate 55.14 % (client 55.14 %; ordinary requests 68.93 %), 1941 keys kept, 44729 evicted, 16.6 s

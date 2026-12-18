@@ -1,0 +1,1 @@
+race/round-2/lease: 15397 reads, 1159 changes, 1158 checks, 0 old prices found in the cache
