@@ -1,0 +1,233 @@
+{
+ "when": "2026-12-15 16:18:17",
+ "rooms": 10,
+ "next": 3,
+ "from": "2026-12-14T09:00",
+ "query": "{\n  rooms(first: 10) {\n    name\n    bookings(from: \"2026-12-14T09:00\", first: 3) {\n      title\n    }\n  }\n}",
+ "screen": [
+  {
+   "name": "4B",
+   "titles": [
+    "Onboarding",
+    "Standup",
+    "Onboarding"
+   ]
+  },
+  {
+   "name": "Atlas",
+   "titles": [
+    "1:1",
+    "Lunch and learn",
+    "Interview"
+   ]
+  },
+  {
+   "name": "room-001",
+   "titles": [
+    "Interview",
+    "Retro",
+    "Sprint planning"
+   ]
+  },
+  {
+   "name": "room-002",
+   "titles": [
+    "Design review",
+    "Budget review",
+    "Sprint planning"
+   ]
+  },
+  {
+   "name": "room-003",
+   "titles": [
+    "Sprint planning",
+    "Retro",
+    "1:1"
+   ]
+  },
+  {
+   "name": "room-004",
+   "titles": [
+    "Onboarding",
+    "Standup",
+    "Sprint planning"
+   ]
+  },
+  {
+   "name": "room-005",
+   "titles": [
+    "Lunch and learn",
+    "Lunch and learn",
+    "Customer call"
+   ]
+  },
+  {
+   "name": "room-006",
+   "titles": [
+    "Retro",
+    "Customer call",
+    "Customer call"
+   ]
+  },
+  {
+   "name": "room-007",
+   "titles": [
+    "Design review",
+    "Standup",
+    "Lunch and learn"
+   ]
+  },
+  {
+   "name": "room-008",
+   "titles": [
+    "Interview",
+    "Sprint planning",
+    "Retro"
+   ]
+  }
+ ],
+ "rest": {
+  "requests": 11,
+  "requestBodyBytes": 0,
+  "responseBodyBytes": 5954,
+  "wireUpBytes": 1316,
+  "wireDownBytes": 7560,
+  "calls": [
+   {
+    "method": "GET",
+    "path": "/v1/rooms?limit=10",
+    "requestBodyBytes": 0,
+    "responseBodyBytes": 772
+   },
+   {
+    "method": "GET",
+    "path": "/v1/rooms/4B/bookings?from=2026-12-14T09:00&limit=3",
+    "requestBodyBytes": 0,
+    "responseBodyBytes": 496
+   },
+   {
+    "method": "GET",
+    "path": "/v1/rooms/Atlas/bookings?from=2026-12-14T09:00&limit=3",
+    "requestBodyBytes": 0,
+    "responseBodyBytes": 506
+   },
+   {
+    "method": "GET",
+    "path": "/v1/rooms/room-001/bookings?from=2026-12-14T09:00&limit=3",
+    "requestBodyBytes": 0,
+    "responseBodyBytes": 519
+   },
+   {
+    "method": "GET",
+    "path": "/v1/rooms/room-002/bookings?from=2026-12-14T09:00&limit=3",
+    "requestBodyBytes": 0,
+    "responseBodyBytes": 531
+   },
+   {
+    "method": "GET",
+    "path": "/v1/rooms/room-003/bookings?from=2026-12-14T09:00&limit=3",
+    "requestBodyBytes": 0,
+    "responseBodyBytes": 515
+   },
+   {
+    "method": "GET",
+    "path": "/v1/rooms/room-004/bookings?from=2026-12-14T09:00&limit=3",
+    "requestBodyBytes": 0,
+    "responseBodyBytes": 518
+   },
+   {
+    "method": "GET",
+    "path": "/v1/rooms/room-005/bookings?from=2026-12-14T09:00&limit=3",
+    "requestBodyBytes": 0,
+    "responseBodyBytes": 533
+   },
+   {
+    "method": "GET",
+    "path": "/v1/rooms/room-006/bookings?from=2026-12-14T09:00&limit=3",
+    "requestBodyBytes": 0,
+    "responseBodyBytes": 520
+   },
+   {
+    "method": "GET",
+    "path": "/v1/rooms/room-007/bookings?from=2026-12-14T09:00&limit=3",
+    "requestBodyBytes": 0,
+    "responseBodyBytes": 525
+   },
+   {
+    "method": "GET",
+    "path": "/v1/rooms/room-008/bookings?from=2026-12-14T09:00&limit=3",
+    "requestBodyBytes": 0,
+    "responseBodyBytes": 519
+   }
+  ],
+  "sqlQueries": 11,
+  "sql": [
+   {
+    "calls": 10,
+    "query": "SELECT r.name, b.id, b.room_name, b.title, lower(b.during), upper(b.during), b.booked_by, b.created_at FROM rooms AS r LEFT JOIN LATERAL ( SELECT * FROM bookings WHERE room_name = r.name AND lower(during) >= $1 ORDER BY lower(during) LIMIT $2 ) AS b ON $4 WHERE r.name = $3"
+   },
+   {
+    "calls": 1,
+    "query": "SELECT name, capacity FROM rooms WHERE name > $1 ORDER BY name LIMIT $2"
+   }
+  ],
+  "firstRoomAnswer": "{\"bookings\":[{\"id\":4885,\"room\":\"4B\",\"title\":\"Onboarding\",\"start\":\"2026-12-14T09:00:00\",\"end\":\"2026-12-14T10:00:00\",\"booked_by\":\"ana\",\"created_at\":\"2026-12-01T17:29:55+00:00\"},{\"id\":238,\"room\":\"4B\",\"title\":\"Standup\",\"start\":\"2026-12-14T12:00:00\",\"end\":\"2026-12-14T13:00:00\",\"booked_by\":\"ben\",\"created_at\":\"2026-12-01T08:27:46+00:00\"},{\"id\":263,\"room\":\"4B\",\"title\":\"Onboarding\",\"start\":\"2026-12-14T13:00:00\",\"end\":\"2026-12-14T14:00:00\",\"booked_by\":\"chen\",\"created_at\":\"2026-12-01T08:30:41+00:00\"}]}",
+  "roomsAnswer": "{\"rooms\":[{\"name\":\"4B\",\"capacity\":6,\"bookings\":\"/v1/rooms/4B/bookings\"},{\"name\":\"Atlas\",\"capacity\":12,\"bookings\":\"/v1/rooms/Atlas/bookings\"},{\"name\":\"room-001\",\"capacity\":8,\"bookings\":\"/v1/rooms/room-001/bookings\"},{\"name\":\"room-002\",\"capacity\":12,\"bookings\":\"/v1/rooms/room-002/bookings\"},{\"name\":\"room-003\",\"capacity\":16,\"bookings\":\"/v1/rooms/room-003/bookings\"},{\"name\":\"room-004\",\"capacity\":20,\"bookings\":\"/v1/rooms/room-004/bookings\"},{\"name\":\"room-005\",\"capacity\":4,\"bookings\":\"/v1/rooms/room-005/bookings\"},{\"name\":\"room-006\",\"capacity\":8,\"bookings\":\"/v1/rooms/room-006/bookings\"},{\"name\":\"room-007\",\"capacity\":12,\"bookings\":\"/v1/rooms/room-007/bookings\"},{\"name\":\"room-008\",\"capacity\":16,\"bookings\":\"/v1/rooms/room-008/bookings\"}],\"next_cursor\":\"WyJyb29tLTAwOCJd\"}"
+ },
+ "graphql": {
+  "naive": {
+   "requests": 1,
+   "requestBodyBytes": 128,
+   "responseBodyBytes": 1048,
+   "wireUpBytes": 270,
+   "wireDownBytes": 1195,
+   "calls": [
+    {
+     "method": "POST",
+     "path": "/graphql?loader=naive",
+     "requestBodyBytes": 128,
+     "responseBodyBytes": 1048
+    }
+   ],
+   "sqlQueries": 11,
+   "sql": [
+    {
+     "calls": 10,
+     "query": "SELECT b.id, b.room_name, b.title, lower(b.during), upper(b.during), b.booked_by, b.created_at FROM bookings AS b WHERE b.room_name = $1 AND lower(b.during) >= $2 ORDER BY lower(b.during) LIMIT $3"
+    },
+    {
+     "calls": 1,
+     "query": "SELECT name, capacity FROM rooms ORDER BY name LIMIT $1"
+    }
+   ],
+   "answer": "{\"data\":{\"rooms\":[{\"name\":\"4B\",\"bookings\":[{\"title\":\"Onboarding\"},{\"title\":\"Standup\"},{\"title\":\"Onboarding\"}]},{\"name\":\"Atlas\",\"bookings\":[{\"title\":\"1:1\"},{\"title\":\"Lunch and learn\"},{\"title\":\"Interview\"}]},{\"name\":\"room-001\",\"bookings\":[{\"title\":\"Interview\"},{\"title\":\"Retro\"},{\"title\":\"Sprint planning\"}]},{\"name\":\"room-002\",\"bookings\":[{\"title\":\"Design review\"},{\"title\":\"Budget review\"},{\"title\":\"Sprint planning\"}]},{\"name\":\"room-003\",\"bookings\":[{\"title\":\"Sprint planning\"},{\"title\":\"Retro\"},{\"title\":\"1:1\"}]},{\"name\":\"room-004\",\"bookings\":[{\"title\":\"Onboarding\"},{\"title\":\"Standup\"},{\"title\":\"Sprint planning\"}]},{\"name\":\"room-005\",\"bookings\":[{\"title\":\"Lunch and learn\"},{\"title\":\"Lunch and learn\"},{\"title\":\"Customer call\"}]},{\"name\":\"room-006\",\"bookings\":[{\"title\":\"Retro\"},{\"title\":\"Customer call\"},{\"title\":\"Customer call\"}]},{\"name\":\"room-007\",\"bookings\":[{\"title\":\"Design review\"},{\"title\":\"Standup\"},{\"title\":\"Lunch and learn\"}]},{\"name\":\"room-008\",\"bookings\":[{\"title\":\"Interview\"},{\"title\":\"Sprint planning\"},{\"title\":\"Retro\"}]}]}}"
+  },
+  "batched": {
+   "requests": 1,
+   "requestBodyBytes": 128,
+   "responseBodyBytes": 1048,
+   "wireUpBytes": 272,
+   "wireDownBytes": 1195,
+   "calls": [
+    {
+     "method": "POST",
+     "path": "/graphql?loader=batched",
+     "requestBodyBytes": 128,
+     "responseBodyBytes": 1048
+    }
+   ],
+   "sqlQueries": 2,
+   "sql": [
+    {
+     "calls": 1,
+     "query": "SELECT name, capacity FROM rooms ORDER BY name LIMIT $1"
+    },
+    {
+     "calls": 1,
+     "query": "SELECT r.name, b.id, b.room_name, b.title, lower(b.during), upper(b.during), b.booked_by, b.created_at FROM unnest($1::text[]) AS r(name) CROSS JOIN LATERAL ( SELECT * FROM bookings WHERE room_name = r.name AND lower(during) >= $2 ORDER BY lower(during) LIMIT $3 ) AS b"
+    }
+   ],
+   "answer": "{\"data\":{\"rooms\":[{\"name\":\"4B\",\"bookings\":[{\"title\":\"Onboarding\"},{\"title\":\"Standup\"},{\"title\":\"Onboarding\"}]},{\"name\":\"Atlas\",\"bookings\":[{\"title\":\"1:1\"},{\"title\":\"Lunch and learn\"},{\"title\":\"Interview\"}]},{\"name\":\"room-001\",\"bookings\":[{\"title\":\"Interview\"},{\"title\":\"Retro\"},{\"title\":\"Sprint planning\"}]},{\"name\":\"room-002\",\"bookings\":[{\"title\":\"Design review\"},{\"title\":\"Budget review\"},{\"title\":\"Sprint planning\"}]},{\"name\":\"room-003\",\"bookings\":[{\"title\":\"Sprint planning\"},{\"title\":\"Retro\"},{\"title\":\"1:1\"}]},{\"name\":\"room-004\",\"bookings\":[{\"title\":\"Onboarding\"},{\"title\":\"Standup\"},{\"title\":\"Sprint planning\"}]},{\"name\":\"room-005\",\"bookings\":[{\"title\":\"Lunch and learn\"},{\"title\":\"Lunch and learn\"},{\"title\":\"Customer call\"}]},{\"name\":\"room-006\",\"bookings\":[{\"title\":\"Retro\"},{\"title\":\"Customer call\"},{\"title\":\"Customer call\"}]},{\"name\":\"room-007\",\"bookings\":[{\"title\":\"Design review\"},{\"title\":\"Standup\"},{\"title\":\"Lunch and learn\"}]},{\"name\":\"room-008\",\"bookings\":[{\"title\":\"Interview\"},{\"title\":\"Sprint planning\"},{\"title\":\"Retro\"}]}]}}"
+  }
+ }
+}

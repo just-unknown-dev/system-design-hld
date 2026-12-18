@@ -1,0 +1,33 @@
+// HLD05: the booking service's "list a room's bookings", as a gRPC service.
+// The same question as REST's  GET /v1/rooms/{room}/bookings?from=...&limit=...
+// protoc turns this file into Python code (booking_pb2.py, booking_pb2_grpc.py) for the server and the client.
+syntax = "proto3";
+
+package booking.v1;
+
+import "google/protobuf/timestamp.proto";
+
+service BookingService {
+  // A room's bookings from a moment on, in time order.
+  rpc ListBookings(ListBookingsRequest) returns (ListBookingsResponse);
+}
+
+message ListBookingsRequest {
+  string room = 1;
+  google.protobuf.Timestamp from_time = 2;  // REST's ?from=  ("from" is a keyword in Python)
+  int32 limit = 3;
+}
+
+message Booking {
+  int64 id = 1;
+  string room = 2;
+  string title = 3;
+  google.protobuf.Timestamp start = 4;
+  google.protobuf.Timestamp end = 5;
+  string booked_by = 6;
+  google.protobuf.Timestamp created_at = 7;
+}
+
+message ListBookingsResponse {
+  repeated Booking bookings = 1;
+}

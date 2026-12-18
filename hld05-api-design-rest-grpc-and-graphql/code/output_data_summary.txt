@@ -1,0 +1,36 @@
+HLD05 numbers (from runs/):
+
+retry orders noKeys (seed 1): actions=1000, maxTries=6, tries=1228, dropped=228, retried=181, gaveUp=0, replayed=0, inProgress=0, ordersMade=1110, extraOrders=110, chargedOnce=900, chargedTwice=90, chargedThreePlus=10, chargedMoreThanOnce=100, notOrdered=0, network={'connections': 1228, 'ok': 1000, 'lose_request': 118, 'lose_answer': 110, 'loseRequestPct': 10.0, 'loseAnswerPct': 10.0}, seconds=6.9
+    spread over seeds [1, 2, 3]: {'extraOrders': [110, 129, 125], 'chargedMoreThanOnce': [100, 113, 116], 'chargedTwice': [90, 99, 109], 'chargedThreePlus': [10, 14, 7], 'dropped': [228, 243, 252]}; network {'lose_request': [118, 114, 126], 'lose_answer': [110, 129, 126], 'ok': [1000, 1000, 999]}
+retry orders keys (seed 1): actions=1000, maxTries=6, tries=1228, dropped=228, retried=181, gaveUp=0, replayed=100, inProgress=0, ordersMade=1000, extraOrders=0, chargedOnce=1000, chargedTwice=0, chargedThreePlus=0, chargedMoreThanOnce=0, notOrdered=0, network={'connections': 1228, 'ok': 1000, 'lose_request': 118, 'lose_answer': 110, 'loseRequestPct': 10.0, 'loseAnswerPct': 10.0}, seconds=7.9
+    spread over seeds [1, 2, 3]: {'extraOrders': [0, 0, 0], 'chargedMoreThanOnce': [0, 0, 0], 'chargedTwice': [0, 0, 0], 'chargedThreePlus': [0, 0, 0], 'dropped': [228, 243, 252]}; network {'lose_request': [118, 114, 126], 'lose_answer': [110, 129, 126], 'ok': [1000, 1000, 999]}
+retry bookings noKeys (seed 1): actions=1000, maxTries=6, tries=1228, dropped=228, retried=181, gaveUp=0, replayed=0, inProgress=0, bookingsMade=1000, told201=900, told409=100, false409=100, true409=0, notBooked=0, network={'connections': 1228, 'ok': 1000, 'lose_request': 118, 'lose_answer': 110, 'loseRequestPct': 10.0, 'loseAnswerPct': 10.0}, seconds=8.8
+    spread over seeds [1, 2, 3]: {'false409': [100, 113, 116], 'told201': [900, 887, 883], 'bookingsMade': [1000, 1000, 1000], 'dropped': [228, 243, 252]}; network {'lose_request': [118, 114, 126], 'lose_answer': [110, 129, 126], 'ok': [1000, 1000, 999]}
+retry bookings keys (seed 1): actions=1000, maxTries=6, tries=1228, dropped=228, retried=181, gaveUp=0, replayed=100, inProgress=0, bookingsMade=1000, told201=1000, told409=0, false409=0, true409=0, notBooked=0, network={'connections': 1228, 'ok': 1000, 'lose_request': 118, 'lose_answer': 110, 'loseRequestPct': 10.0, 'loseAnswerPct': 10.0}, seconds=8.0
+    spread over seeds [1, 2, 3]: {'false409': [0, 0, 0], 'told201': [1000, 1000, 999], 'bookingsMade': [1000, 1000, 1000], 'dropped': [228, 243, 252]}; network {'lose_request': [118, 114, 126], 'lose_answer': [110, 129, 126], 'ok': [1000, 1000, 999]}
+retry computed: {'expectedExtraPerAction': 0.125, 'expectedExtra': 125, 'loseAnswerPct': 10.0, 'loseRequestPct': 10.0}
+race: pairs 500, orders made [500, 500, 500], duplicates [0, 0, 0], 409 in progress seen [500, 500, 499], pairs that saw one [500, 500, 499]
+
+scroll offset (seed 1, 25 pages of 20): shown 500, duplicates 48, skipped 1, new bookings 49, cancelled 3 (2 already passed); spread {'duplicates': [48, 37, 44], 'skipped': [1, 1, 0], 'newBookings': [49, 39, 47], 'cancelled': [3, 6, 6]}
+scroll cursor (seed 1, 25 pages of 20): shown 500, duplicates 0, skipped 0, new bookings 49, cancelled 3 (2 already passed); spread {'duplicates': [0, 0, 0], 'skipped': [0, 0, 0], 'newBookings': [49, 39, 47], 'cancelled': [3, 6, 6]}
+
+deep: 1,005,493 rows (1,000,000 added in 147.8 s); median of 11 calls, fastest of 5 rounds
+    page      1 (offset       0): offset 0.675 ms [0.72, 0.675, 0.803, 0.817, 0.85], cursor 0.729 ms [0.844, 0.769, 0.729, 0.804, 0.879]
+    page     10 (offset     180): offset 0.709 ms [0.723, 0.709, 0.836, 0.868, 0.848], cursor 0.705 ms [0.891, 0.705, 0.763, 0.915, 0.857]
+    page    100 (offset    1980): offset 0.925 ms [1.032, 0.925, 1.098, 1.291, 1.176], cursor 0.693 ms [0.693, 0.756, 0.81, 0.937, 0.748]
+    page   1000 (offset   19980): offset 3.455 ms [3.836, 3.455, 4.418, 5.227, 4.582], cursor 0.734 ms [0.915, 0.812, 0.857, 1.034, 0.734]
+    page  10000 (offset  199980): offset 30.112 ms [31.411, 30.112, 34.703, 39.442, 35.988], cursor 0.723 ms [0.81, 0.723, 0.907, 0.931, 0.822]
+    page  50000 (offset  999980): offset 178.642 ms [186.392, 178.642, 217.78, 208.998, 206.327], cursor 0.845 ms [1.091, 0.845, 1.586, 0.95, 0.961]
+    explain page 50000: offset read 1,000,000 rows, cursor read 20; ratio 211x
+
+wire: body bytes {'json': 3234, 'jsonGzip': 592, 'grpc': 984} (grpc frame 989), ratios {'grpcOfJson': 0.304, 'gzipOfJson': 0.183}
+    on the wire json: 119.0 up + 3381.0 down = 3500.0 bytes a call
+    on the wire jsonGzip: 115.0 up + 762.0 down = 877.0 bytes a call
+    on the wire grpc: 71.5 up + 1048.3 down = 1119.9 bytes a call
+    time json: median 0.781 ms (p99 1.214, 1238.6 / s, round 3); rounds [0.84, 0.843, 0.781, 0.829, 0.842]
+    time jsonGzip: median 0.86 ms (p99 1.22, 1131.0 / s, round 3); rounds [1.26, 0.935, 0.86, 1.147, 0.888]
+    time grpc: median 1.297 ms (p99 1.826, 753.9 / s, round 5); rounds [1.374, 1.336, 1.683, 1.315, 1.297]
+
+screen rest: 11 requests, request bodies 0 B, answers 5954 B, wire 1316 up / 7560 down, SQL queries 11
+screen graphqlNaive: 1 requests, request bodies 128 B, answers 1048 B, wire 270 up / 1195 down, SQL queries 11
+screen graphqlBatched: 1 requests, request bodies 128 B, answers 1048 B, wire 272 up / 1195 down, SQL queries 2

@@ -1,0 +1,245 @@
+{
+ "when": "2026-12-15 14:37:31",
+ "room": "4B",
+ "from": "2026-12-14T09:00",
+ "limit": 20,
+ "ids": [
+  4885,
+  238,
+  263,
+  3276,
+  1677,
+  1263,
+  3777,
+  661,
+  3206,
+  4786,
+  4209,
+  4370,
+  4737,
+  5091,
+  2532,
+  4818,
+  3245,
+  2867,
+  448,
+  3334
+ ],
+ "calls": 1000,
+ "warmup": 100,
+ "bodyBytes": {
+  "json": 3234,
+  "json-gzip": 592,
+  "grpc": 984
+ },
+ "grpcFrameBytes": 989,
+ "jsonBody": "{\"bookings\":[{\"id\":4885,\"room\":\"4B\",\"title\":\"Onboarding\",\"start\":\"2026-12-14T09:00:00\",\"end\":\"2026-12-14T10:00:00\",\"booked_by\":\"ana\",\"created_at\":\"2026-12-01T17:29:55+00:00\"},{\"id\":238,\"room\":\"4B\",\"title\":\"Standup\",\"start\":\"2026-12-14T12:00:00\",\"end\":\"2026-12-14T13:00:00\",\"booked_by\":\"ben\",\"created_at\":\"2026-12-01T08:27:46+00:00\"},{\"id\":263,\"room\":\"4B\",\"title\":\"Onboarding\",\"start\":\"2026-12-14T13:00:00\",\"end\":\"2026-12-14T14:00:00\",\"booked_by\":\"chen\",\"created_at\":\"2026-12-01T08:30:41+00:00\"},{\"id\":3276,\"room\":\"4B\",\"title\":\"Interview\",\"start\":\"2026-12-15T09:00:00\",\"end\":\"2026-12-15T10:00:00\",\"booked_by\":\"gus\",\"created_at\":\"2026-12-01T14:22:12+00:00\"},{\"id\":1677,\"room\":\"4B\",\"title\":\"1:1\",\"start\":\"2026-12-15T10:00:00\",\"end\":\"2026-12-15T11:00:00\",\"booked_by\":\"dara\",\"created_at\":\"2026-12-01T11:15:39+00:00\"},{\"id\":1263,\"room\":\"4B\",\"title\":\"Interview\",\"start\":\"2026-12-15T11:00:00\",\"end\":\"2026-12-15T12:00:00\",\"booked_by\":\"ana\",\"created_at\":\"2026-12-01T10:27:21+00:00\"},{\"id\":3777,\"room\":\"4B\",\"title\":\"Budget review\",\"start\":\"2026-12-15T12:00:00\",\"end\":\"2026-12-15T13:00:00\",\"booked_by\":\"dara\",\"created_at\":\"2026-12-01T15:20:39+00:00\"},{\"id\":661,\"room\":\"4B\",\"title\":\"1:1\",\"start\":\"2026-12-15T13:00:00\",\"end\":\"2026-12-15T14:00:00\",\"booked_by\":\"hana\",\"created_at\":\"2026-12-01T09:17:07+00:00\"},{\"id\":3206,\"room\":\"4B\",\"title\":\"Sprint planning\",\"start\":\"2026-12-15T14:00:00\",\"end\":\"2026-12-15T15:00:00\",\"booked_by\":\"ana\",\"created_at\":\"2026-12-01T14:14:02+00:00\"},{\"id\":4786,\"room\":\"4B\",\"title\":\"1:1\",\"start\":\"2026-12-16T12:00:00\",\"end\":\"2026-12-16T13:00:00\",\"booked_by\":\"chen\",\"created_at\":\"2026-12-01T17:18:22+00:00\"},{\"id\":4209,\"room\":\"4B\",\"title\":\"Retro\",\"start\":\"2026-12-16T13:00:00\",\"end\":\"2026-12-16T14:00:00\",\"booked_by\":\"ben\",\"created_at\":\"2026-12-01T16:11:03+00:00\"},{\"id\":4370,\"room\":\"4B\",\"title\":\"Interview\",\"start\":\"2026-12-17T09:00:00\",\"end\":\"2026-12-17T10:00:00\",\"booked_by\":\"hana\",\"created_at\":\"2026-12-01T16:29:50+00:00\"},{\"id\":4737,\"room\":\"4B\",\"title\":\"Design review\",\"start\":\"2026-12-17T11:00:00\",\"end\":\"2026-12-17T12:00:00\",\"booked_by\":\"farah\",\"created_at\":\"2026-12-01T17:12:39+00:00\"},{\"id\":5091,\"room\":\"4B\",\"title\":\"Sprint planning\",\"start\":\"2026-12-18T10:00:00\",\"end\":\"2026-12-18T11:00:00\",\"booked_by\":\"chen\",\"created_at\":\"2026-12-01T17:53:57+00:00\"},{\"id\":2532,\"room\":\"4B\",\"title\":\"Retro\",\"start\":\"2026-12-18T11:00:00\",\"end\":\"2026-12-18T12:00:00\",\"booked_by\":\"ben\",\"created_at\":\"2026-12-01T12:55:24+00:00\"},{\"id\":4818,\"room\":\"4B\",\"title\":\"1:1\",\"start\":\"2026-12-18T15:00:00\",\"end\":\"2026-12-18T16:00:00\",\"booked_by\":\"eli\",\"created_at\":\"2026-12-01T17:22:06+00:00\"},{\"id\":3245,\"room\":\"4B\",\"title\":\"Onboarding\",\"start\":\"2026-12-21T11:00:00\",\"end\":\"2026-12-21T12:00:00\",\"booked_by\":\"ana\",\"created_at\":\"2026-12-01T14:18:35+00:00\"},{\"id\":2867,\"room\":\"4B\",\"title\":\"Retro\",\"start\":\"2026-12-21T12:00:00\",\"end\":\"2026-12-21T13:00:00\",\"booked_by\":\"farah\",\"created_at\":\"2026-12-01T13:34:29+00:00\"},{\"id\":448,\"room\":\"4B\",\"title\":\"Onboarding\",\"start\":\"2026-12-21T15:00:00\",\"end\":\"2026-12-21T16:00:00\",\"booked_by\":\"hana\",\"created_at\":\"2026-12-01T08:52:16+00:00\"},{\"id\":3334,\"room\":\"4B\",\"title\":\"Sprint planning\",\"start\":\"2026-12-22T14:00:00\",\"end\":\"2026-12-22T15:00:00\",\"booked_by\":\"ana\",\"created_at\":\"2026-12-01T14:28:58+00:00\"}]}",
+ "protobufText": "bookings {\n  id: 4885\n  room: \"4B\"\n  title: \"Onboarding\"\n  start {\n    seconds: 1797238800\n  }\n  end {\n    seconds: 1797242400\n  }\n  booked_by: \"ana\"\n  created_at {\n    seconds: 1796146195\n  }\n}\nbookings {\n  id: 238\n  room: \"4B\"\n  title: \"Standup\"\n  start {\n    seconds: 1797249600\n  }\n  end {\n    seconds: 1797253200\n  }\n  booked_by: \"ben\"\n  created_at {\n    seconds: 1796113666\n  }\n}\nbookings {\n  id: 263\n  room: \"4B\"\n  title: \"Onboarding\"\n  start {\n    seconds: 1797253200\n  }\n  end {\n    seconds: 1797256800\n  }\n  booked_by: \"chen\"\n  created_at {\n    seconds: 1796113841\n  }\n}\nbookings {\n  id: 3276\n  room: \"4B\"\n  title: \"Interview\"\n  start {\n    seconds: 1797325200\n  }\n  end {\n    seconds: 1797328800\n  }\n  booked_by: \"gus\"\n  created_at {\n    seconds: 1796134932\n  }\n}\nbookings {\n  id: 1677\n  room: \"4B\"\n  title: \"1:1\"\n  start {\n    seconds: 1797328800\n  }\n  end {\n    seconds: 1797332400\n  }\n  booked_by: \"dara\"\n  created_at {\n    seconds: 1796123739\n  }\n}\nbookings {\n  id: 1263\n  room: \"4B\"\n  title: \"Interview\"\n  start {\n    seconds: 1797332400\n  }\n  end {\n    seconds: 1797336000\n  }\n  booked_by: \"ana\"\n  created_at {\n    seconds: 1796120841\n  }\n}\nbookings {\n  id: 3777\n  room: \"4B\"\n  title: \"Budget review\"\n  start {\n    seconds: 1797336000\n  }\n  end {\n    seconds: 1797339600\n  }\n  booked_by: \"dara\"\n  created_at {\n    seconds: 1796138439\n  }\n}\nbookings {\n  id: 661\n  room: \"4B\"\n  title: \"1:1\"\n  start {\n    seconds: 1797339600\n  }\n  end {\n    seconds: 1797343200\n  }\n  booked_by: \"hana\"\n  created_at {\n    seconds: 1796116627\n  }\n}\nbookings {\n  id: 3206\n  room: \"4B\"\n  title: \"Sprint planning\"\n  start {\n    seconds: 1797343200\n  }\n  end {\n    seconds: 1797346800\n  }\n  booked_by: \"ana\"\n  created_at {\n    seconds: 1796134442\n  }\n}\nbookings {\n  id: 4786\n  room: \"4B\"\n  title: \"1:1\"\n  start {\n    seconds: 1797422400\n  }\n  end {\n    seconds: 1797426000\n  }\n  booked_by: \"chen\"\n  created_at {\n    seconds: 1796145502\n  }\n}\nbookings {\n  id: 4209\n  room: \"4B\"\n  title: \"Retro\"\n  start {\n    seconds: 1797426000\n  }\n  end {\n    seconds: 1797429600\n  }\n  booked_by: \"ben\"\n  created_at {\n    seconds: 1796141463\n  }\n}\nbookings {\n  id: 4370\n  room: \"4B\"\n  title: \"Interview\"\n  start {\n    seconds: 1797498000\n  }\n  end {\n    seconds: 1797501600\n  }\n  booked_by: \"hana\"\n  created_at {\n    seconds: 1796142590\n  }\n}\nbookings {\n  id: 4737\n  room: \"4B\"\n  title: \"Design review\"\n  start {\n    seconds: 1797505200\n  }\n  end {\n    seconds: 1797508800\n  }\n  booked_by: \"farah\"\n  created_at {\n    seconds: 1796145159\n  }\n}\nbookings {\n  id: 5091\n  room: \"4B\"\n  title: \"Sprint planning\"\n  start {\n    seconds: 1797588000\n  }\n  end {\n    seconds: 1797591600\n  }\n  booked_by: \"chen\"\n  created_at {\n    seconds: 1796147637\n  }\n}\nbookings {\n  id: 2532\n  room: \"4B\"\n  title: \"Retro\"\n  start {\n    seconds: 1797591600\n  }\n  end {\n    seconds: 1797595200\n  }\n  booked_by: \"ben\"\n  created_at {\n    seconds: 1796129724\n  }\n}\nbookings {\n  id: 4818\n  room: \"4B\"\n  title: \"1:1\"\n  start {\n    seconds: 1797606000\n  }\n  end {\n    seconds: 1797609600\n  }\n  booked_by: \"eli\"\n  created_at {\n    seconds: 1796145726\n  }\n}\nbookings {\n  id: 3245\n  room: \"4B\"\n  title: \"Onboarding\"\n  start {\n    seconds: 1797850800\n  }\n  end {\n    seconds: 1797854400\n  }\n  booked_by: \"ana\"\n  created_at {\n    seconds: 1796134715\n  }\n}\nbookings {\n  id: 2867\n  room: \"4B\"\n  title: \"Retro\"\n  start {\n    seconds: 1797854400\n  }\n  end {\n    seconds: 1797858000\n  }\n  booked_by: \"farah\"\n  created_at {\n    seconds: 1796132069\n  }\n}\nbookings {\n  id: 448\n  room: \"4B\"\n  title: \"Onboarding\"\n  start {\n    seconds: 1797865200\n  }\n  end {\n    seconds: 1797868800\n  }\n  booked_by: \"hana\"\n  created_at {\n    seconds: 1796115136\n  }\n}\nbookings {\n  id: 3334\n  room: \"4B\"\n  title: \"Sprint planning\"\n  start {\n    seconds: 1797948000\n  }\n  end {\n    seconds: 1797951600\n  }\n  booked_by: \"ana\"\n  created_at {\n    seconds: 1796135338\n  }\n}\n",
+ "protobufHex": "0a30089526120234421a0a4f6e626f617264696e6722060890e0fed8062a0608a0fcfed8063203616e613a06089388bcd8060a2d08ee01120234421a075374616e647570220608c0b4ffd8062a0608d0d0ffd806320362656e3a0608828abad8060a31088702120234421a0a4f6e626f617264696e67220608d0d0ffd8062a0608e0ecffd80632046368656e3a0608b18bbad8060a2f08cc19120234421a09496e74657276696577220608908384d9062a0608a09f84d90632036775733a060894b0bbd8060a2a088d0d120234421a03313a31220608a09f84d9062a0608b0bb84d9063204646172613a0608dbd8bad8060a2f08ef09120234421a09496e74657276696577220608b0bb84d9062a0608c0d784d9063203616e613a060889c2bad8060a3408c11d120234421a0d42756467657420726576696577220608c0d784d9062a0608d0f384d9063204646172613a0608c7cbbbd8060a2a089505120234421a03313a31220608d0f384d9062a0608e08f85d906320468616e613a060893a1bad8060a35088619120234421a0f537072696e7420706c616e6e696e67220608e08f85d9062a0608f0ab85d9063203616e613a0608aaacbbd8060a2a08b225120234421a03313a31220608c0fa89d9062a0608d0968ad90632046368656e3a0608de82bcd8060a2b08f120120234421a05526574726f220608d0968ad9062a0608e0b28ad906320362656e3a060897e3bbd8060a30089222120234421a09496e7465727669657722060890c98ed9062a0608a0e58ed906320468616e613a0608feebbbd8060a35088125120234421a0d44657369676e20726576696577220608b0818fd9062a0608c09d8fd906320566617261683a06088780bcd8060a3608e327120234421a0f537072696e7420706c616e6e696e67220608a08894d9062a0608b0a494d90632046368656e3a0608b593bcd8060a2b08e413120234421a05526574726f220608b0a494d9062a0608c0c094d906320362656e3a0608bc87bbd8060a2908d225120234421a03313a31220608f09495d9062a060880b195d9063203656c693a0608be84bcd8060a3008ad19120234421a0a4f6e626f617264696e67220608b08da4d9062a0608c0a9a4d9063203616e613a0608bbaebbd8060a2d08b316120234421a05526574726f220608c0a9a4d9062a0608d0c5a4d906320566617261683a0608e599bbd8060a3108c003120234421a0a4f6e626f617264696e67220608f0fda4d9062a0608809aa5d906320468616e613a0608c095bad8060a3508861a120234421a0f537072696e7420706c616e6e696e67220608e084aad9062a0608f0a0aad9063203616e613a0608aab3bbd806",
+ "wire": {
+  "json": {
+   "calls": 1000,
+   "connections": 1,
+   "upBytes": 119000,
+   "downBytes": 3381000,
+   "upPerCall": 119.0,
+   "downPerCall": 3381.0,
+   "totalPerCall": 3500.0
+  },
+  "json-gzip": {
+   "calls": 1000,
+   "connections": 1,
+   "upBytes": 115000,
+   "downBytes": 762000,
+   "upPerCall": 115.0,
+   "downPerCall": 762.0,
+   "totalPerCall": 877.0
+  },
+  "grpc": {
+   "calls": 1000,
+   "connections": 1,
+   "upBytes": 71523,
+   "downBytes": 1048331,
+   "upPerCall": 71.5,
+   "downPerCall": 1048.3,
+   "totalPerCall": 1119.9
+  }
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "order": [
+    "json-gzip",
+    "grpc",
+    "json"
+   ],
+   "json-gzip": {
+    "calls": 1000,
+    "medMs": 1.26,
+    "meanMs": 1.386,
+    "p99Ms": 2.382,
+    "minMs": 0.706,
+    "maxMs": 31.639,
+    "perSecond": 720.8
+   },
+   "grpc": {
+    "calls": 1000,
+    "medMs": 1.374,
+    "meanMs": 1.415,
+    "p99Ms": 2.043,
+    "minMs": 1.088,
+    "maxMs": 2.414,
+    "perSecond": 706.4
+   },
+   "json": {
+    "calls": 1000,
+    "medMs": 0.84,
+    "meanMs": 0.869,
+    "p99Ms": 1.353,
+    "minMs": 0.616,
+    "maxMs": 4.909,
+    "perSecond": 1150.0
+   }
+  },
+  {
+   "round": 2,
+   "order": [
+    "grpc",
+    "json",
+    "json-gzip"
+   ],
+   "grpc": {
+    "calls": 1000,
+    "medMs": 1.336,
+    "meanMs": 1.412,
+    "p99Ms": 2.77,
+    "minMs": 1.021,
+    "maxMs": 3.182,
+    "perSecond": 707.9
+   },
+   "json": {
+    "calls": 1000,
+    "medMs": 0.843,
+    "meanMs": 0.858,
+    "p99Ms": 1.248,
+    "minMs": 0.613,
+    "maxMs": 1.789,
+    "perSecond": 1164.3
+   },
+   "json-gzip": {
+    "calls": 1000,
+    "medMs": 0.935,
+    "meanMs": 0.967,
+    "p99Ms": 1.394,
+    "minMs": 0.71,
+    "maxMs": 18.703,
+    "perSecond": 1033.6
+   }
+  },
+  {
+   "round": 3,
+   "order": [
+    "json",
+    "json-gzip",
+    "grpc"
+   ],
+   "json": {
+    "calls": 1000,
+    "medMs": 0.781,
+    "meanMs": 0.807,
+    "p99Ms": 1.214,
+    "minMs": 0.584,
+    "maxMs": 11.017,
+    "perSecond": 1238.6
+   },
+   "json-gzip": {
+    "calls": 1000,
+    "medMs": 0.86,
+    "meanMs": 0.884,
+    "p99Ms": 1.22,
+    "minMs": 0.655,
+    "maxMs": 19.066,
+    "perSecond": 1131.0
+   },
+   "grpc": {
+    "calls": 1000,
+    "medMs": 1.683,
+    "meanMs": 1.727,
+    "p99Ms": 2.751,
+    "minMs": 1.164,
+    "maxMs": 3.403,
+    "perSecond": 578.5
+   }
+  },
+  {
+   "round": 4,
+   "order": [
+    "json-gzip",
+    "grpc",
+    "json"
+   ],
+   "json-gzip": {
+    "calls": 1000,
+    "medMs": 1.147,
+    "meanMs": 1.182,
+    "p99Ms": 1.745,
+    "minMs": 0.825,
+    "maxMs": 11.506,
+    "perSecond": 845.7
+   },
+   "grpc": {
+    "calls": 1000,
+    "medMs": 1.315,
+    "meanMs": 1.345,
+    "p99Ms": 1.905,
+    "minMs": 1.014,
+    "maxMs": 2.399,
+    "perSecond": 742.9
+   },
+   "json": {
+    "calls": 1000,
+    "medMs": 0.829,
+    "meanMs": 0.846,
+    "p99Ms": 1.252,
+    "minMs": 0.612,
+    "maxMs": 3.418,
+    "perSecond": 1181.0
+   }
+  },
+  {
+   "round": 5,
+   "order": [
+    "grpc",
+    "json",
+    "json-gzip"
+   ],
+   "grpc": {
+    "calls": 1000,
+    "medMs": 1.297,
+    "meanMs": 1.326,
+    "p99Ms": 1.826,
+    "minMs": 0.998,
+    "maxMs": 2.325,
+    "perSecond": 753.9
+   },
+   "json": {
+    "calls": 1000,
+    "medMs": 0.842,
+    "meanMs": 0.854,
+    "p99Ms": 1.363,
+    "minMs": 0.604,
+    "maxMs": 1.604,
+    "perSecond": 1169.5
+   },
+   "json-gzip": {
+    "calls": 1000,
+    "medMs": 0.888,
+    "meanMs": 0.932,
+    "p99Ms": 1.326,
+    "minMs": 0.696,
+    "maxMs": 27.899,
+    "perSecond": 1072.7
+   }
+  }
+ ]
+}

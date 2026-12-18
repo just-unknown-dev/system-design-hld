@@ -1,0 +1,109 @@
+# HLD05: one booking service, three API styles, and a network that drops connections.
+#   docker compose up -d --wait api        REST (/v1, /v2) and GraphQL (/graphql) on http://localhost:18050
+#   docker compose up -d --wait rpc        the same "list a room's bookings" over gRPC (booking.proto)
+#   docker compose up -d --wait proxy      a flaky network in front of the API (drops 10 % of requests, 10 % of answers)
+#   docker compose up -d --wait meter-rest meter-rpc    proxies that count the bytes on the wire
+#   docker compose run --rm client python retry.py …    the experiments (client/*.py)
+# Every image is pinned to the exact build used for the video. Keep the episode folders side by side:
+# the database schema and the base image come from HLD01's folder.
+name: hld05
+
+x-app: &app
+  # HLD01's image (Python 3.14.10, psycopg 3.3.8) + grpcio, grpcio-tools, protobuf, graphql-core: docker compose build api
+  image: hld05-app
+  cpus: 1
+  mem_limit: 512m
+  depends_on:
+    db:
+      condition: service_healthy
+
+x-db-url: &db-url postgresql://postgres:hld05-local-only@db/booking
+
+services:
+  base:
+    # HLD01's booking service image (hld01-app), which ours builds on: docker compose build base
+    build: ../../hld01-what-is-high-level-design/code/app
+    image: hld01-app
+    profiles: ["build"]
+
+  db:
+    # PostgreSQL 16.8: HLD01's schema, this episode's additions (db/api.sql) and an office's bookings (db/seed.sql)
+    image: postgres:16.8-alpine@sha256:3b057e1c2c6dfee60a30950096f3fab33be141dbb0fdd7af3d477083de94166c
+    command: ["postgres", "-c", "shared_preload_libraries=pg_stat_statements", "-c", "max_wal_size=512MB"]
+    environment:
+      POSTGRES_PASSWORD: hld05-local-only
+      POSTGRES_DB: booking
+    volumes:
+      - ../../hld01-what-is-high-level-design/code/db/schema.sql:/docker-entrypoint-initdb.d/1-schema.sql:ro
+      - ./db/api.sql:/docker-entrypoint-initdb.d/2-api.sql:ro
+      - ./db/seed.sql:/docker-entrypoint-initdb.d/3-seed.sql:ro
+    tmpfs:
+      - /var/lib/postgresql/data   # a fresh, empty database every time it starts
+    cpus: 2
+    mem_limit: 3g
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "booking"]  # over TCP: ready once seeded
+      interval: 1s
+      retries: 60
+
+  api:
+    # REST + GraphQL (app/api.py), 1 CPU
+    <<: *app
+    build: ./app
+    hostname: api
+    command: ["python", "api.py"]
+    environment:
+      DATABASE_URL: *db-url
+    ports:
+      - "127.0.0.1:18050:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)"]
+      interval: 1s
+      retries: 30
+
+  rpc:
+    # gRPC (app/rpc_server.py), 1 CPU
+    <<: *app
+    hostname: rpc
+    command: ["python", "rpc_server.py"]
+    environment:
+      DATABASE_URL: *db-url
+
+  proxy:
+    # the flaky network (app/netproxy.py): client -> proxy:8080 -> api:8000
+    <<: *app
+    hostname: proxy
+    command: ["python", "netproxy.py"]
+    environment:
+      MODE: flaky
+      UPSTREAM: api:8000
+      LOSE_REQUEST_PCT: ${LOSE_REQUEST_PCT:-10}
+      LOSE_ANSWER_PCT: ${LOSE_ANSWER_PCT:-10}
+    depends_on: [api]
+
+  meter-rest:
+    # counts the bytes on the wire to and from the REST API
+    <<: *app
+    hostname: meter-rest
+    command: ["python", "netproxy.py"]
+    environment: {MODE: count, UPSTREAM: "api:8000"}
+    depends_on: [api]
+
+  meter-rpc:
+    # counts the bytes on the wire to and from the gRPC service
+    <<: *app
+    hostname: meter-rpc
+    command: ["python", "netproxy.py"]
+    environment: {MODE: count, UPSTREAM: "rpc:50051"}
+    depends_on: [rpc]
+
+  client:
+    # the experiments (client/*.py); results go to runs/
+    <<: *app
+    profiles: ["client"]
+    volumes:
+      - ./client:/client:ro
+      - ./runs:/runs
+    working_dir: /client
+    environment:
+      DATABASE_URL: *db-url

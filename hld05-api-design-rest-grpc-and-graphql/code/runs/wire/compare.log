@@ -1,0 +1,24 @@
+json {'calls': 1000, 'connections': 1, 'upBytes': 119000, 'downBytes': 3381000, 'upPerCall': 119.0, 'downPerCall': 3381.0, 'totalPerCall': 3500.0}
+json-gzip {'calls': 1000, 'connections': 1, 'upBytes': 115000, 'downBytes': 762000, 'upPerCall': 115.0, 'downPerCall': 762.0, 'totalPerCall': 877.0}
+grpc {'calls': 1000, 'connections': 1, 'upBytes': 71523, 'downBytes': 1048331, 'upPerCall': 71.5, 'downPerCall': 1048.3, 'totalPerCall': 1119.9}
+round 1 json-gzip: median 1.26 ms, 720.8 / s
+round 1 grpc: median 1.374 ms, 706.4 / s
+round 1 json: median 0.84 ms, 1150.0 / s
+round 2 grpc: median 1.336 ms, 707.9 / s
+round 2 json: median 0.843 ms, 1164.3 / s
+round 2 json-gzip: median 0.935 ms, 1033.6 / s
+round 3 json: median 0.781 ms, 1238.6 / s
+round 3 json-gzip: median 0.86 ms, 1131.0 / s
+round 3 grpc: median 1.683 ms, 578.5 / s
+round 4 json-gzip: median 1.147 ms, 845.7 / s
+round 4 grpc: median 1.315 ms, 742.9 / s
+round 4 json: median 0.829 ms, 1181.0 / s
+round 5 grpc: median 1.297 ms, 753.9 / s
+round 5 json: median 0.842 ms, 1169.5 / s
+round 5 json-gzip: median 0.888 ms, 1072.7 / s
+saved runs/wire/compare.json
+ Container hld05-db-1 Running 
+ Container hld05-db-1 Waiting 
+ Container hld05-db-1 Healthy 
+ Container hld05-client-run-ed16fa785f57 Creating 
+ Container hld05-client-run-ed16fa785f57 Created 

@@ -1,0 +1,7 @@
+saved runs/retry/bookings-no-keys-seed2.json
+{"when": "2026-12-15 14:32:58", "kind": "bookings", "keys": false, "seed": 2, "actions": 1000, "seconds": 7.5, "maxTries": 6, "network": {"connections": 1243, "ok": 1000, "lose_request": 114, "lose_answer": 129, "loseRequestPct": 10.0, "loseAnswerPct": 10.0}, "tries": 1243, "dropped": 243, "retried": 191, "gaveUp": 0, "replayed": 0, "inProgress": 0, "bookingsMade": 1000, "told201": 887, "told409": 113, "false409": 113, "true409": 0, "notBooked": 0}
+ Container hld05-db-1 Running 
+ Container hld05-db-1 Waiting 
+ Container hld05-db-1 Healthy 
+ Container hld05-client-run-3fab0e05edb2 Creating 
+ Container hld05-client-run-3fab0e05edb2 Created 

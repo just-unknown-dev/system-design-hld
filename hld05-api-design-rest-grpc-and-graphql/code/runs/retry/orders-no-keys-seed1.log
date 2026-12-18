@@ -1,0 +1,7 @@
+saved runs/retry/orders-no-keys-seed1.json
+{"when": "2026-12-15 14:31:47", "kind": "orders", "keys": false, "seed": 1, "actions": 1000, "seconds": 6.9, "maxTries": 6, "network": {"connections": 1228, "ok": 1000, "lose_request": 118, "lose_answer": 110, "loseRequestPct": 10.0, "loseAnswerPct": 10.0}, "tries": 1228, "dropped": 228, "retried": 181, "gaveUp": 0, "replayed": 0, "inProgress": 0, "ordersMade": 1110, "extraOrders": 110, "chargedOnce": 900, "chargedTwice": 90, "chargedThreePlus": 10, "chargedMoreThanOnce": 100, "notOrdered": 0}
+ Container hld05-db-1 Running 
+ Container hld05-db-1 Waiting 
+ Container hld05-db-1 Healthy 
+ Container hld05-client-run-e733eca1120c Creating 
+ Container hld05-client-run-e733eca1120c Created 

@@ -1,0 +1,8 @@
+offset {"mode": "offset", "pages": 25, "rowsShown": 500, "uniqueRows": 452, "duplicates": 48, "skipped": 1, "newBookings": 49, "cancelled": 3, "cancelledPassed": 2, "newRowsShown": 0, "deepestOldRow": 454}
+cursor {"mode": "cursor", "pages": 25, "rowsShown": 500, "uniqueRows": 500, "duplicates": 0, "skipped": 0, "newBookings": 49, "cancelled": 3, "cancelledPassed": 2, "newRowsShown": 0, "deepestOldRow": 501}
+saved runs/scroll/seed-1.json
+ Container hld05-db-1 Running 
+ Container hld05-db-1 Waiting 
+ Container hld05-db-1 Healthy 
+ Container hld05-client-run-40c4c8529ece Creating 
+ Container hld05-client-run-40c4c8529ece Created 

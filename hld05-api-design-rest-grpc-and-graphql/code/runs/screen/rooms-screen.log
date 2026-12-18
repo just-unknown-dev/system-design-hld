@@ -1,0 +1,9 @@
+naive {'requests': 1, 'requestBodyBytes': 128, 'responseBodyBytes': 1048, 'wireUpBytes': 270, 'wireDownBytes': 1195, 'sqlQueries': 11}
+batched {'requests': 1, 'requestBodyBytes': 128, 'responseBodyBytes': 1048, 'wireUpBytes': 272, 'wireDownBytes': 1195, 'sqlQueries': 2}
+rest {'requests': 11, 'requestBodyBytes': 0, 'responseBodyBytes': 5954, 'wireUpBytes': 1316, 'wireDownBytes': 7560, 'sqlQueries': 11}
+saved runs/screen/rooms-screen.json
+ Container hld05-db-1 Running 
+ Container hld05-db-1 Waiting 
+ Container hld05-db-1 Healthy 
+ Container hld05-client-run-cd0e097c2b19 Creating 
+ Container hld05-client-run-cd0e097c2b19 Created 

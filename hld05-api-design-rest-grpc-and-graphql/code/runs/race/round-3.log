@@ -1,0 +1,7 @@
+saved runs/race/round-3.json
+{"when": "2026-12-15 14:26:32", "round": 3, "pairs": 500, "requests": 1499, "seconds": 50.4, "ordersMade": 500, "duplicates": 0, "meetingsWithOneOrder": 500, "sameOrderBothCopies": 500, "answers": {"201": 500, "201 replayed": 500, "409 in progress": 499}, "pairsThatSaw409": 499}
+ Container hld05-db-1 Running 
+ Container hld05-db-1 Waiting 
+ Container hld05-db-1 Healthy 
+ Container hld05-client-run-d77843e42d2a Creating 
+ Container hld05-client-run-d77843e42d2a Created 

@@ -1,0 +1,37 @@
+1005493 bookings (147.8 s to add 1000000)
+round 1 page 1: offset 0.72 ms, cursor 0.844 ms
+round 1 page 10: offset 0.723 ms, cursor 0.891 ms
+round 1 page 100: offset 1.032 ms, cursor 0.693 ms
+round 1 page 1000: offset 3.836 ms, cursor 0.915 ms
+round 1 page 10000: offset 31.411 ms, cursor 0.81 ms
+round 1 page 50000: offset 186.392 ms, cursor 1.091 ms
+round 2 page 50000: offset 178.642 ms, cursor 0.845 ms
+round 2 page 10000: offset 30.112 ms, cursor 0.723 ms
+round 2 page 1000: offset 3.455 ms, cursor 0.812 ms
+round 2 page 100: offset 0.925 ms, cursor 0.756 ms
+round 2 page 10: offset 0.709 ms, cursor 0.705 ms
+round 2 page 1: offset 0.675 ms, cursor 0.769 ms
+round 3 page 1: offset 0.803 ms, cursor 0.729 ms
+round 3 page 10: offset 0.836 ms, cursor 0.763 ms
+round 3 page 100: offset 1.098 ms, cursor 0.81 ms
+round 3 page 1000: offset 4.418 ms, cursor 0.857 ms
+round 3 page 10000: offset 34.703 ms, cursor 0.907 ms
+round 3 page 50000: offset 217.78 ms, cursor 1.586 ms
+round 4 page 50000: offset 208.998 ms, cursor 0.95 ms
+round 4 page 10000: offset 39.442 ms, cursor 0.931 ms
+round 4 page 1000: offset 5.227 ms, cursor 1.034 ms
+round 4 page 100: offset 1.291 ms, cursor 0.937 ms
+round 4 page 10: offset 0.868 ms, cursor 0.915 ms
+round 4 page 1: offset 0.817 ms, cursor 0.804 ms
+round 5 page 1: offset 0.85 ms, cursor 0.879 ms
+round 5 page 10: offset 0.848 ms, cursor 0.857 ms
+round 5 page 100: offset 1.176 ms, cursor 0.748 ms
+round 5 page 1000: offset 4.582 ms, cursor 0.734 ms
+round 5 page 10000: offset 35.988 ms, cursor 0.822 ms
+round 5 page 50000: offset 206.327 ms, cursor 0.961 ms
+saved runs/deep/pages.json
+ Container hld05-db-1 Running 
+ Container hld05-db-1 Waiting 
+ Container hld05-db-1 Healthy 
+ Container hld05-client-run-51d089eced16 Creating 
+ Container hld05-client-run-51d089eced16 Created 
