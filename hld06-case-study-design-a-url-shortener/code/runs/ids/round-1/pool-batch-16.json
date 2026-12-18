@@ -1,0 +1,1 @@
+{"method": "pool-batch", "creators": 16, "seconds": 6.0, "creates": 16212, "perSecond": 2702.0, "medMs": 5.3, "p99Ms": 12.232, "maxMs": 317.517, "retries": 0}

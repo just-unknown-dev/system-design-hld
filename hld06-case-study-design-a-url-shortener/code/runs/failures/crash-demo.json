@@ -1,0 +1,18 @@
+{
+ "clicks": 1000,
+ "read": 1000,
+ "savedBeforeCrash": 1000,
+ "rowsAfterCrash": 1000,
+ "pendingAfterCrash": 1000,
+ "writerLog": [
+  {
+   "t": 1797349928.949,
+   "batch": 1000,
+   "written": 0,
+   "skipped": 1000,
+   "replay": true
+  }
+ ],
+ "rowsAfterRestart": 1000,
+ "pendingAfterRestart": 0
+}

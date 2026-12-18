@@ -1,0 +1,3 @@
+The browser for the 301 / 302 check: the Claude desktop app's built-in browser pane (Chromium), 2026-12-15.
+User agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Claude/18.19841.1 Chrome/156.0.8078.100 Safari/537.36 MSIX
+How: the short link opened five times as a new navigation each time (the address entered again, not a reload); the same browser profile, cache not cleared between the five.

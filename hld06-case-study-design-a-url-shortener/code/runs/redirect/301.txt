@@ -1,0 +1,17 @@
+$ POST /links  {"url": "https://www.example.com/news/2026/12/winter-sale"}
+HTTP/1.1 201 Created
+Server: BaseHTTP/0.6 Python/3.14.10
+Date: Tue, 15 Dec 2026 15:48:56 GMT
+Content-Type: application/json
+Content-Length: 145
+
+{"code": "c4ca423", "short_url": "http://localhost:18060/c4ca423", "url": "https://www.example.com/news/2026/12/winter-sale", "expires_at": null}
+
+$ GET /c4ca423
+HTTP/1.1 301 Moved Permanently
+Server: BaseHTTP/0.6 Python/3.14.10
+Date: Tue, 15 Dec 2026 15:48:56 GMT
+Location: https://www.example.com/news/2026/12/winter-sale
+Content-Length: 0
+
+

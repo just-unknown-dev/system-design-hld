@@ -1,0 +1,21 @@
+{
+ "mode": "off",
+ "redirected": 60000,
+ "rows": 0,
+ "drainSeconds": 0.0,
+ "delayMs": null,
+ "wal": {
+  "records": 1.0,
+  "bytes": 50.0,
+  "writes": 1.0,
+  "syncs": 1.0,
+  "syncMs": 2.002
+ },
+ "writerBatches": 0,
+ "biggestBatch": 0,
+ "cpuUsec": {
+  "db": 1740696,
+  "app": 28657983,
+  "writer": 35805
+ }
+}

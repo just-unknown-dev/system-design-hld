@@ -1,0 +1,15 @@
+TRAFFIC
+  new links a month    100,000,000 (assume)
+  writes per second    100,000,000 / 2,592,000 s = 38.58   (envelope: / 2.5 million = 40)
+  read : write         100 : 1 (assume)
+  reads per second     3,858.0   (envelope: 4,000)
+  at the peak (x10)    38,580 reads / s   (envelope: 40,000)
+STORAGE
+  one link             7 + 100 + 8 + 8 = 123 B, x2 for overhead = 246 B
+  links in 5 years     100,000,000 x 12 x 5 = 6,000,000,000
+  storage              6,000,000,000 x 246 B = 1.5 TB
+BANDWIDTH
+  redirects            3,858.0 / s x 300 B = 1.2 MB / s
+CODE LENGTH
+  62^6                 56,800,235,584
+  62^7                 3,521,614,606,208 = 587 x the links in 5 years

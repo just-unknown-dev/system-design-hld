@@ -1,0 +1,28 @@
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 60000   1482.991391/s
+    checks_succeeded...: 100.00% 60000 out of 60000
+    checks_failed......: 0.00%   0 out of 60000
+
+    ✓ 302 with a Location
+
+    HTTP
+    http_req_duration..............: avg=1.13ms   min=325.67µs med=916.74µs p(90)=1.92ms   p(95)=2.39ms   p(99)=4.13ms   p(99.9)=8.85ms   max=15.45ms
+      { expected_response:true }...: avg=1.13ms   min=325.67µs med=916.74µs p(90)=1.92ms   p(95)=2.39ms   p(99)=4.13ms   p(99.9)=8.85ms   max=15.45ms
+    http_req_failed................: 0.00%  0 out of 60000
+    http_reqs......................: 60000  1482.991391/s
+
+    EXECUTION
+    iteration_duration.............: avg=102.04ms min=669.03µs med=71.49ms  p(90)=233.12ms p(95)=301.18ms p(99)=459.62ms p(99.9)=683.29ms max=1.24s  
+    iterations.....................: 60000  1482.991391/s
+    vus............................: 149    min=133        max=175
+    vus_max........................: 375    min=375        max=375
+
+    NETWORK
+    data_received..................: 13 MB  324 kB/s
+    data_sent......................: 4.3 MB 105 kB/s
+
+
+

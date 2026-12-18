@@ -1,0 +1,25 @@
+{
+ "mode": "sync",
+ "redirected": 60000,
+ "rows": 60000,
+ "drainSeconds": 0.4,
+ "delayMs": {
+  "medMs": 0.04,
+  "p99Ms": 0.11,
+  "maxMs": 3.43
+ },
+ "wal": {
+  "records": 178850.0,
+  "bytes": 17663162.0,
+  "writes": 42898.0,
+  "syncs": 42897.0,
+  "syncMs": 22799.615
+ },
+ "writerBatches": 0,
+ "biggestBatch": 0,
+ "cpuUsec": {
+  "db": 20353450,
+  "app": 65052877,
+  "writer": 56711
+ }
+}

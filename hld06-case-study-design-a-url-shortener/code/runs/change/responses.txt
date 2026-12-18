@@ -1,0 +1,80 @@
+$ POST /links  {"url": "https://www.example.com/shop/summer-collection?utm_source=newsletter", "alias": "summer-sale"}
+HTTP/1.1 201 Created
+Server: BaseHTTP/0.6 Python/3.14.10
+Date: Tue, 15 Dec 2026 15:49:21 GMT
+Content-Type: application/json
+Content-Length: 173
+
+{"code": "summer-sale", "short_url": "http://localhost:18060/summer-sale", "url": "https://www.example.com/shop/summer-collection?utm_source=newsletter", "expires_at": null}
+
+$ GET /summer-sale
+HTTP/1.1 302 Found
+Server: BaseHTTP/0.6 Python/3.14.10
+Date: Tue, 15 Dec 2026 15:49:21 GMT
+Location: https://www.example.com/shop/summer-collection?utm_source=newsletter
+Content-Length: 0
+
+
+$ POST /links  {"url": "https://www.example.com/another-page", "alias": "summer-sale"}
+HTTP/1.1 409 Conflict
+Server: BaseHTTP/0.6 Python/3.14.10
+Date: Tue, 15 Dec 2026 15:49:21 GMT
+Content-Type: application/json
+Content-Length: 41
+
+{"error": "alias 'summer-sale' is taken"}
+
+$ POST /links  {"url": "https://www.example.com/shop/summer-collection?utm_source=newsletter", "alias": "admin"}
+HTTP/1.1 400 Bad Request
+Server: BaseHTTP/0.6 Python/3.14.10
+Date: Tue, 15 Dec 2026 15:49:21 GMT
+Content-Type: application/json
+Content-Length: 38
+
+{"error": "alias 'admin' is reserved"}
+
+$ POST /links  {"url": "https://www.example.com/shop/summer-collection?utm_source=newsletter", "alias": "no spaces!"}
+HTTP/1.1 400 Bad Request
+Server: BaseHTTP/0.6 Python/3.14.10
+Date: Tue, 15 Dec 2026 15:49:21 GMT
+Content-Type: application/json
+Content-Length: 51
+
+{"error": "alias: 3 to 30 letters, digits, - or _"}
+
+$ POST /links  {"url": "https://www.example.com/flash-deal", "expires_at": "2026-12-15T15:49:23+00:00"}
+HTTP/1.1 201 Created
+Server: BaseHTTP/0.6 Python/3.14.10
+Date: Tue, 15 Dec 2026 15:49:21 GMT
+Content-Type: application/json
+Content-Length: 154
+
+{"code": "e4da3b7", "short_url": "http://localhost:18060/e4da3b7", "url": "https://www.example.com/flash-deal", "expires_at": "2026-12-15T15:49:23+00:00"}
+
+$ GET /e4da3b7
+HTTP/1.1 302 Found
+Server: BaseHTTP/0.6 Python/3.14.10
+Date: Tue, 15 Dec 2026 15:49:21 GMT
+Location: https://www.example.com/flash-deal
+Content-Length: 0
+
+
+# 2026-12-15T15:49:23+00:00: after it expired
+$ GET /e4da3b7
+HTTP/1.1 410 Gone
+Server: BaseHTTP/0.6 Python/3.14.10
+Date: Tue, 15 Dec 2026 15:49:23 GMT
+Content-Type: application/json
+Content-Length: 34
+
+{"error": "this link has expired"}
+
+$ GET /zzzzzzz
+HTTP/1.1 404 Not Found
+Server: BaseHTTP/0.6 Python/3.14.10
+Date: Tue, 15 Dec 2026 15:49:23 GMT
+Content-Type: application/json
+Content-Length: 25
+
+{"error": "no such link"}
+

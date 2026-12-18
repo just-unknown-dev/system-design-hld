@@ -1,0 +1,25 @@
+{
+ "mode": "queue",
+ "redirected": 60002,
+ "rows": 60002,
+ "drainSeconds": 0.3,
+ "delayMs": {
+  "medMs": 55.47,
+  "p99Ms": 102.56,
+  "maxMs": 108.38
+ },
+ "wal": {
+  "records": 180708.0,
+  "bytes": 13124601.0,
+  "writes": 412.0,
+  "syncs": 411.0,
+  "syncMs": 383.415
+ },
+ "writerBatches": 407,
+ "biggestBatch": 179,
+ "cpuUsec": {
+  "db": 3567312,
+  "app": 39327284,
+  "writer": 1517963
+ }
+}

@@ -1,0 +1,1 @@
+{"method": "counter", "creators": 1, "seconds": 6.0, "creates": 12388, "perSecond": 2064.7, "medMs": 0.458, "p99Ms": 1.044, "maxMs": 5.994, "retries": 0}
