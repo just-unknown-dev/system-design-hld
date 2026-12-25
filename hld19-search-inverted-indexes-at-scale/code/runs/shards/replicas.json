@@ -1,0 +1,154 @@
+{
+ "health": {
+  "cluster_name": "docker-cluster",
+  "status": "yellow",
+  "timed_out": false,
+  "number_of_nodes": 1,
+  "number_of_data_nodes": 1,
+  "discovered_master": true,
+  "discovered_cluster_manager": true,
+  "active_primary_shards": 4,
+  "active_shards": 4,
+  "relocating_shards": 0,
+  "initializing_shards": 0,
+  "unassigned_shards": 4,
+  "delayed_unassigned_shards": 0,
+  "number_of_pending_tasks": 0,
+  "number_of_in_flight_fetch": 0,
+  "task_max_waiting_in_queue_millis": 0,
+  "active_shards_percent_as_number": 73.33333333333333
+ },
+ "shards": [
+  {
+   "index": "bookings_s4",
+   "shard": "0",
+   "prirep": "p",
+   "state": "STARTED",
+   "docs": "250073",
+   "store": "27841075",
+   "node": "ebc664bfee7f",
+   "unassigned.reason": null
+  },
+  {
+   "index": "bookings_s4",
+   "shard": "0",
+   "prirep": "r",
+   "state": "UNASSIGNED",
+   "docs": null,
+   "store": null,
+   "node": null,
+   "unassigned.reason": "REPLICA_ADDED"
+  },
+  {
+   "index": "bookings_s4",
+   "shard": "1",
+   "prirep": "p",
+   "state": "STARTED",
+   "docs": "249754",
+   "store": "27798204",
+   "node": "ebc664bfee7f",
+   "unassigned.reason": null
+  },
+  {
+   "index": "bookings_s4",
+   "shard": "1",
+   "prirep": "r",
+   "state": "UNASSIGNED",
+   "docs": null,
+   "store": null,
+   "node": null,
+   "unassigned.reason": "REPLICA_ADDED"
+  },
+  {
+   "index": "bookings_s4",
+   "shard": "2",
+   "prirep": "p",
+   "state": "STARTED",
+   "docs": "250116",
+   "store": "27847051",
+   "node": "ebc664bfee7f",
+   "unassigned.reason": null
+  },
+  {
+   "index": "bookings_s4",
+   "shard": "2",
+   "prirep": "r",
+   "state": "UNASSIGNED",
+   "docs": null,
+   "store": null,
+   "node": null,
+   "unassigned.reason": "REPLICA_ADDED"
+  },
+  {
+   "index": "bookings_s4",
+   "shard": "3",
+   "prirep": "p",
+   "state": "STARTED",
+   "docs": "250057",
+   "store": "27809875",
+   "node": "ebc664bfee7f",
+   "unassigned.reason": null
+  },
+  {
+   "index": "bookings_s4",
+   "shard": "3",
+   "prirep": "r",
+   "state": "UNASSIGNED",
+   "docs": null,
+   "store": null,
+   "node": null,
+   "unassigned.reason": "REPLICA_ADDED"
+  }
+ ],
+ "allocation": {
+  "index": "bookings_s4",
+  "shard": 0,
+  "primary": false,
+  "current_state": "unassigned",
+  "unassigned_info": {
+   "reason": "REPLICA_ADDED",
+   "at": "2026-12-24T12:52:16.203Z",
+   "last_allocation_status": "no_attempt"
+  },
+  "can_allocate": "no",
+  "allocate_explanation": "cannot allocate because allocation is not permitted to any of the nodes",
+  "node_allocation_decisions": [
+   {
+    "node_id": "NPXXXGt6S9eo2dBeNRb0ow",
+    "node_name": "ebc664bfee7f",
+    "transport_address": "172.20.0.2:9300",
+    "node_attributes": {
+     "shard_indexing_pressure_enabled": "true"
+    },
+    "node_decision": "no",
+    "deciders": [
+     {
+      "decider": "same_shard",
+      "decision": "NO",
+      "explanation": "a copy of this shard is already allocated to this node [[bookings_s4][0], node[NPXXXGt6S9eo2dBeNRb0ow], [P], s[STARTED], a[id=zkXL3p0kTqaRQJHgF1bvMA]]"
+     }
+    ]
+   }
+  ]
+ },
+ "catText": "index       shard prirep state        docs node\nbookings_s4 0     p      STARTED    250073 ebc664bfee7f\nbookings_s4 0     r      UNASSIGNED        \nbookings_s4 1     p      STARTED    249754 ebc664bfee7f\nbookings_s4 1     r      UNASSIGNED        \nbookings_s4 2     p      STARTED    250116 ebc664bfee7f\nbookings_s4 2     r      UNASSIGNED        \nbookings_s4 3     p      STARTED    250057 ebc664bfee7f\nbookings_s4 3     r      UNASSIGNED        \n",
+ "after": {
+  "cluster_name": "docker-cluster",
+  "status": "green",
+  "timed_out": false,
+  "number_of_nodes": 1,
+  "number_of_data_nodes": 1,
+  "discovered_master": true,
+  "discovered_cluster_manager": true,
+  "active_primary_shards": 4,
+  "active_shards": 4,
+  "relocating_shards": 0,
+  "initializing_shards": 0,
+  "unassigned_shards": 0,
+  "delayed_unassigned_shards": 0,
+  "number_of_pending_tasks": 0,
+  "number_of_in_flight_fetch": 0,
+  "task_max_waiting_in_queue_millis": 0,
+  "active_shards_percent_as_number": 100.0
+ }
+}

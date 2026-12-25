@@ -1,0 +1,6 @@
+{
+ "refreshes": 32,
+ "seconds": 31.64,
+ "interval": "1s",
+ "refreshEachBatch": false
+}

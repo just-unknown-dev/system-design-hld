@@ -1,0 +1,5234 @@
+{
+ "docs": 1000000,
+ "meeting": {
+  "like": 207874,
+  "ilike": 336272,
+  "forms": {
+   "meeting": 190106,
+   "Meeting": 92009,
+   "meetings": 20278,
+   "Meetings": 50677,
+   "MEETING": 10170,
+   "meet": 0,
+   "Meet": 60645,
+   "meets": 80163,
+   "met": 40633
+  },
+  "anyForm": 431988,
+  "metOnly": 25420,
+  "opensearch": 431988,
+  "opensearchMeetings": 431988,
+  "missedByLike": 128398,
+  "missedByIlike": 95716,
+  "missedExample": [
+   9,
+   "Legal all-hands",
+   "Meetings run long, so the room is booked for an hour."
+  ]
+ },
+ "review": {
+  "ilike": 260637,
+  "wordForms": 210073,
+  "onlyInside": 50564,
+  "opensearch": 210073,
+  "insideExample": [
+   25,
+   "Billing Team Meeting",
+   "Preview the slides before Friday."
+  ]
+ },
+ "new": {
+  "word": 20266,
+  "newsOnly": 49508,
+  "opensearch": 69774,
+  "newsExample": [
+   17,
+   "Meeting with Coldbrook",
+   "News and updates from the search team."
+  ]
+ },
+ "plainCounts": {
+  "budget": {
+   "ilike": 111819,
+   "opensearch": 111819
+  },
+  "projector": {
+   "ilike": 28709,
+   "opensearch": 28709
+  },
+  "whiteboard": {
+   "ilike": 20745,
+   "opensearch": 20745
+  },
+  "planning": {
+   "ilike": 82109,
+   "opensearch": 219238
+  },
+  "interview": {
+   "ilike": 132271,
+   "opensearch": 132271
+  }
+ },
+ "analyze": {
+  "sample": "Weekly Meetings: payments team\nFollow-up from last week's meeting. The team meets every Monday.",
+  "chain": [
+   {
+    "type": "stemmer",
+    "language": "possessive_english"
+   },
+   "lowercase",
+   {
+    "type": "stop",
+    "stopwords": "_english_"
+   },
+   {
+    "type": "stemmer",
+    "language": "english"
+   }
+  ],
+  "explain": {
+   "detail": {
+    "custom_analyzer": true,
+    "charfilters": [],
+    "tokenizer": {
+     "name": "standard",
+     "tokens": [
+      {
+       "token": "Weekly",
+       "start_offset": 0,
+       "end_offset": 6,
+       "type": "<ALPHANUM>",
+       "position": 0,
+       "bytes": "[57 65 65 6b 6c 79]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "Meetings",
+       "start_offset": 7,
+       "end_offset": 15,
+       "type": "<ALPHANUM>",
+       "position": 1,
+       "bytes": "[4d 65 65 74 69 6e 67 73]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "payments",
+       "start_offset": 17,
+       "end_offset": 25,
+       "type": "<ALPHANUM>",
+       "position": 2,
+       "bytes": "[70 61 79 6d 65 6e 74 73]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "team",
+       "start_offset": 26,
+       "end_offset": 30,
+       "type": "<ALPHANUM>",
+       "position": 3,
+       "bytes": "[74 65 61 6d]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "Follow",
+       "start_offset": 31,
+       "end_offset": 37,
+       "type": "<ALPHANUM>",
+       "position": 4,
+       "bytes": "[46 6f 6c 6c 6f 77]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "up",
+       "start_offset": 38,
+       "end_offset": 40,
+       "type": "<ALPHANUM>",
+       "position": 5,
+       "bytes": "[75 70]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "from",
+       "start_offset": 41,
+       "end_offset": 45,
+       "type": "<ALPHANUM>",
+       "position": 6,
+       "bytes": "[66 72 6f 6d]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "last",
+       "start_offset": 46,
+       "end_offset": 50,
+       "type": "<ALPHANUM>",
+       "position": 7,
+       "bytes": "[6c 61 73 74]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "week's",
+       "start_offset": 51,
+       "end_offset": 57,
+       "type": "<ALPHANUM>",
+       "position": 8,
+       "bytes": "[77 65 65 6b 27 73]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "meeting",
+       "start_offset": 58,
+       "end_offset": 65,
+       "type": "<ALPHANUM>",
+       "position": 9,
+       "bytes": "[6d 65 65 74 69 6e 67]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "The",
+       "start_offset": 67,
+       "end_offset": 70,
+       "type": "<ALPHANUM>",
+       "position": 10,
+       "bytes": "[54 68 65]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "team",
+       "start_offset": 71,
+       "end_offset": 75,
+       "type": "<ALPHANUM>",
+       "position": 11,
+       "bytes": "[74 65 61 6d]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "meets",
+       "start_offset": 76,
+       "end_offset": 81,
+       "type": "<ALPHANUM>",
+       "position": 12,
+       "bytes": "[6d 65 65 74 73]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "every",
+       "start_offset": 82,
+       "end_offset": 87,
+       "type": "<ALPHANUM>",
+       "position": 13,
+       "bytes": "[65 76 65 72 79]",
+       "positionLength": 1,
+       "termFrequency": 1
+      },
+      {
+       "token": "Monday",
+       "start_offset": 88,
+       "end_offset": 94,
+       "type": "<ALPHANUM>",
+       "position": 14,
+       "bytes": "[4d 6f 6e 64 61 79]",
+       "positionLength": 1,
+       "termFrequency": 1
+      }
+     ]
+    },
+    "tokenfilters": [
+     {
+      "name": "__anonymous__stemmer",
+      "tokens": [
+       {
+        "token": "Weekly",
+        "start_offset": 0,
+        "end_offset": 6,
+        "type": "<ALPHANUM>",
+        "position": 0,
+        "bytes": "[57 65 65 6b 6c 79]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "Meetings",
+        "start_offset": 7,
+        "end_offset": 15,
+        "type": "<ALPHANUM>",
+        "position": 1,
+        "bytes": "[4d 65 65 74 69 6e 67 73]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "payments",
+        "start_offset": 17,
+        "end_offset": 25,
+        "type": "<ALPHANUM>",
+        "position": 2,
+        "bytes": "[70 61 79 6d 65 6e 74 73]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "team",
+        "start_offset": 26,
+        "end_offset": 30,
+        "type": "<ALPHANUM>",
+        "position": 3,
+        "bytes": "[74 65 61 6d]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "Follow",
+        "start_offset": 31,
+        "end_offset": 37,
+        "type": "<ALPHANUM>",
+        "position": 4,
+        "bytes": "[46 6f 6c 6c 6f 77]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "up",
+        "start_offset": 38,
+        "end_offset": 40,
+        "type": "<ALPHANUM>",
+        "position": 5,
+        "bytes": "[75 70]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "from",
+        "start_offset": 41,
+        "end_offset": 45,
+        "type": "<ALPHANUM>",
+        "position": 6,
+        "bytes": "[66 72 6f 6d]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "last",
+        "start_offset": 46,
+        "end_offset": 50,
+        "type": "<ALPHANUM>",
+        "position": 7,
+        "bytes": "[6c 61 73 74]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "week",
+        "start_offset": 51,
+        "end_offset": 57,
+        "type": "<ALPHANUM>",
+        "position": 8,
+        "bytes": "[77 65 65 6b]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "meeting",
+        "start_offset": 58,
+        "end_offset": 65,
+        "type": "<ALPHANUM>",
+        "position": 9,
+        "bytes": "[6d 65 65 74 69 6e 67]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "The",
+        "start_offset": 67,
+        "end_offset": 70,
+        "type": "<ALPHANUM>",
+        "position": 10,
+        "bytes": "[54 68 65]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "team",
+        "start_offset": 71,
+        "end_offset": 75,
+        "type": "<ALPHANUM>",
+        "position": 11,
+        "bytes": "[74 65 61 6d]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "meets",
+        "start_offset": 76,
+        "end_offset": 81,
+        "type": "<ALPHANUM>",
+        "position": 12,
+        "bytes": "[6d 65 65 74 73]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "every",
+        "start_offset": 82,
+        "end_offset": 87,
+        "type": "<ALPHANUM>",
+        "position": 13,
+        "bytes": "[65 76 65 72 79]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "Monday",
+        "start_offset": 88,
+        "end_offset": 94,
+        "type": "<ALPHANUM>",
+        "position": 14,
+        "bytes": "[4d 6f 6e 64 61 79]",
+        "positionLength": 1,
+        "termFrequency": 1
+       }
+      ]
+     },
+     {
+      "name": "lowercase",
+      "tokens": [
+       {
+        "token": "weekly",
+        "start_offset": 0,
+        "end_offset": 6,
+        "type": "<ALPHANUM>",
+        "position": 0,
+        "bytes": "[77 65 65 6b 6c 79]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "meetings",
+        "start_offset": 7,
+        "end_offset": 15,
+        "type": "<ALPHANUM>",
+        "position": 1,
+        "bytes": "[6d 65 65 74 69 6e 67 73]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "payments",
+        "start_offset": 17,
+        "end_offset": 25,
+        "type": "<ALPHANUM>",
+        "position": 2,
+        "bytes": "[70 61 79 6d 65 6e 74 73]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "team",
+        "start_offset": 26,
+        "end_offset": 30,
+        "type": "<ALPHANUM>",
+        "position": 3,
+        "bytes": "[74 65 61 6d]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "follow",
+        "start_offset": 31,
+        "end_offset": 37,
+        "type": "<ALPHANUM>",
+        "position": 4,
+        "bytes": "[66 6f 6c 6c 6f 77]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "up",
+        "start_offset": 38,
+        "end_offset": 40,
+        "type": "<ALPHANUM>",
+        "position": 5,
+        "bytes": "[75 70]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "from",
+        "start_offset": 41,
+        "end_offset": 45,
+        "type": "<ALPHANUM>",
+        "position": 6,
+        "bytes": "[66 72 6f 6d]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "last",
+        "start_offset": 46,
+        "end_offset": 50,
+        "type": "<ALPHANUM>",
+        "position": 7,
+        "bytes": "[6c 61 73 74]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "week",
+        "start_offset": 51,
+        "end_offset": 57,
+        "type": "<ALPHANUM>",
+        "position": 8,
+        "bytes": "[77 65 65 6b]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "meeting",
+        "start_offset": 58,
+        "end_offset": 65,
+        "type": "<ALPHANUM>",
+        "position": 9,
+        "bytes": "[6d 65 65 74 69 6e 67]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "the",
+        "start_offset": 67,
+        "end_offset": 70,
+        "type": "<ALPHANUM>",
+        "position": 10,
+        "bytes": "[74 68 65]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "team",
+        "start_offset": 71,
+        "end_offset": 75,
+        "type": "<ALPHANUM>",
+        "position": 11,
+        "bytes": "[74 65 61 6d]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "meets",
+        "start_offset": 76,
+        "end_offset": 81,
+        "type": "<ALPHANUM>",
+        "position": 12,
+        "bytes": "[6d 65 65 74 73]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "every",
+        "start_offset": 82,
+        "end_offset": 87,
+        "type": "<ALPHANUM>",
+        "position": 13,
+        "bytes": "[65 76 65 72 79]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "monday",
+        "start_offset": 88,
+        "end_offset": 94,
+        "type": "<ALPHANUM>",
+        "position": 14,
+        "bytes": "[6d 6f 6e 64 61 79]",
+        "positionLength": 1,
+        "termFrequency": 1
+       }
+      ]
+     },
+     {
+      "name": "__anonymous__stop",
+      "tokens": [
+       {
+        "token": "weekly",
+        "start_offset": 0,
+        "end_offset": 6,
+        "type": "<ALPHANUM>",
+        "position": 0,
+        "bytes": "[77 65 65 6b 6c 79]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "meetings",
+        "start_offset": 7,
+        "end_offset": 15,
+        "type": "<ALPHANUM>",
+        "position": 1,
+        "bytes": "[6d 65 65 74 69 6e 67 73]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "payments",
+        "start_offset": 17,
+        "end_offset": 25,
+        "type": "<ALPHANUM>",
+        "position": 2,
+        "bytes": "[70 61 79 6d 65 6e 74 73]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "team",
+        "start_offset": 26,
+        "end_offset": 30,
+        "type": "<ALPHANUM>",
+        "position": 3,
+        "bytes": "[74 65 61 6d]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "follow",
+        "start_offset": 31,
+        "end_offset": 37,
+        "type": "<ALPHANUM>",
+        "position": 4,
+        "bytes": "[66 6f 6c 6c 6f 77]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "up",
+        "start_offset": 38,
+        "end_offset": 40,
+        "type": "<ALPHANUM>",
+        "position": 5,
+        "bytes": "[75 70]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "from",
+        "start_offset": 41,
+        "end_offset": 45,
+        "type": "<ALPHANUM>",
+        "position": 6,
+        "bytes": "[66 72 6f 6d]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "last",
+        "start_offset": 46,
+        "end_offset": 50,
+        "type": "<ALPHANUM>",
+        "position": 7,
+        "bytes": "[6c 61 73 74]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "week",
+        "start_offset": 51,
+        "end_offset": 57,
+        "type": "<ALPHANUM>",
+        "position": 8,
+        "bytes": "[77 65 65 6b]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "meeting",
+        "start_offset": 58,
+        "end_offset": 65,
+        "type": "<ALPHANUM>",
+        "position": 9,
+        "bytes": "[6d 65 65 74 69 6e 67]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "team",
+        "start_offset": 71,
+        "end_offset": 75,
+        "type": "<ALPHANUM>",
+        "position": 11,
+        "bytes": "[74 65 61 6d]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "meets",
+        "start_offset": 76,
+        "end_offset": 81,
+        "type": "<ALPHANUM>",
+        "position": 12,
+        "bytes": "[6d 65 65 74 73]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "every",
+        "start_offset": 82,
+        "end_offset": 87,
+        "type": "<ALPHANUM>",
+        "position": 13,
+        "bytes": "[65 76 65 72 79]",
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "monday",
+        "start_offset": 88,
+        "end_offset": 94,
+        "type": "<ALPHANUM>",
+        "position": 14,
+        "bytes": "[6d 6f 6e 64 61 79]",
+        "positionLength": 1,
+        "termFrequency": 1
+       }
+      ]
+     },
+     {
+      "name": "__anonymous__stemmer",
+      "tokens": [
+       {
+        "token": "weekli",
+        "start_offset": 0,
+        "end_offset": 6,
+        "type": "<ALPHANUM>",
+        "position": 0,
+        "bytes": "[77 65 65 6b 6c 69]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "meet",
+        "start_offset": 7,
+        "end_offset": 15,
+        "type": "<ALPHANUM>",
+        "position": 1,
+        "bytes": "[6d 65 65 74]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "payment",
+        "start_offset": 17,
+        "end_offset": 25,
+        "type": "<ALPHANUM>",
+        "position": 2,
+        "bytes": "[70 61 79 6d 65 6e 74]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "team",
+        "start_offset": 26,
+        "end_offset": 30,
+        "type": "<ALPHANUM>",
+        "position": 3,
+        "bytes": "[74 65 61 6d]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "follow",
+        "start_offset": 31,
+        "end_offset": 37,
+        "type": "<ALPHANUM>",
+        "position": 4,
+        "bytes": "[66 6f 6c 6c 6f 77]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "up",
+        "start_offset": 38,
+        "end_offset": 40,
+        "type": "<ALPHANUM>",
+        "position": 5,
+        "bytes": "[75 70]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "from",
+        "start_offset": 41,
+        "end_offset": 45,
+        "type": "<ALPHANUM>",
+        "position": 6,
+        "bytes": "[66 72 6f 6d]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "last",
+        "start_offset": 46,
+        "end_offset": 50,
+        "type": "<ALPHANUM>",
+        "position": 7,
+        "bytes": "[6c 61 73 74]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "week",
+        "start_offset": 51,
+        "end_offset": 57,
+        "type": "<ALPHANUM>",
+        "position": 8,
+        "bytes": "[77 65 65 6b]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "meet",
+        "start_offset": 58,
+        "end_offset": 65,
+        "type": "<ALPHANUM>",
+        "position": 9,
+        "bytes": "[6d 65 65 74]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "team",
+        "start_offset": 71,
+        "end_offset": 75,
+        "type": "<ALPHANUM>",
+        "position": 11,
+        "bytes": "[74 65 61 6d]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "meet",
+        "start_offset": 76,
+        "end_offset": 81,
+        "type": "<ALPHANUM>",
+        "position": 12,
+        "bytes": "[6d 65 65 74]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "everi",
+        "start_offset": 82,
+        "end_offset": 87,
+        "type": "<ALPHANUM>",
+        "position": 13,
+        "bytes": "[65 76 65 72 69]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       },
+       {
+        "token": "mondai",
+        "start_offset": 88,
+        "end_offset": 94,
+        "type": "<ALPHANUM>",
+        "position": 14,
+        "bytes": "[6d 6f 6e 64 61 69]",
+        "keyword": false,
+        "positionLength": 1,
+        "termFrequency": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "builtin": [
+   "weekli",
+   "meet",
+   "payment",
+   "team",
+   "follow",
+   "up",
+   "from",
+   "last",
+   "week",
+   "meet",
+   "team",
+   "meet",
+   "everi",
+   "mondai"
+  ],
+  "sameAsBuiltin": true,
+  "formsText": "meeting Meeting meetings Meetings MEETING meet meets met review reviews preview news new planning planned hiring weekly interviewing",
+  "forms": {
+   "tokens": [
+    {
+     "token": "meet",
+     "start_offset": 0,
+     "end_offset": 7,
+     "type": "<ALPHANUM>",
+     "position": 0
+    },
+    {
+     "token": "meet",
+     "start_offset": 8,
+     "end_offset": 15,
+     "type": "<ALPHANUM>",
+     "position": 1
+    },
+    {
+     "token": "meet",
+     "start_offset": 16,
+     "end_offset": 24,
+     "type": "<ALPHANUM>",
+     "position": 2
+    },
+    {
+     "token": "meet",
+     "start_offset": 25,
+     "end_offset": 33,
+     "type": "<ALPHANUM>",
+     "position": 3
+    },
+    {
+     "token": "meet",
+     "start_offset": 34,
+     "end_offset": 41,
+     "type": "<ALPHANUM>",
+     "position": 4
+    },
+    {
+     "token": "meet",
+     "start_offset": 42,
+     "end_offset": 46,
+     "type": "<ALPHANUM>",
+     "position": 5
+    },
+    {
+     "token": "meet",
+     "start_offset": 47,
+     "end_offset": 52,
+     "type": "<ALPHANUM>",
+     "position": 6
+    },
+    {
+     "token": "met",
+     "start_offset": 53,
+     "end_offset": 56,
+     "type": "<ALPHANUM>",
+     "position": 7
+    },
+    {
+     "token": "review",
+     "start_offset": 57,
+     "end_offset": 63,
+     "type": "<ALPHANUM>",
+     "position": 8
+    },
+    {
+     "token": "review",
+     "start_offset": 64,
+     "end_offset": 71,
+     "type": "<ALPHANUM>",
+     "position": 9
+    },
+    {
+     "token": "preview",
+     "start_offset": 72,
+     "end_offset": 79,
+     "type": "<ALPHANUM>",
+     "position": 10
+    },
+    {
+     "token": "new",
+     "start_offset": 80,
+     "end_offset": 84,
+     "type": "<ALPHANUM>",
+     "position": 11
+    },
+    {
+     "token": "new",
+     "start_offset": 85,
+     "end_offset": 88,
+     "type": "<ALPHANUM>",
+     "position": 12
+    },
+    {
+     "token": "plan",
+     "start_offset": 89,
+     "end_offset": 97,
+     "type": "<ALPHANUM>",
+     "position": 13
+    },
+    {
+     "token": "plan",
+     "start_offset": 98,
+     "end_offset": 105,
+     "type": "<ALPHANUM>",
+     "position": 14
+    },
+    {
+     "token": "hire",
+     "start_offset": 106,
+     "end_offset": 112,
+     "type": "<ALPHANUM>",
+     "position": 15
+    },
+    {
+     "token": "weekli",
+     "start_offset": 113,
+     "end_offset": 119,
+     "type": "<ALPHANUM>",
+     "position": 16
+    },
+    {
+     "token": "interview",
+     "start_offset": 120,
+     "end_offset": 132,
+     "type": "<ALPHANUM>",
+     "position": 17
+    }
+   ]
+  },
+  "stopwords": {
+   "tokens": []
+  }
+ },
+ "stemAgreement": {
+  "words": 369,
+  "same": 328,
+  "different": {
+   "accessibility": [
+    "accessibiliti",
+    "access"
+   ],
+   "because": [
+    "because",
+    "becaus"
+   ],
+   "before": [
+    "before",
+    "befor"
+   ],
+   "brightwell": [
+    "brightwell",
+    "brightwel"
+   ],
+   "cache": [
+    "cache",
+    "cach"
+   ],
+   "conditioning": [
+    "condition",
+    "condit"
+   ],
+   "coverage": [
+    "coverage",
+    "coverag"
+   ],
+   "customer": [
+    "customer",
+    "custom"
+   ],
+   "designer": [
+    "designer",
+    "design"
+   ],
+   "developer": [
+    "developer",
+    "develop"
+   ],
+   "double": [
+    "double",
+    "doubl"
+   ],
+   "engineer": [
+    "engineer",
+    "engin"
+   ],
+   "fernhill": [
+    "fernhill",
+    "fernhil"
+   ],
+   "finance": [
+    "finance",
+    "financ"
+   ],
+   "incident": [
+    "incident",
+    "incid"
+   ],
+   "ines": [
+    "ine",
+    "in"
+   ],
+   "interpreter": [
+    "interpreter",
+    "interpret"
+   ],
+   "invite": [
+    "invite",
+    "invit"
+   ],
+   "invoice": [
+    "invoice",
+    "invoic"
+   ],
+   "juniper": [
+    "juniper",
+    "junip"
+   ],
+   "language": [
+    "language",
+    "languag"
+   ],
+   "limiter": [
+    "limiter",
+    "limit"
+   ],
+   "manager": [
+    "manager",
+    "manag"
+   ],
+   "mobile": [
+    "mobile",
+    "mobil"
+   ],
+   "noise": [
+    "noise",
+    "nois"
+   ],
+   "northgate": [
+    "northgate",
+    "northgat"
+   ],
+   "oakline": [
+    "oakline",
+    "oaklin"
+   ],
+   "observability": [
+    "observabiliti",
+    "observ"
+   ],
+   "offsite": [
+    "offsite",
+    "offsit"
+   ],
+   "performance": [
+    "performance",
+    "perform"
+   ],
+   "please": [
+    "please",
+    "pleas"
+   ],
+   "proposal": [
+    "proposal",
+    "propos"
+   ],
+   "release": [
+    "release",
+    "releas"
+   ],
+   "reminders": [
+    "reminder",
+    "remind"
+   ],
+   "security": [
+    "securiti",
+    "secur"
+   ],
+   "silverline": [
+    "silverline",
+    "silverlin"
+   ],
+   "sunmill": [
+    "sunmill",
+    "sunmil"
+   ],
+   "templates": [
+    "template",
+    "templat"
+   ],
+   "tidewater": [
+    "tidewater",
+    "tidewat"
+   ],
+   "updates": [
+    "update",
+    "updat"
+   ],
+   "westmere": [
+    "westmere",
+    "westmer"
+   ]
+  }
+ },
+ "ranking": {
+  "budget review": {
+   "total": 277374,
+   "hits": [
+    {
+     "id": 734354,
+     "score": 2.54543,
+     "title": "Budget review Q1",
+     "notes": "Agenda: budgets, budgets and budgets.",
+     "explanation": {
+      "value": 2.54543,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 1.7586365,
+        "description": "weight(text:budget in 604451) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.7586365,
+          "description": "score(freq=4.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 2.1908703,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 111819,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.80271137,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 4.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 7.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 0.7867934,
+        "description": "weight(text:review in 604451) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 0.7867934,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.5602988,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 210073,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.50425816,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 7.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 23547,
+     "score": 2.4369135,
+     "title": "Budget review Q4",
+     "notes": "Agenda: budgets, budgets and on-call.",
+     "explanation": {
+      "value": 2.4369135,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 1.65012,
+        "description": "weight(text:budget in 123253) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.65012,
+          "description": "score(freq=3.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 2.1908703,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 111819,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.75318015,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 3.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 7.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 0.7867934,
+        "description": "weight(text:review in 123253) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 0.7867934,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.5602988,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 210073,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.50425816,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 7.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 49115,
+     "score": 2.4369135,
+     "title": "Budget review Q1",
+     "notes": "Agenda: budgets, observability and budgets.",
+     "explanation": {
+      "value": 2.4369135,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 1.65012,
+        "description": "weight(text:budget in 148821) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.65012,
+          "description": "score(freq=3.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 2.1908703,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 111819,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.75318015,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 3.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 7.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 0.7867934,
+        "description": "weight(text:review in 148821) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 0.7867934,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.5602988,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 210073,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.50425816,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 7.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 230832,
+     "score": 2.4369135,
+     "title": "Budget review Q1",
+     "notes": "Agenda: the roadmap, budgets and budgets.",
+     "explanation": {
+      "value": 2.4369135,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 1.65012,
+        "description": "weight(text:budget in 330538) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.65012,
+          "description": "score(freq=3.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 2.1908703,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 111819,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.75318015,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 3.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 7.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 0.7867934,
+        "description": "weight(text:review in 330538) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 0.7867934,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.5602988,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 210073,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.50425816,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 7.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 744451,
+     "score": 2.4369135,
+     "title": "Budget review Q1",
+     "notes": "Agenda: the offsite, budgets and budgets.",
+     "explanation": {
+      "value": 2.4369135,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 1.65012,
+        "description": "weight(text:budget in 614548) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.65012,
+          "description": "score(freq=3.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 2.1908703,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 111819,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.75318015,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 3.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 7.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 0.7867934,
+        "description": "weight(text:review in 614548) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 0.7867934,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.5602988,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 210073,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.50425816,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 7.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 330504,
+     "score": 2.3605504,
+     "title": "Code review: audit log",
+     "notes": "Agenda: budgets, budgets and budgets.",
+     "explanation": {
+      "value": 2.3605504,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 1.6106584,
+        "description": "weight(text:budget in 430210) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.6106584,
+          "description": "score(freq=3.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 2.1908703,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 111819,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.7351683,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 3.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 8.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 0.7498919,
+        "description": "weight(text:review in 430210) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 0.7498919,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.5602988,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 210073,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.48060787,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 8.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 864310,
+     "score": 2.3605504,
+     "title": "Budget review Q1",
+     "notes": "Agenda: budgets, budgets and vendor contracts.",
+     "explanation": {
+      "value": 2.3605504,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 1.6106584,
+        "description": "weight(text:budget in 734407) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.6106584,
+          "description": "score(freq=3.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 2.1908703,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 111819,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.7351683,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 3.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 8.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 0.7498919,
+        "description": "weight(text:review in 734407) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 0.7498919,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.5602988,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 210073,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.48060787,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 8.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 870476,
+     "score": 2.3605504,
+     "title": "Design review: price cache",
+     "notes": "Agenda: budgets, budgets and budgets.",
+     "explanation": {
+      "value": 2.3605504,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 1.6106584,
+        "description": "weight(text:budget in 740573) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.6106584,
+          "description": "score(freq=3.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 2.1908703,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 111819,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.7351683,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 3.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 8.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 0.7498919,
+        "description": "weight(text:review in 740573) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 0.7498919,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.5602988,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 210073,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.48060787,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 8.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 545574,
+     "score": 2.3605504,
+     "title": "Budget review Q2",
+     "notes": "Agenda: budgets, Q3 goals and budgets.",
+     "explanation": {
+      "value": 2.3605504,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 1.6106584,
+        "description": "weight(text:budget in 868658) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.6106584,
+          "description": "score(freq=3.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 2.1908703,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 111819,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.7351683,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 3.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 8.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 0.7498919,
+        "description": "weight(text:review in 868658) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 0.7498919,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.5602988,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 210073,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.48060787,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 8.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 582492,
+     "score": 2.3605504,
+     "title": "Budget review Q2",
+     "notes": "Agenda: budgets, budgets and travel policy.",
+     "explanation": {
+      "value": 2.3605504,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 1.6106584,
+        "description": "weight(text:budget in 905576) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.6106584,
+          "description": "score(freq=3.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 2.1908703,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 111819,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.7351683,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 3.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 8.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 0.7498919,
+        "description": "weight(text:review in 905576) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 0.7498919,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.5602988,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 210073,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.48060787,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 8.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "tinyHits": [
+    {
+     "id": 734354,
+     "score": 2.54543,
+     "length": 7,
+     "text": "Budget review Q1\nAgenda: budgets, budgets and budgets."
+    },
+    {
+     "id": 23547,
+     "score": 2.436913,
+     "length": 7,
+     "text": "Budget review Q4\nAgenda: budgets, budgets and on-call."
+    },
+    {
+     "id": 49115,
+     "score": 2.436913,
+     "length": 7,
+     "text": "Budget review Q1\nAgenda: budgets, observability and budgets."
+    },
+    {
+     "id": 230832,
+     "score": 2.436913,
+     "length": 7,
+     "text": "Budget review Q1\nAgenda: the roadmap, budgets and budgets."
+    },
+    {
+     "id": 744451,
+     "score": 2.436913,
+     "length": 7,
+     "text": "Budget review Q1\nAgenda: the offsite, budgets and budgets."
+    },
+    {
+     "id": 330504,
+     "score": 2.36055,
+     "length": 8,
+     "text": "Code review: audit log\nAgenda: budgets, budgets and budgets."
+    },
+    {
+     "id": 545574,
+     "score": 2.36055,
+     "length": 8,
+     "text": "Budget review Q2\nAgenda: budgets, Q3 goals and budgets."
+    },
+    {
+     "id": 582492,
+     "score": 2.36055,
+     "length": 8,
+     "text": "Budget review Q2\nAgenda: budgets, budgets and travel policy."
+    },
+    {
+     "id": 864310,
+     "score": 2.36055,
+     "length": 8,
+     "text": "Budget review Q1\nAgenda: budgets, budgets and vendor contracts."
+    },
+    {
+     "id": 870476,
+     "score": 2.36055,
+     "length": 8,
+     "text": "Design review: price cache\nAgenda: budgets, budgets and budgets."
+    }
+   ],
+   "tinyMatched": 277374
+  },
+  "weekly payments sync": {
+   "total": 187796,
+   "hits": [
+    {
+     "id": 902454,
+     "score": 5.3176093,
+     "title": "Weekly payments sync",
+     "notes": "",
+     "explanation": {
+      "value": 5.3176093,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 2.1483078,
+        "description": "weight(text:weekli in 2160) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 2.1483078,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.421743,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 32655,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.9844826,
+        "description": "weight(text:payment in 2160) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.9844826,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.1608083,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 42391,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.1848187,
+        "description": "weight(text:sync in 2160) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.1848187,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.8871343,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 151505,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 903435,
+     "score": 5.3176093,
+     "title": "Weekly payments sync",
+     "notes": "",
+     "explanation": {
+      "value": 5.3176093,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 2.1483078,
+        "description": "weight(text:weekli in 3141) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 2.1483078,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.421743,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 32655,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.9844826,
+        "description": "weight(text:payment in 3141) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.9844826,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.1608083,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 42391,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.1848187,
+        "description": "weight(text:sync in 3141) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.1848187,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.8871343,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 151505,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 905303,
+     "score": 5.3176093,
+     "title": "Weekly payments sync",
+     "notes": "",
+     "explanation": {
+      "value": 5.3176093,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 2.1483078,
+        "description": "weight(text:weekli in 5009) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 2.1483078,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.421743,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 32655,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.9844826,
+        "description": "weight(text:payment in 5009) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.9844826,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.1608083,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 42391,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.1848187,
+        "description": "weight(text:sync in 5009) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.1848187,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.8871343,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 151505,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 909325,
+     "score": 5.3176093,
+     "title": "Weekly payments sync",
+     "notes": "",
+     "explanation": {
+      "value": 5.3176093,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 2.1483078,
+        "description": "weight(text:weekli in 9031) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 2.1483078,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.421743,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 32655,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.9844826,
+        "description": "weight(text:payment in 9031) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.9844826,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.1608083,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 42391,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.1848187,
+        "description": "weight(text:sync in 9031) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.1848187,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.8871343,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 151505,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 911283,
+     "score": 5.3176093,
+     "title": "Weekly payments sync",
+     "notes": "",
+     "explanation": {
+      "value": 5.3176093,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 2.1483078,
+        "description": "weight(text:weekli in 10989) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 2.1483078,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.421743,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 32655,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.9844826,
+        "description": "weight(text:payment in 10989) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.9844826,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.1608083,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 42391,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.1848187,
+        "description": "weight(text:sync in 10989) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.1848187,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.8871343,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 151505,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 915916,
+     "score": 5.3176093,
+     "title": "Weekly payments sync",
+     "notes": "",
+     "explanation": {
+      "value": 5.3176093,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 2.1483078,
+        "description": "weight(text:weekli in 15622) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 2.1483078,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.421743,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 32655,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.9844826,
+        "description": "weight(text:payment in 15622) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.9844826,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.1608083,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 42391,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.1848187,
+        "description": "weight(text:sync in 15622) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.1848187,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.8871343,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 151505,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 917205,
+     "score": 5.3176093,
+     "title": "Weekly payments sync",
+     "notes": "",
+     "explanation": {
+      "value": 5.3176093,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 2.1483078,
+        "description": "weight(text:weekli in 16911) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 2.1483078,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.421743,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 32655,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.9844826,
+        "description": "weight(text:payment in 16911) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.9844826,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.1608083,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 42391,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.1848187,
+        "description": "weight(text:sync in 16911) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.1848187,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.8871343,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 151505,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 923378,
+     "score": 5.3176093,
+     "title": "Weekly payments sync",
+     "notes": "",
+     "explanation": {
+      "value": 5.3176093,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 2.1483078,
+        "description": "weight(text:weekli in 23084) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 2.1483078,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.421743,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 32655,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.9844826,
+        "description": "weight(text:payment in 23084) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.9844826,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.1608083,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 42391,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.1848187,
+        "description": "weight(text:sync in 23084) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.1848187,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.8871343,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 151505,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 927802,
+     "score": 5.3176093,
+     "title": "Weekly payments sync",
+     "notes": "",
+     "explanation": {
+      "value": 5.3176093,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 2.1483078,
+        "description": "weight(text:weekli in 27508) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 2.1483078,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.421743,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 32655,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.9844826,
+        "description": "weight(text:payment in 27508) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.9844826,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.1608083,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 42391,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.1848187,
+        "description": "weight(text:sync in 27508) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.1848187,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.8871343,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 151505,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 931393,
+     "score": 5.3176093,
+     "title": "Weekly payments sync",
+     "notes": "",
+     "explanation": {
+      "value": 5.3176093,
+      "description": "sum of:",
+      "details": [
+       {
+        "value": 2.1483078,
+        "description": "weight(text:weekli in 31099) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 2.1483078,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.421743,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 32655,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.9844826,
+        "description": "weight(text:payment in 31099) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.9844826,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 3.1608083,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 42391,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "value": 1.1848187,
+        "description": "weight(text:sync in 31099) [PerFieldSimilarity], result of:",
+        "details": [
+         {
+          "value": 1.1848187,
+          "description": "score(freq=1.0), computed as boost * idf * tf from:",
+          "details": [
+           {
+            "value": 1.8871343,
+            "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+            "details": [
+             {
+              "value": 151505,
+              "description": "n, number of documents containing term",
+              "details": []
+             },
+             {
+              "value": 1000000,
+              "description": "N, total number of documents with field",
+              "details": []
+             }
+            ]
+           },
+           {
+            "value": 0.6278402,
+            "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+            "details": [
+             {
+              "value": 1.0,
+              "description": "freq, occurrences of term within document",
+              "details": []
+             },
+             {
+              "value": 1.2,
+              "description": "k1, term saturation parameter",
+              "details": []
+             },
+             {
+              "value": 0.75,
+              "description": "b, length normalization parameter",
+              "details": []
+             },
+             {
+              "value": 3.0,
+              "description": "dl, length of field",
+              "details": []
+             },
+             {
+              "value": 9.222513,
+              "description": "avgdl, average length of field",
+              "details": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "tinyHits": [
+    {
+     "id": 307,
+     "score": 5.31761,
+     "length": 3,
+     "text": "Weekly payments sync\n"
+    },
+    {
+     "id": 678,
+     "score": 5.31761,
+     "length": 3,
+     "text": "Weekly payments sync\n"
+    },
+    {
+     "id": 3405,
+     "score": 5.31761,
+     "length": 3,
+     "text": "Weekly payments sync\n"
+    },
+    {
+     "id": 3701,
+     "score": 5.31761,
+     "length": 3,
+     "text": "Weekly payments sync\n"
+    },
+    {
+     "id": 12848,
+     "score": 5.31761,
+     "length": 3,
+     "text": "Weekly payments sync\n"
+    },
+    {
+     "id": 25269,
+     "score": 5.31761,
+     "length": 3,
+     "text": "Weekly payments sync\n"
+    },
+    {
+     "id": 28112,
+     "score": 5.31761,
+     "length": 3,
+     "text": "Weekly payments sync\n"
+    },
+    {
+     "id": 30274,
+     "score": 5.31761,
+     "length": 3,
+     "text": "Weekly payments sync\n"
+    },
+    {
+     "id": 32144,
+     "score": 5.31761,
+     "length": 3,
+     "text": "Weekly payments sync\n"
+    },
+    {
+     "id": 33229,
+     "score": 5.31761,
+     "length": 3,
+     "text": "Weekly payments sync\n"
+    }
+   ],
+   "tinyMatched": 187796
+  },
+  "meeting": {
+   "total": 431988,
+   "hits": [
+    {
+     "id": 905770,
+     "score": 0.5889024,
+     "title": "Meeting with Ironbark",
+     "notes": "Meet in the lobby at 10:00. Meet in the lobby at 13:00.",
+     "explanation": {
+      "value": 0.5889024,
+      "description": "weight(text:meet in 5476) [PerFieldSimilarity], result of:",
+      "details": [
+       {
+        "value": 0.5889024,
+        "description": "score(freq=3.0), computed as boost * idf * tf from:",
+        "details": [
+         {
+          "value": 0.8393573,
+          "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+          "details": [
+           {
+            "value": 431988,
+            "description": "n, number of documents containing term",
+            "details": []
+           },
+           {
+            "value": 1000000,
+            "description": "N, total number of documents with field",
+            "details": []
+           }
+          ]
+         },
+         {
+          "value": 0.7016111,
+          "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+          "details": [
+           {
+            "value": 3.0,
+            "description": "freq, occurrences of term within document",
+            "details": []
+           },
+           {
+            "value": 1.2,
+            "description": "k1, term saturation parameter",
+            "details": []
+           },
+           {
+            "value": 0.75,
+            "description": "b, length normalization parameter",
+            "details": []
+           },
+           {
+            "value": 10.0,
+            "description": "dl, length of field",
+            "details": []
+           },
+           {
+            "value": 9.222513,
+            "description": "avgdl, average length of field",
+            "details": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 918091,
+     "score": 0.5889024,
+     "title": "Billing Meetings",
+     "notes": "Meet in the lobby at 11:15. Meet in the lobby at 10:00.",
+     "explanation": {
+      "value": 0.5889024,
+      "description": "weight(text:meet in 17797) [PerFieldSimilarity], result of:",
+      "details": [
+       {
+        "value": 0.5889024,
+        "description": "score(freq=3.0), computed as boost * idf * tf from:",
+        "details": [
+         {
+          "value": 0.8393573,
+          "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+          "details": [
+           {
+            "value": 431988,
+            "description": "n, number of documents containing term",
+            "details": []
+           },
+           {
+            "value": 1000000,
+            "description": "N, total number of documents with field",
+            "details": []
+           }
+          ]
+         },
+         {
+          "value": 0.7016111,
+          "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+          "details": [
+           {
+            "value": 3.0,
+            "description": "freq, occurrences of term within document",
+            "details": []
+           },
+           {
+            "value": 1.2,
+            "description": "k1, term saturation parameter",
+            "details": []
+           },
+           {
+            "value": 0.75,
+            "description": "b, length normalization parameter",
+            "details": []
+           },
+           {
+            "value": 10.0,
+            "description": "dl, length of field",
+            "details": []
+           },
+           {
+            "value": 9.222513,
+            "description": "avgdl, average length of field",
+            "details": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 961787,
+     "score": 0.5889024,
+     "title": "Data Meetings",
+     "notes": "Meet in the lobby at 14:30. Meet in the lobby at 16:00.",
+     "explanation": {
+      "value": 0.5889024,
+      "description": "weight(text:meet in 61493) [PerFieldSimilarity], result of:",
+      "details": [
+       {
+        "value": 0.5889024,
+        "description": "score(freq=3.0), computed as boost * idf * tf from:",
+        "details": [
+         {
+          "value": 0.8393573,
+          "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+          "details": [
+           {
+            "value": 431988,
+            "description": "n, number of documents containing term",
+            "details": []
+           },
+           {
+            "value": 1000000,
+            "description": "N, total number of documents with field",
+            "details": []
+           }
+          ]
+         },
+         {
+          "value": 0.7016111,
+          "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+          "details": [
+           {
+            "value": 3.0,
+            "description": "freq, occurrences of term within document",
+            "details": []
+           },
+           {
+            "value": 1.2,
+            "description": "k1, term saturation parameter",
+            "details": []
+           },
+           {
+            "value": 0.75,
+            "description": "b, length normalization parameter",
+            "details": []
+           },
+           {
+            "value": 10.0,
+            "description": "dl, length of field",
+            "details": []
+           },
+           {
+            "value": 9.222513,
+            "description": "avgdl, average length of field",
+            "details": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 964939,
+     "score": 0.5889024,
+     "title": "Billing Meetings",
+     "notes": "Meet in the lobby at 10:00. Meet in the lobby at 13:00.",
+     "explanation": {
+      "value": 0.5889024,
+      "description": "weight(text:meet in 64645) [PerFieldSimilarity], result of:",
+      "details": [
+       {
+        "value": 0.5889024,
+        "description": "score(freq=3.0), computed as boost * idf * tf from:",
+        "details": [
+         {
+          "value": 0.8393573,
+          "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+          "details": [
+           {
+            "value": 431988,
+            "description": "n, number of documents containing term",
+            "details": []
+           },
+           {
+            "value": 1000000,
+            "description": "N, total number of documents with field",
+            "details": []
+           }
+          ]
+         },
+         {
+          "value": 0.7016111,
+          "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+          "details": [
+           {
+            "value": 3.0,
+            "description": "freq, occurrences of term within document",
+            "details": []
+           },
+           {
+            "value": 1.2,
+            "description": "k1, term saturation parameter",
+            "details": []
+           },
+           {
+            "value": 0.75,
+            "description": "b, length normalization parameter",
+            "details": []
+           },
+           {
+            "value": 10.0,
+            "description": "dl, length of field",
+            "details": []
+           },
+           {
+            "value": 9.222513,
+            "description": "avgdl, average length of field",
+            "details": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 978362,
+     "score": 0.5889024,
+     "title": "Meeting with Silverline",
+     "notes": "Meet in the lobby at 10:00. Meet in the lobby at 13:00.",
+     "explanation": {
+      "value": 0.5889024,
+      "description": "weight(text:meet in 78068) [PerFieldSimilarity], result of:",
+      "details": [
+       {
+        "value": 0.5889024,
+        "description": "score(freq=3.0), computed as boost * idf * tf from:",
+        "details": [
+         {
+          "value": 0.8393573,
+          "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+          "details": [
+           {
+            "value": 431988,
+            "description": "n, number of documents containing term",
+            "details": []
+           },
+           {
+            "value": 1000000,
+            "description": "N, total number of documents with field",
+            "details": []
+           }
+          ]
+         },
+         {
+          "value": 0.7016111,
+          "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+          "details": [
+           {
+            "value": 3.0,
+            "description": "freq, occurrences of term within document",
+            "details": []
+           },
+           {
+            "value": 1.2,
+            "description": "k1, term saturation parameter",
+            "details": []
+           },
+           {
+            "value": 0.75,
+            "description": "b, length normalization parameter",
+            "details": []
+           },
+           {
+            "value": 10.0,
+            "description": "dl, length of field",
+            "details": []
+           },
+           {
+            "value": 9.222513,
+            "description": "avgdl, average length of field",
+            "details": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 50417,
+     "score": 0.5889024,
+     "title": "Meeting with Bluefin",
+     "notes": "Meet in the lobby at 13:00. Meet in the lobby at 16:00.",
+     "explanation": {
+      "value": 0.5889024,
+      "description": "weight(text:meet in 150123) [PerFieldSimilarity], result of:",
+      "details": [
+       {
+        "value": 0.5889024,
+        "description": "score(freq=3.0), computed as boost * idf * tf from:",
+        "details": [
+         {
+          "value": 0.8393573,
+          "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+          "details": [
+           {
+            "value": 431988,
+            "description": "n, number of documents containing term",
+            "details": []
+           },
+           {
+            "value": 1000000,
+            "description": "N, total number of documents with field",
+            "details": []
+           }
+          ]
+         },
+         {
+          "value": 0.7016111,
+          "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+          "details": [
+           {
+            "value": 3.0,
+            "description": "freq, occurrences of term within document",
+            "details": []
+           },
+           {
+            "value": 1.2,
+            "description": "k1, term saturation parameter",
+            "details": []
+           },
+           {
+            "value": 0.75,
+            "description": "b, length normalization parameter",
+            "details": []
+           },
+           {
+            "value": 10.0,
+            "description": "dl, length of field",
+            "details": []
+           },
+           {
+            "value": 9.222513,
+            "description": "avgdl, average length of field",
+            "details": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 147558,
+     "score": 0.5889024,
+     "title": "Sales Meetings",
+     "notes": "Meet in the lobby at 13:00. Meet in the lobby at 11:15.",
+     "explanation": {
+      "value": 0.5889024,
+      "description": "weight(text:meet in 247264) [PerFieldSimilarity], result of:",
+      "details": [
+       {
+        "value": 0.5889024,
+        "description": "score(freq=3.0), computed as boost * idf * tf from:",
+        "details": [
+         {
+          "value": 0.8393573,
+          "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+          "details": [
+           {
+            "value": 431988,
+            "description": "n, number of documents containing term",
+            "details": []
+           },
+           {
+            "value": 1000000,
+            "description": "N, total number of documents with field",
+            "details": []
+           }
+          ]
+         },
+         {
+          "value": 0.7016111,
+          "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+          "details": [
+           {
+            "value": 3.0,
+            "description": "freq, occurrences of term within document",
+            "details": []
+           },
+           {
+            "value": 1.2,
+            "description": "k1, term saturation parameter",
+            "details": []
+           },
+           {
+            "value": 0.75,
+            "description": "b, length normalization parameter",
+            "details": []
+           },
+           {
+            "value": 10.0,
+            "description": "dl, length of field",
+            "details": []
+           },
+           {
+            "value": 9.222513,
+            "description": "avgdl, average length of field",
+            "details": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 177041,
+     "score": 0.5889024,
+     "title": "MEETING: OKRs",
+     "notes": "Meet in the lobby at 13:00. Meet in the lobby at 14:30.",
+     "explanation": {
+      "value": 0.5889024,
+      "description": "weight(text:meet in 276747) [PerFieldSimilarity], result of:",
+      "details": [
+       {
+        "value": 0.5889024,
+        "description": "score(freq=3.0), computed as boost * idf * tf from:",
+        "details": [
+         {
+          "value": 0.8393573,
+          "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+          "details": [
+           {
+            "value": 431988,
+            "description": "n, number of documents containing term",
+            "details": []
+           },
+           {
+            "value": 1000000,
+            "description": "N, total number of documents with field",
+            "details": []
+           }
+          ]
+         },
+         {
+          "value": 0.7016111,
+          "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+          "details": [
+           {
+            "value": 3.0,
+            "description": "freq, occurrences of term within document",
+            "details": []
+           },
+           {
+            "value": 1.2,
+            "description": "k1, term saturation parameter",
+            "details": []
+           },
+           {
+            "value": 0.75,
+            "description": "b, length normalization parameter",
+            "details": []
+           },
+           {
+            "value": 10.0,
+            "description": "dl, length of field",
+            "details": []
+           },
+           {
+            "value": 9.222513,
+            "description": "avgdl, average length of field",
+            "details": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 216493,
+     "score": 0.5889024,
+     "title": "Meeting with Brightwell",
+     "notes": "Meet in the lobby at 13:00. Meet in the lobby at 10:00.",
+     "explanation": {
+      "value": 0.5889024,
+      "description": "weight(text:meet in 316199) [PerFieldSimilarity], result of:",
+      "details": [
+       {
+        "value": 0.5889024,
+        "description": "score(freq=3.0), computed as boost * idf * tf from:",
+        "details": [
+         {
+          "value": 0.8393573,
+          "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+          "details": [
+           {
+            "value": 431988,
+            "description": "n, number of documents containing term",
+            "details": []
+           },
+           {
+            "value": 1000000,
+            "description": "N, total number of documents with field",
+            "details": []
+           }
+          ]
+         },
+         {
+          "value": 0.7016111,
+          "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+          "details": [
+           {
+            "value": 3.0,
+            "description": "freq, occurrences of term within document",
+            "details": []
+           },
+           {
+            "value": 1.2,
+            "description": "k1, term saturation parameter",
+            "details": []
+           },
+           {
+            "value": 0.75,
+            "description": "b, length normalization parameter",
+            "details": []
+           },
+           {
+            "value": 10.0,
+            "description": "dl, length of field",
+            "details": []
+           },
+           {
+            "value": 9.222513,
+            "description": "avgdl, average length of field",
+            "details": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": 235833,
+     "score": 0.5889024,
+     "title": "MEETING: observability",
+     "notes": "Meet in the lobby at 9:30. Meet in the lobby at 16:00.",
+     "explanation": {
+      "value": 0.5889024,
+      "description": "weight(text:meet in 335539) [PerFieldSimilarity], result of:",
+      "details": [
+       {
+        "value": 0.5889024,
+        "description": "score(freq=3.0), computed as boost * idf * tf from:",
+        "details": [
+         {
+          "value": 0.8393573,
+          "description": "idf, computed as log(1 + (N - n + 0.5) / (n + 0.5)) from:",
+          "details": [
+           {
+            "value": 431988,
+            "description": "n, number of documents containing term",
+            "details": []
+           },
+           {
+            "value": 1000000,
+            "description": "N, total number of documents with field",
+            "details": []
+           }
+          ]
+         },
+         {
+          "value": 0.7016111,
+          "description": "tf, computed as freq / (freq + k1 * (1 - b + b * dl / avgdl)) from:",
+          "details": [
+           {
+            "value": 3.0,
+            "description": "freq, occurrences of term within document",
+            "details": []
+           },
+           {
+            "value": 1.2,
+            "description": "k1, term saturation parameter",
+            "details": []
+           },
+           {
+            "value": 0.75,
+            "description": "b, length normalization parameter",
+            "details": []
+           },
+           {
+            "value": 10.0,
+            "description": "dl, length of field",
+            "details": []
+           },
+           {
+            "value": 9.222513,
+            "description": "avgdl, average length of field",
+            "details": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "tinyHits": [
+    {
+     "id": 50417,
+     "score": 0.588902,
+     "length": 10,
+     "text": "Meeting with Bluefin\nMeet in the lobby at 13:00. Meet in the lobby at 16:00."
+    },
+    {
+     "id": 147558,
+     "score": 0.588902,
+     "length": 10,
+     "text": "Sales Meetings\nMeet in the lobby at 13:00. Meet in the lobby at 11:15."
+    },
+    {
+     "id": 177041,
+     "score": 0.588902,
+     "length": 10,
+     "text": "MEETING: OKRs\nMeet in the lobby at 13:00. Meet in the lobby at 14:30."
+    },
+    {
+     "id": 216493,
+     "score": 0.588902,
+     "length": 10,
+     "text": "Meeting with Brightwell\nMeet in the lobby at 13:00. Meet in the lobby at 10:00."
+    },
+    {
+     "id": 235833,
+     "score": 0.588902,
+     "length": 10,
+     "text": "MEETING: observability\nMeet in the lobby at 9:30. Meet in the lobby at 16:00."
+    },
+    {
+     "id": 245396,
+     "score": 0.588902,
+     "length": 10,
+     "text": "Meeting with Tidewater\nMeet in the lobby at 11:15. Meet in the lobby at 16:00."
+    },
+    {
+     "id": 257377,
+     "score": 0.588902,
+     "length": 10,
+     "text": "Data Meetings\nMeet in the lobby at 16:00. Meet in the lobby at 16:00."
+    },
+    {
+     "id": 271622,
+     "score": 0.588902,
+     "length": 10,
+     "text": "Meeting with Westmere\nMeet in the lobby at 10:00. Meet in the lobby at 10:00."
+    },
+    {
+     "id": 306890,
+     "score": 0.588902,
+     "length": 10,
+     "text": "Meeting with Copperleaf\nMeet in the lobby at 10:00. Meet in the lobby at 11:15."
+    },
+    {
+     "id": 311304,
+     "score": 0.588902,
+     "length": 10,
+     "text": "Meeting with Fernhill\nMeet in the lobby at 16:00. Meet in the lobby at 14:30."
+    }
+   ],
+   "tinyMatched": 431988
+  }
+ }
+}

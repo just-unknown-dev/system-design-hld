@@ -1,0 +1,111 @@
+# HLD19: search. The office's bookings in Postgres (the source of truth) and a copy in OpenSearch (the search index),
+# kept in sync by a small worker; plus a tiny inverted index in plain Python. See README.md.
+#   docker compose up -d --wait db opensearch                                  the two stores
+#   docker compose run --rm tools python load.py --docs 1000000                load the same bookings into both
+#   docker compose run --rm tools python bench.py --name try --targets pg-like:bookings,os:bookings --words meeting
+#   docker compose run --rm tiny                                               the tiny index (Python, no packages)
+# Every image is pinned to the exact build used for the video. The tools run on HLD03's image (Python 3.14 + psycopg);
+# keep the HLD01 and HLD03 folders beside this one to build it.
+name: hld19
+
+services:
+  base01:
+    # HLD01's booking service image (hld01-app), which HLD03's builds on: docker compose build base01
+    build: ../../hld01-what-is-high-level-design/code/app
+    image: hld01-app
+    profiles: ["build"]
+
+  base03:
+    # HLD03's image (hld03-app = hld01-app + the Redis client), which our tools run on: docker compose build base03
+    build: ../../hld03-scaling-101-vertical-horizontal-and-stateless/code/app
+    image: hld03-app
+    profiles: ["build"]
+
+  db:
+    # PostgreSQL 16.8: the bookings, and (db/outbox.sql, added after the first copy) the outbox the sync worker reads
+    image: postgres:16.8-alpine@sha256:3b057e1c2c6dfee60a30950096f3fab33be141dbb0fdd7af3d477083de94166c
+    command: ["postgres", "-c", "max_wal_size=2GB"]
+    cpus: 2
+    mem_limit: 1g
+    environment:
+      POSTGRES_PASSWORD: hld19-local-only
+      POSTGRES_DB: booking
+    volumes:
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/1-schema.sql:ro
+      - ./db/outbox.sql:/sql/outbox.sql:ro
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "booking"]
+      interval: 1s
+      retries: 60
+
+  opensearch:
+    # OpenSearch 3.10.1 (Lucene inside), one node, no security plugin (local only), a 512 MB heap
+    image: opensearchproject/opensearch:3.10.1@sha256:e4376b22e50c281676aba06a35eefcb28c6481d956ac751c71f2a4551eb4a108
+    cpus: 2
+    mem_limit: 1536m
+    environment:
+      discovery.type: single-node
+      bootstrap.memory_lock: "false"
+      DISABLE_SECURITY_PLUGIN: "true"
+      DISABLE_INSTALL_DEMO_CONFIG: "true"
+      OPENSEARCH_JAVA_OPTS: "-Xms512m -Xmx512m"
+    ulimits:
+      nofile: {soft: 65536, hard: 65536}
+    volumes:
+      - osdata:/usr/share/opensearch/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs 'http://localhost:9200/_cluster/health?wait_for_status=yellow&timeout=1s' > /dev/null"]
+      interval: 2s
+      retries: 90
+
+  tools:
+    # Python 3.14 + psycopg (HLD03's image): loads the bookings, runs the searches, the checks and the probe
+    image: hld03-app
+    profiles: ["tools"]
+    cpus: 2
+    mem_limit: 768m
+    volumes:
+      - ./app:/app/hld19:ro
+      - ./opensearch:/opensearch:ro
+      - ./runs:/runs
+    working_dir: /app/hld19
+    environment:
+      PYTHONPATH: /app/hld19
+      DATABASE_URL: postgresql://postgres:hld19-local-only@db/booking
+      OPENSEARCH: opensearch:9200
+
+  sync:
+    # The sync worker (app/sync.py): outbox -> OpenSearch. MODE=outbox|notify, REFRESH=false|true
+    image: hld03-app
+    profiles: ["sync"]
+    cpus: 1
+    mem_limit: 256m
+    volumes:
+      - ./app:/app/hld19:ro
+      - ./runs:/runs
+    working_dir: /app/hld19
+    command: ["python", "sync.py"]
+    environment:
+      PYTHONPATH: /app/hld19
+      DATABASE_URL: postgresql://postgres:hld19-local-only@db/booking
+      OPENSEARCH: opensearch:9200
+      MODE: ${MODE:-outbox}
+      REFRESH: ${REFRESH:-false}
+      LOG: ${LOG:-}
+
+  tiny:
+    # The tiny inverted index (app/tiny_index.py): plain Python 3.14, no packages
+    image: python:3.14-slim@sha256:930e1abba7c4e8f96ed93e8012c35d174d7732752731bbd5e8e757d7ec6f3966
+    profiles: ["tiny"]
+    cpus: 1
+    mem_limit: 2g
+    volumes:
+      - ./app:/app:ro
+      - ./runs:/runs
+    working_dir: /app
+    command: ["python", "tiny_index.py"]
+
+volumes:
+  pgdata:
+  osdata:

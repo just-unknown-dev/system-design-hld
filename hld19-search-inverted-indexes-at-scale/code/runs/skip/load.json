@@ -1,0 +1,32 @@
+{
+ "docs": 1000000,
+ "postgresS": 8.14,
+ "tables": {
+  "bookings": {
+   "rows": 1000000,
+   "bytes": 159072256
+  }
+ },
+ "textBytes": 70356489,
+ "opensearchIndexS": 30.26,
+ "indexes": {
+  "bookings": {
+   "health": "green",
+   "status": "open",
+   "index": "bookings",
+   "uuid": "p3xOUGBiTMODUM3IlUHEtg",
+   "pri": "1",
+   "rep": "0",
+   "docs.count": "1000000",
+   "docs.deleted": "0",
+   "store.size": "109491067",
+   "pri.store.size": "109491067"
+  }
+ },
+ "opensearchS": 32.58,
+ "count": {
+  "postgres": 1000000,
+  "opensearch": 1000000
+ },
+ "warnings": {}
+}

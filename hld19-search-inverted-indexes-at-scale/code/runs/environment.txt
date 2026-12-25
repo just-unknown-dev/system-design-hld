@@ -1,0 +1,10 @@
+Docker engine 29.9.3
+Docker VM: 24 CPUs, 16619593728 bytes of memory
+Host CPU: 13th Gen Intel(R) Core(TM) i7-13700HX
+Python 3.14.10
+Version: 3.3.8
+postgres (PostgreSQL) 16.8
+OpenSearch 3.10.1 (Lucene 10.6.0, opensearch)
+OpenSearch heap: 536870912
+OpenSearch similarity default: BM25 (index setting index.similarity.default not set)
+Postgres shared_buffers: 128MB

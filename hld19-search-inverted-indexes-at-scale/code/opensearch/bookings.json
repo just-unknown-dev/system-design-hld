@@ -1,0 +1,16 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0,
+    "refresh_interval": "1s"
+  },
+  "mappings": {
+    "dynamic": false,
+    "properties": {
+      "id": {"type": "long"},
+      "room": {"type": "keyword"},
+      "starts_at": {"type": "date"},
+      "text": {"type": "text", "analyzer": "english"}
+    }
+  }
+}

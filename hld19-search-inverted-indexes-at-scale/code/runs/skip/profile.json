@@ -1,0 +1,10617 @@
+{
+ "warmup": 100,
+ "words": [
+  "meeting",
+  "review",
+  "budget",
+  "projector",
+  "interpreter"
+ ],
+ "one": {
+  "meeting": [
+   {
+    "took": 48,
+    "total": {
+     "value": 431988,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "905770",
+      "score": 0.5889024
+     },
+     {
+      "id": "918091",
+      "score": 0.5889024
+     },
+     {
+      "id": "961787",
+      "score": 0.5889024
+     },
+     {
+      "id": "964939",
+      "score": 0.5889024
+     },
+     {
+      "id": "978362",
+      "score": 0.5889024
+     },
+     {
+      "id": "50417",
+      "score": 0.5889024
+     },
+     {
+      "id": "147558",
+      "score": 0.5889024
+     },
+     {
+      "id": "177041",
+      "score": 0.5889024
+     },
+     {
+      "id": "216493",
+      "score": 0.5889024
+     },
+     {
+      "id": "694163",
+      "score": 0.5889024
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 27690538,
+        "counts": {
+         "score_count": 431988,
+         "next_doc_count": 431989,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 22
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 17339750
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 29,
+    "total": {
+     "value": 431988,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "905770",
+      "score": 0.5889024
+     },
+     {
+      "id": "918091",
+      "score": 0.5889024
+     },
+     {
+      "id": "961787",
+      "score": 0.5889024
+     },
+     {
+      "id": "964939",
+      "score": 0.5889024
+     },
+     {
+      "id": "978362",
+      "score": 0.5889024
+     },
+     {
+      "id": "50417",
+      "score": 0.5889024
+     },
+     {
+      "id": "147558",
+      "score": 0.5889024
+     },
+     {
+      "id": "177041",
+      "score": 0.5889024
+     },
+     {
+      "id": "216493",
+      "score": 0.5889024
+     },
+     {
+      "id": "694163",
+      "score": 0.5889024
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 23933463,
+        "counts": {
+         "score_count": 431988,
+         "next_doc_count": 431989,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 22
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 16774578
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 28,
+    "total": {
+     "value": 431988,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "905770",
+      "score": 0.5889024
+     },
+     {
+      "id": "918091",
+      "score": 0.5889024
+     },
+     {
+      "id": "961787",
+      "score": 0.5889024
+     },
+     {
+      "id": "964939",
+      "score": 0.5889024
+     },
+     {
+      "id": "978362",
+      "score": 0.5889024
+     },
+     {
+      "id": "50417",
+      "score": 0.5889024
+     },
+     {
+      "id": "147558",
+      "score": 0.5889024
+     },
+     {
+      "id": "177041",
+      "score": 0.5889024
+     },
+     {
+      "id": "216493",
+      "score": 0.5889024
+     },
+     {
+      "id": "694163",
+      "score": 0.5889024
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 22612768,
+        "counts": {
+         "score_count": 431988,
+         "next_doc_count": 431989,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 22
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 15375115
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "review": [
+   {
+    "took": 15,
+    "total": {
+     "value": 210073,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "901363",
+      "score": 1.0435562
+     },
+     {
+      "id": "901562",
+      "score": 1.0435562
+     },
+     {
+      "id": "901724",
+      "score": 1.0435562
+     },
+     {
+      "id": "902455",
+      "score": 1.0435562
+     },
+     {
+      "id": "902621",
+      "score": 1.0435562
+     },
+     {
+      "id": "902831",
+      "score": 1.0435562
+     },
+     {
+      "id": "903112",
+      "score": 1.0435562
+     },
+     {
+      "id": "903534",
+      "score": 1.0435562
+     },
+     {
+      "id": "903565",
+      "score": 1.0435562
+     },
+     {
+      "id": "904625",
+      "score": 1.0435562
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 14760462,
+        "counts": {
+         "score_count": 210073,
+         "next_doc_count": 210074,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 18
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 7410287
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 15,
+    "total": {
+     "value": 210073,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "901363",
+      "score": 1.0435562
+     },
+     {
+      "id": "901562",
+      "score": 1.0435562
+     },
+     {
+      "id": "901724",
+      "score": 1.0435562
+     },
+     {
+      "id": "902455",
+      "score": 1.0435562
+     },
+     {
+      "id": "902621",
+      "score": 1.0435562
+     },
+     {
+      "id": "902831",
+      "score": 1.0435562
+     },
+     {
+      "id": "903112",
+      "score": 1.0435562
+     },
+     {
+      "id": "903534",
+      "score": 1.0435562
+     },
+     {
+      "id": "903565",
+      "score": 1.0435562
+     },
+     {
+      "id": "904625",
+      "score": 1.0435562
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 11080892,
+        "counts": {
+         "score_count": 210073,
+         "next_doc_count": 210074,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 18
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 7521581
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 14,
+    "total": {
+     "value": 210073,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "901363",
+      "score": 1.0435562
+     },
+     {
+      "id": "901562",
+      "score": 1.0435562
+     },
+     {
+      "id": "901724",
+      "score": 1.0435562
+     },
+     {
+      "id": "902455",
+      "score": 1.0435562
+     },
+     {
+      "id": "902621",
+      "score": 1.0435562
+     },
+     {
+      "id": "902831",
+      "score": 1.0435562
+     },
+     {
+      "id": "903112",
+      "score": 1.0435562
+     },
+     {
+      "id": "903534",
+      "score": 1.0435562
+     },
+     {
+      "id": "903565",
+      "score": 1.0435562
+     },
+     {
+      "id": "904625",
+      "score": 1.0435562
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 10928098,
+        "counts": {
+         "score_count": 210073,
+         "next_doc_count": 210074,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 18
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 7489186
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "budget": [
+   {
+    "took": 8,
+    "total": {
+     "value": 111819,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "734354",
+      "score": 1.7586365
+     },
+     {
+      "id": "79515",
+      "score": 1.6915637
+     },
+     {
+      "id": "894271",
+      "score": 1.6915637
+     },
+     {
+      "id": "369886",
+      "score": 1.6915637
+     },
+     {
+      "id": "731672",
+      "score": 1.6610487
+     },
+     {
+      "id": "23547",
+      "score": 1.65012
+     },
+     {
+      "id": "49115",
+      "score": 1.65012
+     },
+     {
+      "id": "55682",
+      "score": 1.65012
+     },
+     {
+      "id": "744451",
+      "score": 1.65012
+     },
+     {
+      "id": "230832",
+      "score": 1.65012
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 5711480,
+        "counts": {
+         "score_count": 111819,
+         "next_doc_count": 111820,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 28
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 4118784
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 8,
+    "total": {
+     "value": 111819,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "734354",
+      "score": 1.7586365
+     },
+     {
+      "id": "79515",
+      "score": 1.6915637
+     },
+     {
+      "id": "894271",
+      "score": 1.6915637
+     },
+     {
+      "id": "369886",
+      "score": 1.6915637
+     },
+     {
+      "id": "731672",
+      "score": 1.6610487
+     },
+     {
+      "id": "23547",
+      "score": 1.65012
+     },
+     {
+      "id": "49115",
+      "score": 1.65012
+     },
+     {
+      "id": "55682",
+      "score": 1.65012
+     },
+     {
+      "id": "744451",
+      "score": 1.65012
+     },
+     {
+      "id": "230832",
+      "score": 1.65012
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 5621912,
+        "counts": {
+         "score_count": 111819,
+         "next_doc_count": 111820,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 28
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 4082643
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 8,
+    "total": {
+     "value": 111819,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "734354",
+      "score": 1.7586365
+     },
+     {
+      "id": "79515",
+      "score": 1.6915637
+     },
+     {
+      "id": "894271",
+      "score": 1.6915637
+     },
+     {
+      "id": "369886",
+      "score": 1.6915637
+     },
+     {
+      "id": "731672",
+      "score": 1.6610487
+     },
+     {
+      "id": "23547",
+      "score": 1.65012
+     },
+     {
+      "id": "49115",
+      "score": 1.65012
+     },
+     {
+      "id": "55682",
+      "score": 1.65012
+     },
+     {
+      "id": "744451",
+      "score": 1.65012
+     },
+     {
+      "id": "230832",
+      "score": 1.65012
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 5599408,
+        "counts": {
+         "score_count": 111819,
+         "next_doc_count": 111820,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 28
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 4004466
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "projector": [
+   {
+    "took": 3,
+    "total": {
+     "value": 28709,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "919663",
+      "score": 2.4609246
+     },
+     {
+      "id": "921193",
+      "score": 2.4609246
+     },
+     {
+      "id": "946149",
+      "score": 2.4609246
+     },
+     {
+      "id": "22452",
+      "score": 2.4609246
+     },
+     {
+      "id": "686597",
+      "score": 2.4609246
+     },
+     {
+      "id": "686620",
+      "score": 2.4609246
+     },
+     {
+      "id": "732347",
+      "score": 2.4609246
+     },
+     {
+      "id": "750879",
+      "score": 2.4609246
+     },
+     {
+      "id": "858284",
+      "score": 2.4609246
+     },
+     {
+      "id": "874895",
+      "score": 2.4609246
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 1507509,
+        "counts": {
+         "score_count": 28709,
+         "next_doc_count": 28710,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 16
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1167888
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 3,
+    "total": {
+     "value": 28709,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "919663",
+      "score": 2.4609246
+     },
+     {
+      "id": "921193",
+      "score": 2.4609246
+     },
+     {
+      "id": "946149",
+      "score": 2.4609246
+     },
+     {
+      "id": "22452",
+      "score": 2.4609246
+     },
+     {
+      "id": "686597",
+      "score": 2.4609246
+     },
+     {
+      "id": "686620",
+      "score": 2.4609246
+     },
+     {
+      "id": "732347",
+      "score": 2.4609246
+     },
+     {
+      "id": "750879",
+      "score": 2.4609246
+     },
+     {
+      "id": "858284",
+      "score": 2.4609246
+     },
+     {
+      "id": "874895",
+      "score": 2.4609246
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 1557321,
+        "counts": {
+         "score_count": 28709,
+         "next_doc_count": 28710,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 16
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1169767
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 3,
+    "total": {
+     "value": 28709,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "919663",
+      "score": 2.4609246
+     },
+     {
+      "id": "921193",
+      "score": 2.4609246
+     },
+     {
+      "id": "946149",
+      "score": 2.4609246
+     },
+     {
+      "id": "22452",
+      "score": 2.4609246
+     },
+     {
+      "id": "686597",
+      "score": 2.4609246
+     },
+     {
+      "id": "686620",
+      "score": 2.4609246
+     },
+     {
+      "id": "732347",
+      "score": 2.4609246
+     },
+     {
+      "id": "750879",
+      "score": 2.4609246
+     },
+     {
+      "id": "858284",
+      "score": 2.4609246
+     },
+     {
+      "id": "874895",
+      "score": 2.4609246
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 1577587,
+        "counts": {
+         "score_count": 28709,
+         "next_doc_count": 28710,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 16
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1078367
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "interpreter": [
+   {
+    "took": 1,
+    "total": {
+     "value": 189,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "201469",
+      "score": 4.5457516
+     },
+     {
+      "id": "691764",
+      "score": 4.5457516
+     },
+     {
+      "id": "745686",
+      "score": 4.5457516
+     },
+     {
+      "id": "843414",
+      "score": 4.5457516
+     },
+     {
+      "id": "257656",
+      "score": 4.5457516
+     },
+     {
+      "id": "351643",
+      "score": 4.5457516
+     },
+     {
+      "id": "906178",
+      "score": 4.3220587
+     },
+     {
+      "id": "965542",
+      "score": 4.3220587
+     },
+     {
+      "id": "992317",
+      "score": 4.3220587
+     },
+     {
+      "id": "11824",
+      "score": 4.3220587
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 119176,
+        "counts": {
+         "score_count": 189,
+         "next_doc_count": 190,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 11
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 39818
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 1,
+    "total": {
+     "value": 189,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "201469",
+      "score": 4.5457516
+     },
+     {
+      "id": "691764",
+      "score": 4.5457516
+     },
+     {
+      "id": "745686",
+      "score": 4.5457516
+     },
+     {
+      "id": "843414",
+      "score": 4.5457516
+     },
+     {
+      "id": "257656",
+      "score": 4.5457516
+     },
+     {
+      "id": "351643",
+      "score": 4.5457516
+     },
+     {
+      "id": "906178",
+      "score": 4.3220587
+     },
+     {
+      "id": "965542",
+      "score": 4.3220587
+     },
+     {
+      "id": "992317",
+      "score": 4.3220587
+     },
+     {
+      "id": "11824",
+      "score": 4.3220587
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 78092,
+        "counts": {
+         "score_count": 189,
+         "next_doc_count": 190,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 11
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 46548
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 1,
+    "total": {
+     "value": 189,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 1,
+     "successful": 1,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "201469",
+      "score": 4.5457516
+     },
+     {
+      "id": "691764",
+      "score": 4.5457516
+     },
+     {
+      "id": "745686",
+      "score": 4.5457516
+     },
+     {
+      "id": "843414",
+      "score": 4.5457516
+     },
+     {
+      "id": "257656",
+      "score": 4.5457516
+     },
+     {
+      "id": "351643",
+      "score": 4.5457516
+     },
+     {
+      "id": "906178",
+      "score": 4.3220587
+     },
+     {
+      "id": "965542",
+      "score": 4.3220587
+     },
+     {
+      "id": "992317",
+      "score": 4.3220587
+     },
+     {
+      "id": "11824",
+      "score": 4.3220587
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 88177,
+        "counts": {
+         "score_count": 189,
+         "next_doc_count": 190,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 11
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 37814
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "four": {
+  "meeting": [
+   {
+    "took": 16,
+    "total": {
+     "value": 431988,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "918091",
+      "score": 0.59067756
+     },
+     {
+      "id": "961787",
+      "score": 0.59067756
+     },
+     {
+      "id": "216493",
+      "score": 0.59067756
+     },
+     {
+      "id": "852743",
+      "score": 0.59067756
+     },
+     {
+      "id": "306890",
+      "score": 0.59067756
+     },
+     {
+      "id": "978362",
+      "score": 0.5889857
+     },
+     {
+      "id": "147558",
+      "score": 0.5889857
+     },
+     {
+      "id": "177041",
+      "score": 0.5889857
+     },
+     {
+      "id": "825285",
+      "score": 0.5889857
+     },
+     {
+      "id": "235833",
+      "score": 0.5889857
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 9896663,
+        "counts": {
+         "score_count": 108057,
+         "next_doc_count": 108058,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 18
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 4873719
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 7940264,
+        "counts": {
+         "score_count": 108156,
+         "next_doc_count": 108157,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 20
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 4777041
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 7782037,
+        "counts": {
+         "score_count": 107802,
+         "next_doc_count": 107803,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 21
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 4750216
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 7376590,
+        "counts": {
+         "score_count": 107973,
+         "next_doc_count": 107974,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 22
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 4560933
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 65,
+    "total": {
+     "value": 431988,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "918091",
+      "score": 0.59067756
+     },
+     {
+      "id": "961787",
+      "score": 0.59067756
+     },
+     {
+      "id": "216493",
+      "score": 0.59067756
+     },
+     {
+      "id": "852743",
+      "score": 0.59067756
+     },
+     {
+      "id": "306890",
+      "score": 0.59067756
+     },
+     {
+      "id": "978362",
+      "score": 0.5889857
+     },
+     {
+      "id": "147558",
+      "score": 0.5889857
+     },
+     {
+      "id": "177041",
+      "score": 0.5889857
+     },
+     {
+      "id": "825285",
+      "score": 0.5889857
+     },
+     {
+      "id": "235833",
+      "score": 0.5889857
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 8421840,
+        "counts": {
+         "score_count": 108057,
+         "next_doc_count": 108058,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 18
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 7814626
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 9294863,
+        "counts": {
+         "score_count": 108156,
+         "next_doc_count": 108157,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 20
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 8650680
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 8420125,
+        "counts": {
+         "score_count": 107802,
+         "next_doc_count": 107803,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 21
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 7934617
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 9157276,
+        "counts": {
+         "score_count": 107973,
+         "next_doc_count": 107974,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 22
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 55854658
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 9,
+    "total": {
+     "value": 431988,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "918091",
+      "score": 0.59067756
+     },
+     {
+      "id": "961787",
+      "score": 0.59067756
+     },
+     {
+      "id": "216493",
+      "score": 0.59067756
+     },
+     {
+      "id": "852743",
+      "score": 0.59067756
+     },
+     {
+      "id": "306890",
+      "score": 0.59067756
+     },
+     {
+      "id": "978362",
+      "score": 0.5889857
+     },
+     {
+      "id": "147558",
+      "score": 0.5889857
+     },
+     {
+      "id": "177041",
+      "score": 0.5889857
+     },
+     {
+      "id": "825285",
+      "score": 0.5889857
+     },
+     {
+      "id": "235833",
+      "score": 0.5889857
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 6607585,
+        "counts": {
+         "score_count": 108057,
+         "next_doc_count": 108058,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 18
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 4526983
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 6631484,
+        "counts": {
+         "score_count": 108156,
+         "next_doc_count": 108157,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 20
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 4496925
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 6564843,
+        "counts": {
+         "score_count": 107802,
+         "next_doc_count": 107803,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 21
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 4465237
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:meet",
+        "timeNs": 6740132,
+        "counts": {
+         "score_count": 107973,
+         "next_doc_count": 107974,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 22
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 4516444
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "review": [
+   {
+    "took": 5,
+    "total": {
+     "value": 210073,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "378511",
+      "score": 1.0455685
+     },
+     {
+      "id": "381662",
+      "score": 1.0455685
+     },
+     {
+      "id": "382528",
+      "score": 1.0455685
+     },
+     {
+      "id": "385099",
+      "score": 1.0455685
+     },
+     {
+      "id": "385564",
+      "score": 1.0455685
+     },
+     {
+      "id": "388109",
+      "score": 1.0455685
+     },
+     {
+      "id": "388779",
+      "score": 1.0455685
+     },
+     {
+      "id": "388809",
+      "score": 1.0455685
+     },
+     {
+      "id": "389456",
+      "score": 1.0455685
+     },
+     {
+      "id": "391292",
+      "score": 1.0455685
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 3167140,
+        "counts": {
+         "score_count": 52553,
+         "next_doc_count": 52554,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 15
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 2217276
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 3215824,
+        "counts": {
+         "score_count": 52422,
+         "next_doc_count": 52423,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 17
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 2216491
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 3222112,
+        "counts": {
+         "score_count": 52399,
+         "next_doc_count": 52400,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 15
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 2210294
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 3262028,
+        "counts": {
+         "score_count": 52699,
+         "next_doc_count": 52700,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 17
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 2213580
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 5,
+    "total": {
+     "value": 210073,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "378511",
+      "score": 1.0455685
+     },
+     {
+      "id": "381662",
+      "score": 1.0455685
+     },
+     {
+      "id": "382528",
+      "score": 1.0455685
+     },
+     {
+      "id": "385099",
+      "score": 1.0455685
+     },
+     {
+      "id": "385564",
+      "score": 1.0455685
+     },
+     {
+      "id": "388109",
+      "score": 1.0455685
+     },
+     {
+      "id": "388779",
+      "score": 1.0455685
+     },
+     {
+      "id": "388809",
+      "score": 1.0455685
+     },
+     {
+      "id": "389456",
+      "score": 1.0455685
+     },
+     {
+      "id": "391292",
+      "score": 1.0455685
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 3150999,
+        "counts": {
+         "score_count": 52553,
+         "next_doc_count": 52554,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 15
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 2257044
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 3170891,
+        "counts": {
+         "score_count": 52422,
+         "next_doc_count": 52423,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 17
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 2234579
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 3185555,
+        "counts": {
+         "score_count": 52399,
+         "next_doc_count": 52400,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 15
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 2205670
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 3194493,
+        "counts": {
+         "score_count": 52699,
+         "next_doc_count": 52700,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 17
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 2229600
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 5,
+    "total": {
+     "value": 210073,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "378511",
+      "score": 1.0455685
+     },
+     {
+      "id": "381662",
+      "score": 1.0455685
+     },
+     {
+      "id": "382528",
+      "score": 1.0455685
+     },
+     {
+      "id": "385099",
+      "score": 1.0455685
+     },
+     {
+      "id": "385564",
+      "score": 1.0455685
+     },
+     {
+      "id": "388109",
+      "score": 1.0455685
+     },
+     {
+      "id": "388779",
+      "score": 1.0455685
+     },
+     {
+      "id": "388809",
+      "score": 1.0455685
+     },
+     {
+      "id": "389456",
+      "score": 1.0455685
+     },
+     {
+      "id": "391292",
+      "score": 1.0455685
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 3145136,
+        "counts": {
+         "score_count": 52553,
+         "next_doc_count": 52554,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 15
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 2235751
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 3178345,
+        "counts": {
+         "score_count": 52422,
+         "next_doc_count": 52423,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 17
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 2226605
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 3198910,
+        "counts": {
+         "score_count": 52399,
+         "next_doc_count": 52400,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 15
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 2192321
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:review",
+        "timeNs": 3222190,
+        "counts": {
+         "score_count": 52699,
+         "next_doc_count": 52700,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 17
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 2237242
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "budget": [
+   {
+    "took": 3,
+    "total": {
+     "value": 111819,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "734354",
+      "score": 1.760095
+     },
+     {
+      "id": "79515",
+      "score": 1.6933036
+     },
+     {
+      "id": "894271",
+      "score": 1.6929976
+     },
+     {
+      "id": "369886",
+      "score": 1.690622
+     },
+     {
+      "id": "731672",
+      "score": 1.6588914
+     },
+     {
+      "id": "55682",
+      "score": 1.6517947
+     },
+     {
+      "id": "744451",
+      "score": 1.6517947
+     },
+     {
+      "id": "230832",
+      "score": 1.6517947
+     },
+     {
+      "id": "276631",
+      "score": 1.6515651
+     },
+     {
+      "id": "23547",
+      "score": 1.649142
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 1861067,
+        "counts": {
+         "score_count": 28054,
+         "next_doc_count": 28055,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 21
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1279225
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 1620730,
+        "counts": {
+         "score_count": 27858,
+         "next_doc_count": 27859,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 23
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1227093
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 1638413,
+        "counts": {
+         "score_count": 27928,
+         "next_doc_count": 27929,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 16
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1225616
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 1635120,
+        "counts": {
+         "score_count": 27979,
+         "next_doc_count": 27980,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 24
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1213691
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 4,
+    "total": {
+     "value": 111819,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "734354",
+      "score": 1.760095
+     },
+     {
+      "id": "79515",
+      "score": 1.6933036
+     },
+     {
+      "id": "894271",
+      "score": 1.6929976
+     },
+     {
+      "id": "369886",
+      "score": 1.690622
+     },
+     {
+      "id": "731672",
+      "score": 1.6588914
+     },
+     {
+      "id": "55682",
+      "score": 1.6517947
+     },
+     {
+      "id": "744451",
+      "score": 1.6517947
+     },
+     {
+      "id": "230832",
+      "score": 1.6517947
+     },
+     {
+      "id": "276631",
+      "score": 1.6515651
+     },
+     {
+      "id": "23547",
+      "score": 1.649142
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 2014086,
+        "counts": {
+         "score_count": 28054,
+         "next_doc_count": 28055,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 21
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1417880
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 1973348,
+        "counts": {
+         "score_count": 27858,
+         "next_doc_count": 27859,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 23
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1388649
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 1698600,
+        "counts": {
+         "score_count": 27928,
+         "next_doc_count": 27929,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 16
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1262208
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 1707116,
+        "counts": {
+         "score_count": 27979,
+         "next_doc_count": 27980,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 24
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1261998
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 55,
+    "total": {
+     "value": 111819,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "734354",
+      "score": 1.760095
+     },
+     {
+      "id": "79515",
+      "score": 1.6933036
+     },
+     {
+      "id": "894271",
+      "score": 1.6929976
+     },
+     {
+      "id": "369886",
+      "score": 1.690622
+     },
+     {
+      "id": "731672",
+      "score": 1.6588914
+     },
+     {
+      "id": "55682",
+      "score": 1.6517947
+     },
+     {
+      "id": "744451",
+      "score": 1.6517947
+     },
+     {
+      "id": "230832",
+      "score": 1.6517947
+     },
+     {
+      "id": "276631",
+      "score": 1.6515651
+     },
+     {
+      "id": "23547",
+      "score": 1.649142
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 1692962,
+        "counts": {
+         "score_count": 28054,
+         "next_doc_count": 28055,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 21
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1231451
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 1691469,
+        "counts": {
+         "score_count": 27858,
+         "next_doc_count": 27859,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 23
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1229869
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 1752544,
+        "counts": {
+         "score_count": 27928,
+         "next_doc_count": 27929,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 16
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1226974
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:budget",
+        "timeNs": 1712762,
+        "counts": {
+         "score_count": 27979,
+         "next_doc_count": 27980,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 24
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 1238920
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "projector": [
+   {
+    "took": 1,
+    "total": {
+     "value": 28709,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "919663",
+      "score": 2.463791
+     },
+     {
+      "id": "946149",
+      "score": 2.463791
+     },
+     {
+      "id": "750879",
+      "score": 2.463791
+     },
+     {
+      "id": "858284",
+      "score": 2.463791
+     },
+     {
+      "id": "299820",
+      "score": 2.463791
+     },
+     {
+      "id": "575574",
+      "score": 2.4617395
+     },
+     {
+      "id": "921193",
+      "score": 2.4617395
+     },
+     {
+      "id": "22452",
+      "score": 2.4617395
+     },
+     {
+      "id": "439441",
+      "score": 2.4617395
+     },
+     {
+      "id": "404486",
+      "score": 2.4593077
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 444319,
+        "counts": {
+         "score_count": 7207,
+         "next_doc_count": 7208,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 14
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 336150
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 426811,
+        "counts": {
+         "score_count": 7158,
+         "next_doc_count": 7159,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 12
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 329574
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 430562,
+        "counts": {
+         "score_count": 7204,
+         "next_doc_count": 7205,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 14
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 342116
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 418446,
+        "counts": {
+         "score_count": 7140,
+         "next_doc_count": 7141,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 15
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 330196
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 2,
+    "total": {
+     "value": 28709,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "919663",
+      "score": 2.463791
+     },
+     {
+      "id": "946149",
+      "score": 2.463791
+     },
+     {
+      "id": "750879",
+      "score": 2.463791
+     },
+     {
+      "id": "858284",
+      "score": 2.463791
+     },
+     {
+      "id": "299820",
+      "score": 2.463791
+     },
+     {
+      "id": "575574",
+      "score": 2.4617395
+     },
+     {
+      "id": "921193",
+      "score": 2.4617395
+     },
+     {
+      "id": "22452",
+      "score": 2.4617395
+     },
+     {
+      "id": "439441",
+      "score": 2.4617395
+     },
+     {
+      "id": "404486",
+      "score": 2.4593077
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 452471,
+        "counts": {
+         "score_count": 7207,
+         "next_doc_count": 7208,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 14
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 331633
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 432167,
+        "counts": {
+         "score_count": 7158,
+         "next_doc_count": 7159,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 12
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 344998
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 434390,
+        "counts": {
+         "score_count": 7204,
+         "next_doc_count": 7205,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 14
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 343248
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 430647,
+        "counts": {
+         "score_count": 7140,
+         "next_doc_count": 7141,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 15
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 353599
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 1,
+    "total": {
+     "value": 28709,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "919663",
+      "score": 2.463791
+     },
+     {
+      "id": "946149",
+      "score": 2.463791
+     },
+     {
+      "id": "750879",
+      "score": 2.463791
+     },
+     {
+      "id": "858284",
+      "score": 2.463791
+     },
+     {
+      "id": "299820",
+      "score": 2.463791
+     },
+     {
+      "id": "575574",
+      "score": 2.4617395
+     },
+     {
+      "id": "921193",
+      "score": 2.4617395
+     },
+     {
+      "id": "22452",
+      "score": 2.4617395
+     },
+     {
+      "id": "439441",
+      "score": 2.4617395
+     },
+     {
+      "id": "404486",
+      "score": 2.4593077
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 439842,
+        "counts": {
+         "score_count": 7207,
+         "next_doc_count": 7208,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 14
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 334149
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 437239,
+        "counts": {
+         "score_count": 7158,
+         "next_doc_count": 7159,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 12
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 355799
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 421066,
+        "counts": {
+         "score_count": 7204,
+         "next_doc_count": 7205,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 14
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 335429
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:projector",
+        "timeNs": 430931,
+        "counts": {
+         "score_count": 7140,
+         "next_doc_count": 7141,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 15
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 336366
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "interpreter": [
+   {
+    "took": 1,
+    "total": {
+     "value": 189,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "201469",
+      "score": 4.6438103
+     },
+     {
+      "id": "691764",
+      "score": 4.6438103
+     },
+     {
+      "id": "843414",
+      "score": 4.6438103
+     },
+     {
+      "id": "257656",
+      "score": 4.6438103
+     },
+     {
+      "id": "351643",
+      "score": 4.553317
+     },
+     {
+      "id": "745686",
+      "score": 4.432453
+     },
+     {
+      "id": "179421",
+      "score": 4.4154468
+     },
+     {
+      "id": "769093",
+      "score": 4.4154468
+     },
+     {
+      "id": "792945",
+      "score": 4.4154468
+     },
+     {
+      "id": "254192",
+      "score": 4.4154468
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 77532,
+        "counts": {
+         "score_count": 39,
+         "next_doc_count": 40,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 9
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 12615
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 80495,
+        "counts": {
+         "score_count": 58,
+         "next_doc_count": 59,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 8
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 16794
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 77999,
+        "counts": {
+         "score_count": 46,
+         "next_doc_count": 47,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 7
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 15131
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 49591,
+        "counts": {
+         "score_count": 46,
+         "next_doc_count": 47,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 9
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 14068
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 1,
+    "total": {
+     "value": 189,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "201469",
+      "score": 4.6438103
+     },
+     {
+      "id": "691764",
+      "score": 4.6438103
+     },
+     {
+      "id": "843414",
+      "score": 4.6438103
+     },
+     {
+      "id": "257656",
+      "score": 4.6438103
+     },
+     {
+      "id": "351643",
+      "score": 4.553317
+     },
+     {
+      "id": "745686",
+      "score": 4.432453
+     },
+     {
+      "id": "179421",
+      "score": 4.4154468
+     },
+     {
+      "id": "769093",
+      "score": 4.4154468
+     },
+     {
+      "id": "792945",
+      "score": 4.4154468
+     },
+     {
+      "id": "254192",
+      "score": 4.4154468
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 43320,
+        "counts": {
+         "score_count": 39,
+         "next_doc_count": 40,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 9
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 11918
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 46240,
+        "counts": {
+         "score_count": 58,
+         "next_doc_count": 59,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 8
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 15152
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 53750,
+        "counts": {
+         "score_count": 46,
+         "next_doc_count": 47,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 7
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 16998
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 45029,
+        "counts": {
+         "score_count": 46,
+         "next_doc_count": 47,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 9
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 12893
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "took": 1,
+    "total": {
+     "value": 189,
+     "relation": "eq"
+    },
+    "shards": {
+     "total": 4,
+     "successful": 4,
+     "skipped": 0,
+     "failed": 0
+    },
+    "hits": [
+     {
+      "id": "201469",
+      "score": 4.6438103
+     },
+     {
+      "id": "691764",
+      "score": 4.6438103
+     },
+     {
+      "id": "843414",
+      "score": 4.6438103
+     },
+     {
+      "id": "257656",
+      "score": 4.6438103
+     },
+     {
+      "id": "351643",
+      "score": 4.553317
+     },
+     {
+      "id": "745686",
+      "score": 4.432453
+     },
+     {
+      "id": "179421",
+      "score": 4.4154468
+     },
+     {
+      "id": "769093",
+      "score": 4.4154468
+     },
+     {
+      "id": "792945",
+      "score": 4.4154468
+     },
+     {
+      "id": "254192",
+      "score": 4.4154468
+     }
+    ],
+    "perShard": [
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][0]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 39700,
+        "counts": {
+         "score_count": 39,
+         "next_doc_count": 40,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 9
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 12004
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][1]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 30109,
+        "counts": {
+         "score_count": 58,
+         "next_doc_count": 59,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 8
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 14240
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][2]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 38052,
+        "counts": {
+         "score_count": 46,
+         "next_doc_count": 47,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 7
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 13201
+       }
+      ]
+     },
+     {
+      "id": "[EGNuuzmESgCLsxSwd7c__w][bookings_s4][3]",
+      "query": [
+       {
+        "type": "TermQuery",
+        "description": "text:interpret",
+        "timeNs": 36870,
+        "counts": {
+         "score_count": 46,
+         "next_doc_count": 47,
+         "advance_count": 0,
+         "shallow_advance_count": 0,
+         "compute_max_score_count": 0,
+         "build_scorer_count": 2,
+         "create_weight_count": 1,
+         "set_min_competitive_score_count": 9
+        },
+        "children": []
+       }
+      ],
+      "collectors": [
+       {
+        "name": "TopScoreDocCollector",
+        "reason": "search_top_hits",
+        "timeNs": 12989
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "copyS": 12.4,
+ "index4": {
+  "health": "green",
+  "status": "open",
+  "index": "bookings_s4",
+  "uuid": "q2fForjNRE2mr1O7S1xTUw",
+  "pri": "4",
+  "rep": "0",
+  "docs.count": "1000000",
+  "docs.deleted": "0",
+  "store.size": "111269951",
+  "pri.store.size": "111269951"
+ },
+ "timed": {
+  "reps": 100,
+  "rounds": 3,
+  "variants": [
+   "plain",
+   "minScore0"
+  ],
+  "results": [
+   {
+    "round": 1,
+    "word": "meeting",
+    "variant": "plain",
+    "ms": [
+     2.131,
+     1.995,
+     1.849,
+     1.866,
+     2.193,
+     2.069,
+     2.106,
+     2.079,
+     2.13,
+     2.184,
+     2.049,
+     1.967,
+     1.951,
+     2.168,
+     2.232,
+     2.025,
+     2.145,
+     2.205,
+     2.012,
+     2.204,
+     2.245,
+     2.09,
+     2.002,
+     2.021,
+     1.81,
+     1.715,
+     1.662,
+     1.615,
+     1.803,
+     2.326,
+     2.31,
+     2.1,
+     2.088,
+     2.082,
+     1.9,
+     1.89,
+     2.016,
+     1.886,
+     3.209,
+     1.94,
+     1.824,
+     1.85,
+     1.817,
+     1.904,
+     1.863,
+     1.837,
+     1.713,
+     1.575,
+     1.57,
+     1.621,
+     1.695,
+     1.675,
+     1.605,
+     1.891,
+     1.835,
+     1.631,
+     1.531,
+     1.605,
+     1.482,
+     1.355,
+     1.27,
+     1.456,
+     1.764,
+     2.082,
+     1.726,
+     1.636,
+     1.767,
+     1.718,
+     1.674,
+     1.816,
+     1.699,
+     1.847,
+     2.208,
+     1.867,
+     1.73,
+     1.589,
+     1.625,
+     1.594,
+     1.54,
+     1.546,
+     1.644,
+     1.572,
+     1.492,
+     1.444,
+     1.54,
+     1.472,
+     1.377,
+     1.469,
+     1.587,
+     1.646,
+     2.768,
+     1.898,
+     1.613,
+     1.51,
+     1.309,
+     1.305,
+     1.407,
+     1.417,
+     1.59,
+     2.181
+    ],
+    "took": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "total": {
+     "value": 431988,
+     "relation": "eq"
+    },
+    "top": [
+     "905770",
+     "918091",
+     "961787",
+     "964939",
+     "978362",
+     "50417",
+     "147558",
+     "177041",
+     "216493",
+     "694163"
+    ]
+   },
+   {
+    "round": 1,
+    "word": "meeting",
+    "variant": "minScore0",
+    "ms": [
+     33.41,
+     26.821,
+     26.836,
+     26.325,
+     25.75,
+     10.044,
+     10.128,
+     9.82,
+     9.7,
+     9.696,
+     9.702,
+     9.719,
+     9.725,
+     9.569,
+     9.222,
+     8.993,
+     9.281,
+     9.322,
+     8.005,
+     6.817,
+     6.17,
+     6.689,
+     6.362,
+     6.041,
+     6.087,
+     5.928,
+     5.321,
+     5.798,
+     5.863,
+     5.669,
+     5.599,
+     5.524,
+     6.358,
+     5.877,
+     5.506,
+     5.701,
+     5.577,
+     5.624,
+     5.617,
+     5.313,
+     6.011,
+     5.363,
+     5.259,
+     5.102,
+     5.07,
+     4.973,
+     5.124,
+     5.234,
+     5.22,
+     5.312,
+     5.342,
+     5.046,
+     5.995,
+     6.16,
+     5.966,
+     6.275,
+     6.301,
+     6.186,
+     6.369,
+     6.031,
+     6.468,
+     6.038,
+     6.032,
+     5.603,
+     5.502,
+     5.745,
+     5.44,
+     5.196,
+     5.446,
+     5.294,
+     5.221,
+     5.789,
+     5.724,
+     5.827,
+     5.833,
+     5.607,
+     6.218,
+     6.275,
+     6.313,
+     6.098,
+     6.019,
+     6.133,
+     5.839,
+     10.722,
+     5.698,
+     5.595,
+     5.462,
+     5.359,
+     5.186,
+     5.299,
+     5.24,
+     5.32,
+     5.065,
+     4.918,
+     5.072,
+     5.601,
+     5.804,
+     6.723,
+     5.937,
+     5.637
+    ],
+    "took": [
+     32,
+     25,
+     25,
+     25,
+     24,
+     9,
+     9,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     7,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     5,
+     4,
+     4,
+     4,
+     5,
+     5,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     9,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5,
+     4
+    ],
+    "total": {
+     "value": 431988,
+     "relation": "eq"
+    },
+    "top": [
+     "905770",
+     "918091",
+     "961787",
+     "964939",
+     "978362",
+     "50417",
+     "147558",
+     "177041",
+     "216493",
+     "694163"
+    ]
+   },
+   {
+    "round": 1,
+    "word": "review",
+    "variant": "plain",
+    "ms": [
+     1.642,
+     1.408,
+     1.135,
+     1.066,
+     1.066,
+     0.989,
+     1.019,
+     1.011,
+     1.067,
+     1.002,
+     1.005,
+     0.991,
+     1.139,
+     1.015,
+     1.051,
+     1.423,
+     1.341,
+     1.208,
+     1.042,
+     1.086,
+     1.018,
+     1.109,
+     0.992,
+     0.964,
+     0.963,
+     0.953,
+     0.979,
+     0.953,
+     0.959,
+     1.062,
+     1.134,
+     1.02,
+     0.993,
+     0.985,
+     0.993,
+     0.983,
+     0.987,
+     0.957,
+     5.722,
+     1.062,
+     1.102,
+     1.392,
+     1.022,
+     0.989,
+     0.972,
+     1.005,
+     1.007,
+     0.954,
+     1.016,
+     1.119,
+     1.016,
+     1.063,
+     0.998,
+     0.984,
+     0.952,
+     0.969,
+     1.416,
+     1.258,
+     1.089,
+     1.044,
+     1.168,
+     1.08,
+     1.344,
+     1.175,
+     1.05,
+     1.11,
+     1.09,
+     1.144,
+     1.051,
+     1.177,
+     1.21,
+     1.126,
+     0.967,
+     0.93,
+     0.959,
+     1.0,
+     0.938,
+     0.986,
+     0.986,
+     1.004,
+     1.028,
+     1.018,
+     1.014,
+     1.04,
+     1.173,
+     1.223,
+     1.168,
+     0.975,
+     1.014,
+     0.981,
+     1.059,
+     1.018,
+     0.946,
+     0.958,
+     0.97,
+     0.961,
+     0.966,
+     0.914,
+     0.944,
+     1.247
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 210073,
+     "relation": "eq"
+    },
+    "top": [
+     "901363",
+     "901562",
+     "901724",
+     "902455",
+     "902621",
+     "902831",
+     "903112",
+     "903534",
+     "903565",
+     "904625"
+    ]
+   },
+   {
+    "round": 1,
+    "word": "review",
+    "variant": "minScore0",
+    "ms": [
+     3.183,
+     2.87,
+     2.944,
+     2.953,
+     3.167,
+     3.042,
+     2.966,
+     2.979,
+     2.854,
+     2.805,
+     3.715,
+     3.679,
+     3.166,
+     3.023,
+     3.286,
+     2.99,
+     2.955,
+     2.922,
+     3.054,
+     2.986,
+     3.567,
+     3.197,
+     3.138,
+     2.922,
+     2.938,
+     3.157,
+     3.07,
+     2.999,
+     3.067,
+     3.038,
+     2.962,
+     2.826,
+     2.833,
+     2.876,
+     2.901,
+     3.053,
+     3.182,
+     3.011,
+     2.803,
+     2.882,
+     2.974,
+     2.827,
+     2.895,
+     2.881,
+     3.347,
+     3.401,
+     3.429,
+     3.279,
+     3.055,
+     3.078,
+     3.928,
+     4.586,
+     3.987,
+     4.132,
+     4.227,
+     4.054,
+     4.003,
+     3.834,
+     4.073,
+     3.691,
+     3.361,
+     3.372,
+     3.161,
+     2.961,
+     2.842,
+     2.852,
+     2.915,
+     2.979,
+     2.955,
+     2.911,
+     2.938,
+     2.812,
+     3.47,
+     3.724,
+     3.458,
+     3.494,
+     3.511,
+     3.409,
+     3.323,
+     3.247,
+     3.133,
+     3.371,
+     3.333,
+     3.294,
+     3.329,
+     3.603,
+     3.49,
+     3.345,
+     3.368,
+     3.347,
+     3.649,
+     3.44,
+     3.281,
+     3.401,
+     3.634,
+     4.794,
+     3.526,
+     30.035,
+     4.091,
+     3.887
+    ],
+    "took": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     29,
+     3,
+     3
+    ],
+    "total": {
+     "value": 210073,
+     "relation": "eq"
+    },
+    "top": [
+     "901363",
+     "901562",
+     "901724",
+     "902455",
+     "902621",
+     "902831",
+     "903112",
+     "903534",
+     "903565",
+     "904625"
+    ]
+   },
+   {
+    "round": 1,
+    "word": "budget",
+    "variant": "plain",
+    "ms": [
+     1.814,
+     1.542,
+     1.286,
+     1.176,
+     1.181,
+     1.236,
+     1.242,
+     1.114,
+     1.215,
+     1.255,
+     1.201,
+     1.382,
+     1.257,
+     1.26,
+     1.357,
+     1.251,
+     1.225,
+     1.188,
+     1.195,
+     1.171,
+     1.083,
+     1.256,
+     1.253,
+     1.882,
+     1.775,
+     1.551,
+     1.662,
+     1.51,
+     1.427,
+     1.359,
+     1.203,
+     1.16,
+     1.269,
+     1.435,
+     1.552,
+     1.36,
+     1.478,
+     1.468,
+     1.417,
+     1.378,
+     1.301,
+     1.161,
+     1.166,
+     1.204,
+     1.114,
+     1.323,
+     1.179,
+     1.131,
+     1.053,
+     1.068,
+     1.066,
+     1.113,
+     1.027,
+     1.08,
+     1.253,
+     1.155,
+     1.089,
+     1.1,
+     1.315,
+     1.399,
+     1.317,
+     1.264,
+     1.061,
+     1.39,
+     1.34,
+     1.136,
+     1.158,
+     1.361,
+     1.221,
+     1.177,
+     1.091,
+     1.38,
+     1.138,
+     1.141,
+     1.197,
+     1.182,
+     1.082,
+     1.168,
+     1.083,
+     1.122,
+     1.056,
+     1.171,
+     1.071,
+     1.066,
+     1.084,
+     1.17,
+     1.212,
+     1.183,
+     1.1,
+     1.022,
+     1.082,
+     1.11,
+     1.107,
+     1.033,
+     1.059,
+     1.016,
+     1.135,
+     1.113,
+     1.435,
+     1.437
+    ],
+    "took": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 111819,
+     "relation": "eq"
+    },
+    "top": [
+     "734354",
+     "79515",
+     "894271",
+     "369886",
+     "731672",
+     "23547",
+     "49115",
+     "55682",
+     "744451",
+     "230832"
+    ]
+   },
+   {
+    "round": 1,
+    "word": "budget",
+    "variant": "minScore0",
+    "ms": [
+     2.203,
+     2.084,
+     1.993,
+     1.958,
+     1.988,
+     2.083,
+     2.037,
+     2.182,
+     2.234,
+     2.235,
+     2.008,
+     2.041,
+     2.249,
+     2.293,
+     2.572,
+     2.329,
+     2.073,
+     1.98,
+     1.971,
+     2.035,
+     1.974,
+     2.426,
+     2.434,
+     2.229,
+     2.1,
+     2.06,
+     1.938,
+     1.958,
+     2.088,
+     2.238,
+     2.04,
+     2.014,
+     1.894,
+     2.026,
+     2.021,
+     2.217,
+     2.207,
+     1.98,
+     1.918,
+     1.999,
+     1.902,
+     1.943,
+     1.928,
+     2.12,
+     2.37,
+     2.408,
+     2.415,
+     2.342,
+     2.331,
+     2.454,
+     2.72,
+     2.533,
+     2.428,
+     2.543,
+     2.483,
+     2.829,
+     2.4,
+     2.336,
+     2.137,
+     2.075,
+     2.044,
+     2.037,
+     2.111,
+     2.998,
+     2.647,
+     2.332,
+     2.491,
+     2.318,
+     2.322,
+     2.596,
+     3.127,
+     3.759,
+     4.986,
+     3.086,
+     3.005,
+     2.925,
+     2.606,
+     2.297,
+     2.113,
+     2.756,
+     3.085,
+     2.776,
+     2.488,
+     2.301,
+     2.197,
+     2.414,
+     2.439,
+     2.311,
+     2.346,
+     2.444,
+     2.45,
+     2.362,
+     2.272,
+     2.126,
+     2.003,
+     2.059,
+     2.058,
+     2.019,
+     1.934,
+     3.319
+    ],
+    "took": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "total": {
+     "value": 111819,
+     "relation": "eq"
+    },
+    "top": [
+     "734354",
+     "79515",
+     "894271",
+     "369886",
+     "731672",
+     "23547",
+     "49115",
+     "55682",
+     "744451",
+     "230832"
+    ]
+   },
+   {
+    "round": 1,
+    "word": "projector",
+    "variant": "plain",
+    "ms": [
+     1.405,
+     1.161,
+     1.045,
+     0.996,
+     1.017,
+     1.021,
+     0.961,
+     1.022,
+     1.004,
+     1.04,
+     0.992,
+     1.04,
+     1.221,
+     1.223,
+     1.128,
+     1.154,
+     1.062,
+     1.041,
+     1.045,
+     1.13,
+     1.092,
+     1.065,
+     1.01,
+     1.045,
+     1.091,
+     1.197,
+     1.138,
+     1.095,
+     0.986,
+     0.994,
+     1.002,
+     0.987,
+     0.983,
+     1.055,
+     1.164,
+     1.289,
+     1.072,
+     1.048,
+     1.063,
+     1.699,
+     1.449,
+     1.331,
+     1.2,
+     1.156,
+     1.221,
+     1.234,
+     1.43,
+     1.386,
+     1.248,
+     1.248,
+     1.31,
+     1.485,
+     1.388,
+     1.419,
+     1.297,
+     1.5,
+     1.679,
+     1.527,
+     1.436,
+     1.368,
+     1.412,
+     1.893,
+     1.66,
+     1.531,
+     1.454,
+     1.634,
+     1.672,
+     1.466,
+     1.397,
+     1.324,
+     1.418,
+     1.711,
+     1.706,
+     1.67,
+     1.658,
+     1.703,
+     1.804,
+     1.294,
+     1.118,
+     1.121,
+     1.211,
+     1.432,
+     1.137,
+     1.268,
+     1.427,
+     1.392,
+     1.341,
+     1.442,
+     1.56,
+     1.507,
+     1.531,
+     1.717,
+     1.844,
+     1.499,
+     1.258,
+     1.192,
+     1.315,
+     1.134,
+     1.175,
+     1.087
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 28709,
+     "relation": "eq"
+    },
+    "top": [
+     "919663",
+     "921193",
+     "946149",
+     "22452",
+     "686597",
+     "686620",
+     "732347",
+     "750879",
+     "858284",
+     "874895"
+    ]
+   },
+   {
+    "round": 1,
+    "word": "projector",
+    "variant": "minScore0",
+    "ms": [
+     1.355,
+     1.71,
+     1.742,
+     1.743,
+     1.654,
+     1.806,
+     1.736,
+     1.602,
+     1.679,
+     1.723,
+     1.591,
+     1.725,
+     1.911,
+     1.648,
+     1.681,
+     1.461,
+     1.731,
+     1.587,
+     1.568,
+     1.469,
+     1.367,
+     1.559,
+     1.542,
+     1.363,
+     1.331,
+     1.368,
+     1.249,
+     1.322,
+     1.274,
+     1.268,
+     1.243,
+     1.388,
+     1.632,
+     1.614,
+     1.332,
+     1.266,
+     1.384,
+     1.267,
+     1.274,
+     1.373,
+     1.353,
+     1.266,
+     1.326,
+     1.28,
+     1.935,
+     1.735,
+     1.455,
+     1.383,
+     1.313,
+     1.289,
+     1.39,
+     1.326,
+     1.358,
+     1.478,
+     1.425,
+     1.412,
+     1.374,
+     1.273,
+     1.338,
+     1.288,
+     1.298,
+     1.265,
+     1.343,
+     1.278,
+     1.359,
+     1.325,
+     1.5,
+     1.547,
+     1.343,
+     1.305,
+     1.28,
+     1.268,
+     1.318,
+     1.305,
+     1.372,
+     1.309,
+     1.29,
+     1.273,
+     1.645,
+     2.246,
+     1.76,
+     1.47,
+     1.31,
+     1.338,
+     1.318,
+     1.367,
+     1.29,
+     1.279,
+     1.621,
+     1.54,
+     1.414,
+     1.349,
+     1.293,
+     1.501,
+     1.316,
+     1.403,
+     1.603,
+     1.439,
+     1.324,
+     1.666
+    ],
+    "took": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 28709,
+     "relation": "eq"
+    },
+    "top": [
+     "919663",
+     "921193",
+     "946149",
+     "22452",
+     "686597",
+     "686620",
+     "732347",
+     "750879",
+     "858284",
+     "874895"
+    ]
+   },
+   {
+    "round": 1,
+    "word": "interpreter",
+    "variant": "plain",
+    "ms": [
+     1.485,
+     1.481,
+     1.135,
+     1.09,
+     1.035,
+     1.064,
+     1.074,
+     1.128,
+     1.26,
+     1.166,
+     1.168,
+     1.26,
+     1.241,
+     1.171,
+     1.028,
+     1.132,
+     1.093,
+     1.031,
+     1.032,
+     1.118,
+     1.137,
+     1.214,
+     1.255,
+     1.01,
+     0.98,
+     1.1,
+     1.237,
+     1.042,
+     1.049,
+     1.06,
+     1.08,
+     1.098,
+     1.002,
+     1.002,
+     0.984,
+     0.96,
+     0.959,
+     1.006,
+     1.034,
+     1.488,
+     1.35,
+     1.188,
+     1.228,
+     1.117,
+     1.259,
+     1.209,
+     1.369,
+     1.18,
+     1.169,
+     0.996,
+     0.987,
+     1.225,
+     1.21,
+     1.207,
+     1.166,
+     1.276,
+     1.063,
+     1.236,
+     1.178,
+     1.266,
+     1.309,
+     1.168,
+     1.242,
+     1.144,
+     1.209,
+     1.141,
+     1.088,
+     1.126,
+     0.961,
+     1.002,
+     0.979,
+     1.017,
+     1.033,
+     1.111,
+     0.973,
+     1.006,
+     1.084,
+     1.045,
+     1.053,
+     1.235,
+     1.217,
+     1.089,
+     1.191,
+     1.061,
+     1.058,
+     0.987,
+     0.999,
+     0.983,
+     1.055,
+     1.093,
+     1.059,
+     1.054,
+     0.969,
+     1.112,
+     1.259,
+     1.295,
+     1.105,
+     1.001,
+     1.026,
+     1.249
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 189,
+     "relation": "eq"
+    },
+    "top": [
+     "201469",
+     "691764",
+     "745686",
+     "843414",
+     "257656",
+     "351643",
+     "906178",
+     "965542",
+     "992317",
+     "11824"
+    ]
+   },
+   {
+    "round": 1,
+    "word": "interpreter",
+    "variant": "minScore0",
+    "ms": [
+     1.446,
+     1.221,
+     1.13,
+     1.108,
+     1.172,
+     1.191,
+     1.275,
+     1.314,
+     1.289,
+     1.201,
+     1.166,
+     1.154,
+     1.094,
+     1.076,
+     1.053,
+     1.185,
+     1.17,
+     1.302,
+     1.19,
+     1.457,
+     1.59,
+     1.505,
+     1.374,
+     1.153,
+     1.319,
+     1.318,
+     1.349,
+     1.229,
+     1.283,
+     1.277,
+     1.392,
+     1.385,
+     1.308,
+     1.266,
+     1.345,
+     1.29,
+     1.225,
+     1.247,
+     1.243,
+     1.141,
+     1.132,
+     1.159,
+     1.168,
+     2.296,
+     1.798,
+     1.455,
+     1.449,
+     1.802,
+     1.545,
+     1.53,
+     1.767,
+     1.444,
+     1.725,
+     1.501,
+     1.415,
+     1.376,
+     1.338,
+     1.291,
+     1.478,
+     1.254,
+     1.214,
+     1.265,
+     1.463,
+     1.908,
+     2.074,
+     1.721,
+     2.073,
+     1.904,
+     1.559,
+     1.396,
+     1.633,
+     1.693,
+     1.593,
+     1.373,
+     1.285,
+     1.363,
+     1.451,
+     1.55,
+     1.414,
+     1.225,
+     1.163,
+     1.271,
+     1.407,
+     1.57,
+     1.614,
+     1.503,
+     1.71,
+     1.455,
+     1.327,
+     1.299,
+     1.143,
+     1.137,
+     1.092,
+     1.228,
+     1.472,
+     1.377,
+     1.486,
+     1.303,
+     1.268,
+     1.333
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 189,
+     "relation": "eq"
+    },
+    "top": [
+     "201469",
+     "691764",
+     "745686",
+     "843414",
+     "257656",
+     "351643",
+     "906178",
+     "965542",
+     "992317",
+     "11824"
+    ]
+   },
+   {
+    "round": 2,
+    "word": "meeting",
+    "variant": "plain",
+    "ms": [
+     1.302,
+     1.331,
+     1.287,
+     1.45,
+     1.497,
+     1.443,
+     1.377,
+     1.428,
+     1.378,
+     1.298,
+     1.341,
+     1.246,
+     1.294,
+     1.32,
+     1.262,
+     1.421,
+     1.948,
+     1.716,
+     1.351,
+     1.282,
+     1.284,
+     1.48,
+     1.702,
+     1.44,
+     1.401,
+     1.694,
+     1.907,
+     1.842,
+     2.115,
+     2.056,
+     2.089,
+     2.03,
+     2.085,
+     1.999,
+     1.935,
+     1.924,
+     1.767,
+     1.737,
+     1.706,
+     1.712,
+     1.789,
+     2.005,
+     2.188,
+     1.844,
+     1.604,
+     1.558,
+     1.553,
+     1.593,
+     1.553,
+     1.653,
+     1.653,
+     2.168,
+     1.957,
+     2.057,
+     2.544,
+     2.351,
+     2.262,
+     2.056,
+     2.038,
+     1.964,
+     3.461,
+     2.025,
+     1.994,
+     1.92,
+     1.955,
+     2.058,
+     2.105,
+     1.993,
+     1.928,
+     1.951,
+     1.861,
+     1.985,
+     2.096,
+     1.895,
+     1.761,
+     1.799,
+     1.853,
+     1.888,
+     1.989,
+     1.974,
+     1.89,
+     2.002,
+     1.92,
+     1.759,
+     1.835,
+     1.9,
+     1.897,
+     2.081,
+     2.155,
+     2.251,
+     2.082,
+     2.221,
+     1.942,
+     1.924,
+     1.97,
+     1.879,
+     2.06,
+     1.975,
+     1.883,
+     1.802
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "total": {
+     "value": 431988,
+     "relation": "eq"
+    },
+    "top": [
+     "905770",
+     "918091",
+     "961787",
+     "964939",
+     "978362",
+     "50417",
+     "147558",
+     "177041",
+     "216493",
+     "694163"
+    ]
+   },
+   {
+    "round": 2,
+    "word": "meeting",
+    "variant": "minScore0",
+    "ms": [
+     6.982,
+     6.879,
+     7.237,
+     7.245,
+     6.748,
+     6.863,
+     7.038,
+     6.836,
+     6.64,
+     6.588,
+     6.779,
+     6.584,
+     6.669,
+     6.5,
+     6.824,
+     6.694,
+     6.488,
+     6.695,
+     6.486,
+     6.615,
+     6.561,
+     6.667,
+     6.7,
+     7.004,
+     6.981,
+     7.423,
+     7.28,
+     7.201,
+     7.008,
+     6.993,
+     7.028,
+     6.99,
+     6.916,
+     6.838,
+     6.756,
+     17.185,
+     6.758,
+     6.843,
+     6.835,
+     6.858,
+     7.544,
+     34.002,
+     7.102,
+     6.604,
+     6.769,
+     6.562,
+     19.163,
+     8.107,
+     6.399,
+     6.69,
+     6.62,
+     6.431,
+     6.7,
+     6.527,
+     6.569,
+     6.127,
+     6.03,
+     6.41,
+     5.948,
+     6.127,
+     5.963,
+     6.05,
+     6.193,
+     6.021,
+     5.857,
+     6.315,
+     5.685,
+     6.038,
+     5.823,
+     5.87,
+     6.214,
+     6.429,
+     6.146,
+     6.122,
+     5.898,
+     6.251,
+     5.743,
+     5.947,
+     6.028,
+     5.869,
+     6.026,
+     5.954,
+     6.284,
+     6.299,
+     6.278,
+     7.279,
+     6.324,
+     6.031,
+     6.421,
+     6.304,
+     6.1,
+     6.045,
+     6.209,
+     6.297,
+     6.435,
+     6.241,
+     6.296,
+     6.35,
+     6.283,
+     6.436
+    ],
+    "took": [
+     6,
+     5,
+     6,
+     6,
+     5,
+     5,
+     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     6,
+     6,
+     6,
+     5,
+     5,
+     6,
+     5,
+     5,
+     5,
+     5,
+     8,
+     5,
+     5,
+     5,
+     5,
+     6,
+     32,
+     6,
+     5,
+     5,
+     5,
+     17,
+     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "total": {
+     "value": 431988,
+     "relation": "eq"
+    },
+    "top": [
+     "905770",
+     "918091",
+     "961787",
+     "964939",
+     "978362",
+     "50417",
+     "147558",
+     "177041",
+     "216493",
+     "694163"
+    ]
+   },
+   {
+    "round": 2,
+    "word": "review",
+    "variant": "plain",
+    "ms": [
+     1.849,
+     1.533,
+     1.386,
+     1.258,
+     1.248,
+     1.223,
+     1.303,
+     1.352,
+     1.325,
+     1.345,
+     1.353,
+     1.357,
+     1.379,
+     1.211,
+     1.07,
+     1.089,
+     1.038,
+     1.057,
+     1.112,
+     1.033,
+     1.042,
+     1.14,
+     1.231,
+     1.113,
+     1.107,
+     1.055,
+     0.969,
+     0.99,
+     0.967,
+     1.164,
+     1.013,
+     1.082,
+     1.06,
+     1.132,
+     1.156,
+     1.205,
+     1.582,
+     1.181,
+     1.111,
+     1.075,
+     1.059,
+     0.986,
+     1.033,
+     1.008,
+     1.021,
+     1.034,
+     0.991,
+     1.054,
+     1.015,
+     0.932,
+     1.241,
+     1.766,
+     1.461,
+     1.205,
+     1.126,
+     1.114,
+     1.48,
+     3.346,
+     1.602,
+     1.442,
+     1.399,
+     1.353,
+     1.229,
+     1.137,
+     1.141,
+     1.167,
+     1.105,
+     1.163,
+     1.024,
+     1.1,
+     1.123,
+     1.086,
+     1.088,
+     1.295,
+     1.367,
+     1.229,
+     1.65,
+     1.295,
+     1.302,
+     1.37,
+     1.299,
+     1.297,
+     1.208,
+     1.224,
+     1.198,
+     1.434,
+     1.253,
+     1.123,
+     1.033,
+     0.94,
+     1.037,
+     1.185,
+     1.107,
+     1.094,
+     1.21,
+     1.183,
+     1.176,
+     1.319,
+     1.652,
+     1.543
+    ],
+    "took": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 210073,
+     "relation": "eq"
+    },
+    "top": [
+     "901363",
+     "901562",
+     "901724",
+     "902455",
+     "902621",
+     "902831",
+     "903112",
+     "903534",
+     "903565",
+     "904625"
+    ]
+   },
+   {
+    "round": 2,
+    "word": "review",
+    "variant": "minScore0",
+    "ms": [
+     3.891,
+     3.734,
+     3.684,
+     3.916,
+     3.819,
+     3.615,
+     3.651,
+     3.953,
+     3.688,
+     3.555,
+     3.694,
+     4.056,
+     3.657,
+     3.698,
+     3.433,
+     3.42,
+     3.986,
+     3.94,
+     3.167,
+     3.343,
+     3.915,
+     3.128,
+     3.376,
+     3.438,
+     3.89,
+     3.804,
+     3.929,
+     3.836,
+     4.335,
+     3.99,
+     3.996,
+     3.946,
+     4.006,
+     4.073,
+     4.063,
+     4.103,
+     4.282,
+     3.903,
+     3.824,
+     4.11,
+     4.153,
+     3.997,
+     3.839,
+     4.003,
+     3.702,
+     3.681,
+     3.586,
+     3.996,
+     4.169,
+     4.234,
+     4.09,
+     4.121,
+     4.002,
+     3.844,
+     4.049,
+     4.28,
+     4.193,
+     3.868,
+     4.086,
+     4.044,
+     4.044,
+     4.032,
+     4.128,
+     4.166,
+     3.917,
+     3.89,
+     4.061,
+     3.962,
+     3.849,
+     3.682,
+     3.821,
+     3.541,
+     3.356,
+     3.076,
+     2.95,
+     3.433,
+     3.344,
+     3.076,
+     2.932,
+     3.146,
+     3.329,
+     3.29,
+     3.034,
+     3.277,
+     2.963,
+     2.916,
+     3.049,
+     2.958,
+     2.958,
+     2.906,
+     3.523,
+     3.473,
+     3.319,
+     3.341,
+     3.588,
+     3.341,
+     3.438,
+     3.347,
+     3.52,
+     3.696
+    ],
+    "took": [
+     3,
+     2,
+     2,
+     3,
+     3,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     3,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "total": {
+     "value": 210073,
+     "relation": "eq"
+    },
+    "top": [
+     "901363",
+     "901562",
+     "901724",
+     "902455",
+     "902621",
+     "902831",
+     "903112",
+     "903534",
+     "903565",
+     "904625"
+    ]
+   },
+   {
+    "round": 2,
+    "word": "budget",
+    "variant": "plain",
+    "ms": [
+     1.746,
+     1.559,
+     1.553,
+     1.452,
+     1.273,
+     1.207,
+     1.083,
+     1.267,
+     1.476,
+     1.343,
+     1.208,
+     1.338,
+     1.551,
+     1.197,
+     1.123,
+     1.085,
+     1.122,
+     1.126,
+     1.121,
+     1.107,
+     1.299,
+     1.08,
+     1.049,
+     1.034,
+     0.995,
+     0.992,
+     0.992,
+     1.006,
+     0.946,
+     0.953,
+     0.954,
+     1.151,
+     1.043,
+     0.947,
+     1.005,
+     1.29,
+     1.443,
+     1.53,
+     1.414,
+     1.278,
+     1.179,
+     1.09,
+     1.127,
+     0.985,
+     1.071,
+     1.01,
+     1.414,
+     1.184,
+     1.52,
+     1.307,
+     1.287,
+     1.233,
+     1.36,
+     1.572,
+     1.704,
+     1.704,
+     1.67,
+     1.681,
+     1.556,
+     1.597,
+     1.688,
+     1.627,
+     1.302,
+     1.092,
+     1.077,
+     1.093,
+     1.08,
+     1.055,
+     1.056,
+     1.867,
+     1.714,
+     1.43,
+     1.433,
+     1.532,
+     1.396,
+     1.372,
+     1.759,
+     1.825,
+     1.935,
+     1.562,
+     1.332,
+     1.34,
+     1.31,
+     2.059,
+     2.015,
+     1.876,
+     1.734,
+     1.718,
+     1.696,
+     1.574,
+     1.605,
+     1.713,
+     1.712,
+     2.01,
+     1.802,
+     1.815,
+     2.378,
+     1.805,
+     1.544,
+     1.632
+    ],
+    "took": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 111819,
+     "relation": "eq"
+    },
+    "top": [
+     "734354",
+     "79515",
+     "894271",
+     "369886",
+     "731672",
+     "23547",
+     "49115",
+     "55682",
+     "744451",
+     "230832"
+    ]
+   },
+   {
+    "round": 2,
+    "word": "budget",
+    "variant": "minScore0",
+    "ms": [
+     2.809,
+     2.652,
+     3.139,
+     2.837,
+     2.714,
+     3.038,
+     2.942,
+     2.92,
+     3.313,
+     3.011,
+     2.748,
+     2.487,
+     2.334,
+     2.568,
+     2.628,
+     2.53,
+     2.388,
+     2.336,
+     2.426,
+     2.425,
+     2.903,
+     2.859,
+     2.804,
+     2.817,
+     2.762,
+     3.201,
+     3.186,
+     2.872,
+     2.767,
+     2.774,
+     3.049,
+     3.086,
+     2.781,
+     3.022,
+     2.812,
+     2.953,
+     2.883,
+     2.873,
+     3.144,
+     3.658,
+     3.082,
+     2.906,
+     3.28,
+     3.024,
+     2.975,
+     2.98,
+     3.061,
+     3.029,
+     3.194,
+     3.122,
+     3.007,
+     3.04,
+     3.045,
+     2.969,
+     2.903,
+     2.984,
+     3.255,
+     3.001,
+     3.138,
+     3.156,
+     3.036,
+     3.225,
+     3.245,
+     3.375,
+     3.614,
+     2.901,
+     3.137,
+     3.185,
+     3.033,
+     2.874,
+     2.845,
+     3.008,
+     2.837,
+     2.611,
+     2.325,
+     2.159,
+     3.11,
+     3.981,
+     3.121,
+     2.706,
+     2.718,
+     2.818,
+     2.952,
+     2.796,
+     2.961,
+     2.9,
+     2.921,
+     2.891,
+     2.958,
+     2.88,
+     2.703,
+     2.525,
+     2.639,
+     2.951,
+     2.331,
+     2.188,
+     2.04,
+     2.133,
+     2.362,
+     2.767
+    ],
+    "took": [
+     1,
+     1,
+     2,
+     1,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     1,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "total": {
+     "value": 111819,
+     "relation": "eq"
+    },
+    "top": [
+     "734354",
+     "79515",
+     "894271",
+     "369886",
+     "731672",
+     "23547",
+     "49115",
+     "55682",
+     "744451",
+     "230832"
+    ]
+   },
+   {
+    "round": 2,
+    "word": "projector",
+    "variant": "plain",
+    "ms": [
+     1.961,
+     1.42,
+     1.222,
+     1.32,
+     1.15,
+     1.099,
+     1.138,
+     1.08,
+     1.092,
+     1.063,
+     1.056,
+     1.245,
+     1.253,
+     1.371,
+     1.317,
+     1.185,
+     1.078,
+     1.088,
+     1.021,
+     1.082,
+     1.173,
+     1.318,
+     1.23,
+     1.053,
+     1.157,
+     1.114,
+     1.076,
+     1.071,
+     1.066,
+     1.031,
+     1.142,
+     1.225,
+     1.153,
+     1.053,
+     1.101,
+     1.188,
+     1.048,
+     1.059,
+     1.322,
+     1.302,
+     1.167,
+     1.057,
+     1.092,
+     1.044,
+     1.106,
+     1.174,
+     1.055,
+     1.061,
+     0.996,
+     1.005,
+     1.179,
+     1.186,
+     1.277,
+     1.315,
+     1.221,
+     1.259,
+     1.179,
+     1.1,
+     1.104,
+     1.195,
+     1.116,
+     1.125,
+     1.147,
+     1.179,
+     1.081,
+     1.282,
+     1.135,
+     1.084,
+     1.017,
+     1.022,
+     1.047,
+     1.04,
+     1.034,
+     1.009,
+     1.009,
+     0.953,
+     0.989,
+     0.987,
+     1.066,
+     1.105,
+     1.145,
+     1.159,
+     1.107,
+     1.101,
+     1.035,
+     1.143,
+     1.015,
+     1.033,
+     1.021,
+     1.117,
+     1.055,
+     1.006,
+     0.953,
+     0.973,
+     1.191,
+     1.759,
+     1.822,
+     1.537,
+     1.304,
+     1.16
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 28709,
+     "relation": "eq"
+    },
+    "top": [
+     "919663",
+     "921193",
+     "946149",
+     "22452",
+     "686597",
+     "686620",
+     "732347",
+     "750879",
+     "858284",
+     "874895"
+    ]
+   },
+   {
+    "round": 2,
+    "word": "projector",
+    "variant": "minScore0",
+    "ms": [
+     1.701,
+     1.657,
+     1.583,
+     1.628,
+     1.683,
+     1.687,
+     1.484,
+     1.454,
+     1.448,
+     1.569,
+     1.612,
+     1.614,
+     1.347,
+     1.344,
+     1.243,
+     1.442,
+     1.455,
+     1.317,
+     1.2,
+     1.179,
+     1.238,
+     1.624,
+     1.241,
+     1.319,
+     1.15,
+     1.187,
+     1.337,
+     1.235,
+     1.258,
+     1.296,
+     1.353,
+     1.37,
+     1.25,
+     1.297,
+     1.27,
+     1.217,
+     1.252,
+     1.192,
+     1.338,
+     1.391,
+     1.339,
+     1.33,
+     1.232,
+     1.227,
+     1.584,
+     1.376,
+     1.461,
+     1.452,
+     1.593,
+     1.972,
+     1.802,
+     1.43,
+     1.43,
+     1.289,
+     1.328,
+     1.26,
+     1.223,
+     1.375,
+     1.197,
+     1.44,
+     1.358,
+     1.443,
+     1.415,
+     1.408,
+     1.454,
+     1.501,
+     1.314,
+     1.339,
+     1.26,
+     1.318,
+     1.896,
+     1.685,
+     1.616,
+     1.338,
+     1.328,
+     1.48,
+     1.286,
+     1.279,
+     1.247,
+     1.192,
+     1.339,
+     1.383,
+     1.268,
+     1.323,
+     1.195,
+     1.197,
+     1.175,
+     1.239,
+     1.217,
+     1.12,
+     1.277,
+     1.546,
+     1.555,
+     1.475,
+     1.293,
+     1.196,
+     1.144,
+     1.353,
+     1.249,
+     1.229
+    ],
+    "took": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 28709,
+     "relation": "eq"
+    },
+    "top": [
+     "919663",
+     "921193",
+     "946149",
+     "22452",
+     "686597",
+     "686620",
+     "732347",
+     "750879",
+     "858284",
+     "874895"
+    ]
+   },
+   {
+    "round": 2,
+    "word": "interpreter",
+    "variant": "plain",
+    "ms": [
+     1.112,
+     1.041,
+     1.049,
+     1.001,
+     1.014,
+     1.065,
+     1.128,
+     1.077,
+     1.042,
+     1.058,
+     1.079,
+     1.126,
+     0.978,
+     0.919,
+     1.024,
+     0.982,
+     1.036,
+     1.013,
+     0.997,
+     0.995,
+     1.535,
+     1.034,
+     1.049,
+     0.955,
+     0.896,
+     1.004,
+     1.031,
+     1.005,
+     0.976,
+     1.064,
+     0.983,
+     0.973,
+     0.978,
+     0.982,
+     1.078,
+     1.114,
+     1.03,
+     1.0,
+     0.965,
+     1.049,
+     0.956,
+     0.891,
+     1.078,
+     0.981,
+     0.94,
+     0.946,
+     0.995,
+     1.027,
+     0.992,
+     1.166,
+     1.311,
+     1.27,
+     1.255,
+     1.23,
+     1.102,
+     1.012,
+     1.061,
+     1.029,
+     1.022,
+     0.992,
+     1.086,
+     1.161,
+     1.175,
+     1.299,
+     1.139,
+     1.013,
+     1.021,
+     1.004,
+     1.059,
+     1.167,
+     1.029,
+     0.947,
+     1.288,
+     1.033,
+     1.002,
+     1.028,
+     0.975,
+     1.25,
+     1.1,
+     1.055,
+     0.969,
+     0.94,
+     0.95,
+     0.964,
+     0.912,
+     0.943,
+     0.965,
+     0.933,
+     0.968,
+     0.933,
+     0.945,
+     1.002,
+     1.116,
+     1.148,
+     1.04,
+     0.98,
+     0.958,
+     0.955,
+     0.99,
+     1.175
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 189,
+     "relation": "eq"
+    },
+    "top": [
+     "201469",
+     "691764",
+     "745686",
+     "843414",
+     "257656",
+     "351643",
+     "906178",
+     "965542",
+     "992317",
+     "11824"
+    ]
+   },
+   {
+    "round": 2,
+    "word": "interpreter",
+    "variant": "minScore0",
+    "ms": [
+     1.108,
+     1.478,
+     1.172,
+     1.042,
+     0.971,
+     0.9,
+     1.151,
+     0.992,
+     0.95,
+     0.95,
+     0.887,
+     0.936,
+     0.977,
+     0.914,
+     0.921,
+     0.935,
+     0.896,
+     0.912,
+     0.893,
+     1.039,
+     0.949,
+     0.874,
+     0.928,
+     1.204,
+     1.126,
+     0.994,
+     0.96,
+     0.928,
+     0.898,
+     0.881,
+     0.881,
+     1.116,
+     1.063,
+     0.986,
+     0.968,
+     1.005,
+     0.969,
+     1.071,
+     1.034,
+     1.192,
+     1.14,
+     1.024,
+     0.934,
+     0.983,
+     0.904,
+     0.913,
+     0.891,
+     0.944,
+     0.889,
+     0.971,
+     0.923,
+     0.967,
+     0.898,
+     0.874,
+     0.92,
+     0.923,
+     0.986,
+     1.009,
+     0.989,
+     1.091,
+     1.112,
+     0.963,
+     0.918,
+     0.97,
+     1.153,
+     0.984,
+     0.966,
+     0.968,
+     0.921,
+     0.936,
+     1.371,
+     1.272,
+     1.129,
+     1.188,
+     1.165,
+     1.178,
+     1.098,
+     1.035,
+     1.025,
+     1.147,
+     1.078,
+     1.028,
+     1.106,
+     1.281,
+     1.483,
+     1.365,
+     1.156,
+     1.168,
+     0.993,
+     0.97,
+     0.905,
+     0.852,
+     0.857,
+     0.953,
+     0.933,
+     1.232,
+     1.026,
+     1.043,
+     1.128,
+     1.26
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 189,
+     "relation": "eq"
+    },
+    "top": [
+     "201469",
+     "691764",
+     "745686",
+     "843414",
+     "257656",
+     "351643",
+     "906178",
+     "965542",
+     "992317",
+     "11824"
+    ]
+   },
+   {
+    "round": 3,
+    "word": "meeting",
+    "variant": "plain",
+    "ms": [
+     1.16,
+     1.007,
+     0.941,
+     0.922,
+     1.008,
+     0.956,
+     0.898,
+     0.956,
+     1.074,
+     0.977,
+     1.063,
+     0.898,
+     1.047,
+     1.52,
+     1.066,
+     0.975,
+     1.001,
+     0.978,
+     0.98,
+     0.925,
+     0.993,
+     0.982,
+     1.038,
+     0.989,
+     1.048,
+     0.883,
+     0.916,
+     1.084,
+     1.086,
+     0.975,
+     0.931,
+     0.902,
+     0.922,
+     0.922,
+     0.88,
+     0.85,
+     0.899,
+     0.947,
+     0.881,
+     0.885,
+     0.901,
+     0.922,
+     0.876,
+     0.899,
+     0.89,
+     1.128,
+     1.355,
+     1.155,
+     1.069,
+     0.975,
+     0.945,
+     1.043,
+     0.952,
+     1.045,
+     0.94,
+     0.891,
+     0.889,
+     1.0,
+     0.963,
+     1.131,
+     0.977,
+     0.974,
+     1.103,
+     0.935,
+     1.057,
+     0.974,
+     0.961,
+     0.915,
+     0.922,
+     0.929,
+     0.886,
+     0.913,
+     0.984,
+     0.928,
+     0.898,
+     1.1,
+     1.025,
+     1.189,
+     0.995,
+     0.934,
+     0.909,
+     0.879,
+     0.912,
+     0.891,
+     0.904,
+     0.896,
+     0.931,
+     0.908,
+     0.876,
+     0.903,
+     0.902,
+     0.974,
+     1.114,
+     1.037,
+     0.929,
+     0.889,
+     0.905,
+     0.89,
+     0.939,
+     0.912
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 431988,
+     "relation": "eq"
+    },
+    "top": [
+     "905770",
+     "918091",
+     "961787",
+     "964939",
+     "978362",
+     "50417",
+     "147558",
+     "177041",
+     "216493",
+     "694163"
+    ]
+   },
+   {
+    "round": 3,
+    "word": "meeting",
+    "variant": "minScore0",
+    "ms": [
+     4.936,
+     4.87,
+     4.748,
+     4.721,
+     4.67,
+     5.294,
+     5.684,
+     4.764,
+     4.851,
+     4.875,
+     4.746,
+     5.54,
+     5.178,
+     4.935,
+     5.316,
+     5.036,
+     4.822,
+     4.905,
+     4.803,
+     4.569,
+     4.752,
+     4.657,
+     4.545,
+     5.034,
+     4.856,
+     4.844,
+     4.661,
+     4.943,
+     4.658,
+     4.579,
+     4.68,
+     4.525,
+     4.503,
+     4.902,
+     4.998,
+     4.58,
+     4.908,
+     4.819,
+     4.705,
+     4.558,
+     5.051,
+     4.848,
+     4.571,
+     4.917,
+     4.551,
+     4.499,
+     4.909,
+     5.036,
+     4.628,
+     4.553,
+     4.473,
+     4.401,
+     9.262,
+     4.786,
+     4.638,
+     4.746,
+     4.546,
+     4.393,
+     4.521,
+     4.431,
+     4.345,
+     4.451,
+     5.321,
+     4.96,
+     4.808,
+     4.666,
+     4.415,
+     4.446,
+     4.634,
+     4.833,
+     4.55,
+     4.859,
+     5.286,
+     5.189,
+     5.21,
+     4.972,
+     4.845,
+     5.727,
+     5.266,
+     5.345,
+     5.388,
+     5.174,
+     4.978,
+     5.453,
+     5.51,
+     5.375,
+     5.626,
+     5.749,
+     5.064,
+     4.991,
+     4.887,
+     4.747,
+     5.31,
+     5.134,
+     4.77,
+     4.916,
+     4.755,
+     4.553,
+     4.589,
+     4.908
+    ],
+    "took": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "total": {
+     "value": 431988,
+     "relation": "eq"
+    },
+    "top": [
+     "905770",
+     "918091",
+     "961787",
+     "964939",
+     "978362",
+     "50417",
+     "147558",
+     "177041",
+     "216493",
+     "694163"
+    ]
+   },
+   {
+    "round": 3,
+    "word": "review",
+    "variant": "plain",
+    "ms": [
+     1.207,
+     1.03,
+     0.96,
+     0.845,
+     0.87,
+     0.84,
+     0.789,
+     0.857,
+     0.863,
+     1.083,
+     0.856,
+     1.074,
+     0.934,
+     0.839,
+     0.788,
+     0.812,
+     0.79,
+     0.764,
+     0.847,
+     0.799,
+     0.835,
+     0.802,
+     0.787,
+     0.805,
+     0.807,
+     0.844,
+     0.797,
+     0.771,
+     0.856,
+     0.877,
+     0.973,
+     0.831,
+     1.019,
+     0.931,
+     0.905,
+     0.846,
+     0.838,
+     0.871,
+     1.003,
+     1.012,
+     1.052,
+     1.101,
+     1.091,
+     1.241,
+     1.324,
+     1.158,
+     1.112,
+     1.247,
+     1.082,
+     1.071,
+     0.934,
+     0.95,
+     0.945,
+     0.934,
+     1.0,
+     0.922,
+     0.976,
+     0.938,
+     0.932,
+     0.966,
+     1.108,
+     1.046,
+     1.134,
+     1.087,
+     1.047,
+     1.148,
+     1.006,
+     0.939,
+     1.05,
+     1.129,
+     1.038,
+     1.031,
+     1.051,
+     0.993,
+     1.183,
+     1.173,
+     1.445,
+     1.319,
+     1.216,
+     1.195,
+     1.181,
+     1.124,
+     1.132,
+     1.252,
+     1.303,
+     1.267,
+     1.508,
+     1.465,
+     1.418,
+     1.249,
+     1.156,
+     1.072,
+     1.06,
+     1.036,
+     1.082,
+     1.034,
+     1.15,
+     1.251,
+     1.348,
+     1.361
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 210073,
+     "relation": "eq"
+    },
+    "top": [
+     "901363",
+     "901562",
+     "901724",
+     "902455",
+     "902621",
+     "902831",
+     "903112",
+     "903534",
+     "903565",
+     "904625"
+    ]
+   },
+   {
+    "round": 3,
+    "word": "review",
+    "variant": "minScore0",
+    "ms": [
+     3.804,
+     3.957,
+     3.794,
+     3.891,
+     3.763,
+     3.525,
+     3.497,
+     3.687,
+     3.64,
+     3.512,
+     3.485,
+     3.402,
+     3.682,
+     3.468,
+     3.801,
+     3.722,
+     4.35,
+     3.916,
+     3.584,
+     3.638,
+     3.595,
+     3.758,
+     3.688,
+     3.374,
+     3.51,
+     3.498,
+     3.31,
+     3.342,
+     3.742,
+     3.728,
+     4.492,
+     3.81,
+     3.955,
+     3.636,
+     3.546,
+     3.587,
+     3.8,
+     3.703,
+     3.7,
+     3.634,
+     3.728,
+     3.9,
+     3.59,
+     3.681,
+     3.916,
+     3.61,
+     3.558,
+     3.417,
+     3.35,
+     4.087,
+     4.032,
+     3.52,
+     3.754,
+     3.681,
+     3.578,
+     3.435,
+     3.458,
+     3.642,
+     3.605,
+     3.502,
+     3.593,
+     3.71,
+     3.844,
+     3.627,
+     3.472,
+     3.495,
+     3.935,
+     3.562,
+     3.501,
+     3.395,
+     3.883,
+     3.893,
+     3.84,
+     4.165,
+     4.162,
+     3.993,
+     3.914,
+     4.542,
+     3.946,
+     4.027,
+     3.638,
+     4.015,
+     4.38,
+     4.244,
+     4.037,
+     4.173,
+     3.912,
+     3.961,
+     4.039,
+     4.191,
+     4.155,
+     4.09,
+     4.227,
+     3.989,
+     3.66,
+     3.572,
+     3.724,
+     3.76,
+     3.668,
+     3.646
+    ],
+    "took": [
+     2,
+     3,
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     3,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "total": {
+     "value": 210073,
+     "relation": "eq"
+    },
+    "top": [
+     "901363",
+     "901562",
+     "901724",
+     "902455",
+     "902621",
+     "902831",
+     "903112",
+     "903534",
+     "903565",
+     "904625"
+    ]
+   },
+   {
+    "round": 3,
+    "word": "budget",
+    "variant": "plain",
+    "ms": [
+     1.629,
+     1.336,
+     1.288,
+     1.389,
+     1.27,
+     1.217,
+     1.122,
+     1.008,
+     1.068,
+     0.956,
+     0.995,
+     0.976,
+     1.034,
+     1.099,
+     1.109,
+     1.021,
+     1.161,
+     0.996,
+     0.961,
+     1.01,
+     1.047,
+     0.982,
+     1.002,
+     0.965,
+     0.984,
+     1.097,
+     1.128,
+     1.039,
+     1.151,
+     1.397,
+     1.285,
+     1.269,
+     1.226,
+     1.328,
+     1.111,
+     1.027,
+     1.077,
+     1.025,
+     1.007,
+     1.004,
+     1.092,
+     0.989,
+     1.004,
+     1.007,
+     1.026,
+     1.386,
+     1.454,
+     1.137,
+     1.096,
+     1.021,
+     1.272,
+     1.09,
+     1.431,
+     1.227,
+     1.091,
+     1.062,
+     1.028,
+     1.009,
+     1.198,
+     1.14,
+     1.072,
+     1.003,
+     1.027,
+     0.964,
+     0.926,
+     0.951,
+     0.959,
+     0.921,
+     0.95,
+     0.949,
+     0.95,
+     0.991,
+     0.975,
+     0.96,
+     1.206,
+     1.216,
+     1.399,
+     1.408,
+     1.228,
+     1.217,
+     1.147,
+     1.132,
+     1.031,
+     1.089,
+     1.129,
+     0.949,
+     0.91,
+     0.934,
+     1.547,
+     1.248,
+     1.044,
+     0.956,
+     1.024,
+     0.975,
+     0.961,
+     0.923,
+     0.986,
+     0.978,
+     0.944,
+     0.949
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 111819,
+     "relation": "eq"
+    },
+    "top": [
+     "734354",
+     "79515",
+     "894271",
+     "369886",
+     "731672",
+     "23547",
+     "49115",
+     "55682",
+     "744451",
+     "230832"
+    ]
+   },
+   {
+    "round": 3,
+    "word": "budget",
+    "variant": "minScore0",
+    "ms": [
+     2.463,
+     2.329,
+     2.177,
+     2.288,
+     2.166,
+     2.253,
+     2.003,
+     1.928,
+     2.055,
+     2.122,
+     1.968,
+     2.023,
+     2.029,
+     2.006,
+     2.038,
+     2.013,
+     2.138,
+     2.619,
+     2.037,
+     1.898,
+     2.125,
+     2.304,
+     2.005,
+     1.993,
+     2.362,
+     3.448,
+     2.724,
+     2.622,
+     2.165,
+     2.56,
+     2.191,
+     2.332,
+     2.16,
+     2.036,
+     1.999,
+     2.079,
+     3.307,
+     2.436,
+     2.108,
+     2.158,
+     1.963,
+     2.022,
+     1.978,
+     2.019,
+     2.8,
+     2.332,
+     2.169,
+     2.4,
+     2.188,
+     2.022,
+     2.061,
+     2.474,
+     2.36,
+     2.109,
+     2.235,
+     2.053,
+     2.093,
+     2.054,
+     2.445,
+     2.516,
+     2.339,
+     2.306,
+     2.247,
+     2.191,
+     2.338,
+     2.758,
+     2.555,
+     2.483,
+     2.257,
+     2.187,
+     2.264,
+     2.796,
+     2.568,
+     2.453,
+     2.478,
+     2.686,
+     3.109,
+     3.021,
+     2.912,
+     2.73,
+     2.566,
+     2.568,
+     3.07,
+     2.754,
+     2.95,
+     2.841,
+     2.823,
+     2.792,
+     2.899,
+     2.923,
+     3.026,
+     2.829,
+     2.874,
+     3.23,
+     3.052,
+     2.876,
+     2.976,
+     2.895,
+     2.77,
+     2.868
+    ],
+    "took": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     2,
+     1,
+     2,
+     2,
+     1,
+     1,
+     2,
+     2,
+     2,
+     1,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2
+    ],
+    "total": {
+     "value": 111819,
+     "relation": "eq"
+    },
+    "top": [
+     "734354",
+     "79515",
+     "894271",
+     "369886",
+     "731672",
+     "23547",
+     "49115",
+     "55682",
+     "744451",
+     "230832"
+    ]
+   },
+   {
+    "round": 3,
+    "word": "projector",
+    "variant": "plain",
+    "ms": [
+     1.593,
+     1.695,
+     1.546,
+     1.6,
+     1.583,
+     1.305,
+     1.252,
+     1.41,
+     1.824,
+     1.504,
+     1.3,
+     1.153,
+     1.236,
+     1.129,
+     1.081,
+     1.127,
+     1.162,
+     1.27,
+     1.214,
+     1.691,
+     1.554,
+     1.393,
+     1.292,
+     1.27,
+     1.518,
+     1.614,
+     1.597,
+     1.584,
+     1.349,
+     1.375,
+     1.678,
+     1.53,
+     1.666,
+     1.428,
+     1.423,
+     1.414,
+     1.463,
+     1.698,
+     1.479,
+     1.69,
+     2.401,
+     2.059,
+     1.735,
+     1.575,
+     1.683,
+     2.398,
+     1.47,
+     1.537,
+     1.744,
+     1.598,
+     2.072,
+     1.716,
+     2.018,
+     1.458,
+     1.422,
+     1.542,
+     1.599,
+     1.867,
+     1.612,
+     1.578,
+     1.813,
+     1.88,
+     2.364,
+     2.009,
+     2.385,
+     2.239,
+     2.238,
+     2.12,
+     1.882,
+     2.379,
+     2.113,
+     2.127,
+     1.774,
+     1.662,
+     2.303,
+     2.113,
+     1.943,
+     1.806,
+     1.792,
+     2.348,
+     1.844,
+     1.673,
+     1.55,
+     1.495,
+     1.624,
+     1.555,
+     1.563,
+     1.421,
+     1.658,
+     1.447,
+     1.641,
+     1.724,
+     1.606,
+     1.634,
+     1.564,
+     1.441,
+     1.303,
+     1.544,
+     1.793,
+     1.768
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "total": {
+     "value": 28709,
+     "relation": "eq"
+    },
+    "top": [
+     "919663",
+     "921193",
+     "946149",
+     "22452",
+     "686597",
+     "686620",
+     "732347",
+     "750879",
+     "858284",
+     "874895"
+    ]
+   },
+   {
+    "round": 3,
+    "word": "projector",
+    "variant": "minScore0",
+    "ms": [
+     1.861,
+     2.043,
+     1.941,
+     1.88,
+     1.717,
+     1.783,
+     1.943,
+     1.825,
+     1.615,
+     1.62,
+     1.583,
+     1.518,
+     1.544,
+     1.619,
+     1.494,
+     3.001,
+     2.042,
+     1.984,
+     2.103,
+     2.208,
+     2.356,
+     2.306,
+     2.326,
+     2.563,
+     2.191,
+     2.198,
+     2.169,
+     2.059,
+     1.995,
+     2.072,
+     1.985,
+     1.915,
+     1.918,
+     1.981,
+     2.003,
+     1.963,
+     1.9,
+     1.854,
+     1.747,
+     1.707,
+     1.627,
+     1.703,
+     1.589,
+     1.635,
+     1.557,
+     1.83,
+     2.201,
+     2.124,
+     2.085,
+     2.254,
+     2.016,
+     2.049,
+     2.108,
+     2.557,
+     2.148,
+     2.034,
+     2.141,
+     2.039,
+     1.984,
+     1.9,
+     2.213,
+     2.124,
+     2.231,
+     2.221,
+     1.99,
+     2.051,
+     1.946,
+     2.313,
+     2.224,
+     2.188,
+     2.077,
+     2.074,
+     2.033,
+     1.908,
+     2.1,
+     2.247,
+     2.203,
+     1.946,
+     1.899,
+     1.856,
+     1.854,
+     1.848,
+     2.338,
+     2.188,
+     2.004,
+     1.889,
+     1.841,
+     1.656,
+     1.695,
+     1.703,
+     2.482,
+     2.034,
+     1.979,
+     2.442,
+     2.084,
+     1.98,
+     1.971,
+     2.184,
+     1.872,
+     1.793
+    ],
+    "took": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "total": {
+     "value": 28709,
+     "relation": "eq"
+    },
+    "top": [
+     "919663",
+     "921193",
+     "946149",
+     "22452",
+     "686597",
+     "686620",
+     "732347",
+     "750879",
+     "858284",
+     "874895"
+    ]
+   },
+   {
+    "round": 3,
+    "word": "interpreter",
+    "variant": "plain",
+    "ms": [
+     1.41,
+     1.233,
+     1.227,
+     1.184,
+     1.053,
+     1.154,
+     1.064,
+     1.245,
+     1.397,
+     1.397,
+     1.376,
+     1.487,
+     1.428,
+     1.221,
+     1.55,
+     1.421,
+     1.242,
+     1.274,
+     1.1,
+     1.343,
+     1.394,
+     1.199,
+     1.167,
+     1.28,
+     1.126,
+     1.071,
+     1.116,
+     1.222,
+     1.101,
+     1.119,
+     1.052,
+     1.133,
+     1.344,
+     1.292,
+     1.261,
+     1.13,
+     1.041,
+     1.094,
+     1.073,
+     1.161,
+     1.169,
+     1.148,
+     1.075,
+     1.071,
+     1.069,
+     1.566,
+     1.559,
+     1.258,
+     1.151,
+     1.087,
+     1.075,
+     1.209,
+     1.023,
+     1.0,
+     1.073,
+     1.034,
+     1.025,
+     1.011,
+     1.518,
+     1.239,
+     1.187,
+     1.166,
+     1.061,
+     1.089,
+     1.052,
+     1.112,
+     1.075,
+     0.991,
+     0.958,
+     1.093,
+     1.109,
+     1.196,
+     1.395,
+     1.349,
+     1.309,
+     1.281,
+     1.107,
+     1.042,
+     1.025,
+     1.078,
+     1.072,
+     1.047,
+     0.988,
+     1.031,
+     1.025,
+     1.112,
+     1.238,
+     1.049,
+     1.062,
+     1.066,
+     1.018,
+     0.977,
+     1.282,
+     0.998,
+     1.062,
+     0.961,
+     0.985,
+     0.985,
+     1.037,
+     0.916
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 189,
+     "relation": "eq"
+    },
+    "top": [
+     "201469",
+     "691764",
+     "745686",
+     "843414",
+     "257656",
+     "351643",
+     "906178",
+     "965542",
+     "992317",
+     "11824"
+    ]
+   },
+   {
+    "round": 3,
+    "word": "interpreter",
+    "variant": "minScore0",
+    "ms": [
+     1.24,
+     1.104,
+     1.04,
+     0.985,
+     1.0,
+     0.968,
+     0.956,
+     0.954,
+     1.012,
+     0.988,
+     1.001,
+     0.976,
+     0.988,
+     0.909,
+     1.256,
+     1.095,
+     1.046,
+     1.368,
+     1.078,
+     0.999,
+     1.061,
+     1.146,
+     1.146,
+     1.122,
+     1.035,
+     1.045,
+     0.995,
+     1.153,
+     1.068,
+     1.057,
+     1.135,
+     1.047,
+     1.024,
+     0.964,
+     0.946,
+     0.883,
+     1.091,
+     0.954,
+     1.059,
+     0.929,
+     1.005,
+     0.928,
+     0.973,
+     0.891,
+     1.156,
+     1.223,
+     1.401,
+     1.245,
+     1.062,
+     1.016,
+     1.076,
+     1.155,
+     0.994,
+     0.952,
+     1.017,
+     1.115,
+     1.084,
+     1.038,
+     1.095,
+     1.21,
+     1.247,
+     1.139,
+     1.072,
+     0.932,
+     0.966,
+     0.91,
+     0.991,
+     1.093,
+     0.984,
+     0.972,
+     1.174,
+     0.955,
+     1.036,
+     0.891,
+     1.006,
+     1.092,
+     0.988,
+     0.986,
+     0.915,
+     0.961,
+     0.949,
+     0.921,
+     0.892,
+     0.955,
+     0.901,
+     0.96,
+     0.901,
+     0.947,
+     0.916,
+     0.9,
+     1.192,
+     1.187,
+     1.155,
+     1.091,
+     1.038,
+     1.044,
+     0.972,
+     0.959,
+     1.041,
+     1.078
+    ],
+    "took": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": {
+     "value": 189,
+     "relation": "eq"
+    },
+    "top": [
+     "201469",
+     "691764",
+     "745686",
+     "843414",
+     "257656",
+     "351643",
+     "906178",
+     "965542",
+     "992317",
+     "11824"
+    ]
+   }
+  ]
+ }
+}

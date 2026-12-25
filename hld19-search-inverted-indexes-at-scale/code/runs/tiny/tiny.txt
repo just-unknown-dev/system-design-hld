@@ -1,0 +1,1 @@
+{"docs": 1000000, "buildS": 19.03, "textBytes": 70356489, "terms": 353, "postings": 8775393, "size": {"fileBytes": 18995790, "plainBytes": 74206234}}

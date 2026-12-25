@@ -1,0 +1,7 @@
+# HLD19 · Search: Inverted Indexes at Scale
+
+Episode 19 of *System Design: High-Level Design*. A million made-up bookings (a title and some notes each) and a search box, searched two ways. The naive way is Postgres `LIKE '%meeting%'` (and the case-blind `ILIKE`), which reads every row on every search. The search-engine way is an inverted index: first a tiny one built by hand in plain Python (a tokenizer, a small Porter-style stemmer, postings lists stored as gaps, BM25 ranking), then the same bookings in OpenSearch, timed word by word against `LIKE` and `ILIKE` and grown from 125,000 to 1,000,000 bookings. The change request, "Searching 'meeting' must also find 'Meetings'", is counted exactly for `LIKE`, `ILIKE` and the English analyzer, and OpenSearch's own explanation shows why the top hit is on top. Then the index is kept in step with the database through an outbox table, a trigger and `LISTEN/NOTIFY`: how long until a new booking is searchable at three refresh settings, and what is lost when the sync worker goes down, with the outbox and with `NOTIFY` alone. Last, the index is split into four shards and one replica is asked for on a single node. Every number in the video comes from `runs/`.
+
+The code, its runs and every saved output are in [`code/`](code/): start with [`code/README.md`](code/README.md).
+
+The series playlist: https://www.youtube.com/playlist?list=PLDSLKgR7MmOE
