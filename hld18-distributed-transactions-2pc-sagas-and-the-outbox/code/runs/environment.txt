@@ -1,0 +1,19 @@
+Docker engine 29.9.3
+Docker VM: 24 CPUs, 16619593728 bytes of memory
+Host CPU: 13th Gen Intel(R) Core(TM) i7-13700HX
+Python 3.14.10
+postgres (PostgreSQL) 16.8
+Kafka 4.4.0
+confluent-kafka 2.16.2 librdkafka 2.16.0
+confluent-kafka==2.16.2
+iniconfig==2.3.1
+packaging==26.3
+pluggy==1.7.0
+psycopg==3.3.8
+psycopg-binary==3.3.8
+Pygments==2.21.0
+pytest==9.2.0
+max_prepared_transactions: 10
+lock_timeout: 0
+synchronous_commit: on
+rooms: 102

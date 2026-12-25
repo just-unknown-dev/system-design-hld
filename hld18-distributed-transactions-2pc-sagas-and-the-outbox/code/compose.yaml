@@ -1,0 +1,133 @@
+# HLD18: distributed transactions. Two services with their own databases (bookings: Postgres A; deposits: Postgres B,
+# behind a small HTTP service), one Kafka broker, and a lab container that runs the processes and kills them.
+#   docker compose build base01 && docker compose build deposits     the images (HLD01's folder must sit beside ours)
+#   docker compose up -d --wait                                     the databases, Kafka and the deposits service
+#   docker compose run --rm lab python chaos.py dual --mode db-first --seed 1 --kills 20 --out /runs/try/dual.json
+#   (in Git Bash on Windows, start each such line with MSYS_NO_PATHCONV=1, or /runs/... becomes a Windows path)
+# Give every compose command the same MAX_PREPARED (or none): `run` recreates the databases if it differs.
+# Every image is pinned to the exact build used for the video.
+name: hld18
+
+services:
+  base01:
+    # HLD01's booking service image (hld01-app: Python 3.14.10, psycopg 3.3.8), which ours builds on
+    build: ../../hld01-what-is-high-level-design/code/app
+    image: hld01-app
+    profiles: ["build"]
+
+  bookings-db:
+    # PostgreSQL 16.8: the bookings service's own database. max_prepared_transactions > 0 switches on two-phase
+    # commit (PREPARE TRANSACTION); Postgres ships with it off (0), and run_experiments.py shows that first.
+    image: postgres:16.8-alpine@sha256:3b057e1c2c6dfee60a30950096f3fab33be141dbb0fdd7af3d477083de94166c
+    command: ["postgres", "-c", "max_prepared_transactions=${MAX_PREPARED:-10}"]
+    cpus: 1
+    mem_limit: 512m
+    environment:
+      POSTGRES_PASSWORD: hld18-local-only
+      POSTGRES_DB: bookings
+    volumes:
+      - ./db/bookings.sql:/docker-entrypoint-initdb.d/1-bookings.sql:ro
+      - bookings-data:/var/lib/postgresql/data   # on disk (a volume): commits really wait for it; survives a restart
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "bookings"]  # over TCP: ready once seeded
+      interval: 30s
+      start_period: 60s
+      start_interval: 1s
+
+  deposits-db:
+    # PostgreSQL 16.8: the deposits service's own database
+    image: postgres:16.8-alpine@sha256:3b057e1c2c6dfee60a30950096f3fab33be141dbb0fdd7af3d477083de94166c
+    command: ["postgres", "-c", "max_prepared_transactions=${MAX_PREPARED:-10}"]
+    cpus: 1
+    mem_limit: 512m
+    environment:
+      POSTGRES_PASSWORD: hld18-local-only
+      POSTGRES_DB: deposits
+    volumes:
+      - ./db/deposits.sql:/docker-entrypoint-initdb.d/1-deposits.sql:ro
+      - deposits-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "deposits"]
+      interval: 30s
+      start_period: 60s
+      start_interval: 1s
+
+  kafka:
+    # Apache Kafka 4.4.0, one broker in KRaft mode (no ZooKeeper), its heap capped at 512 MB
+    image: apache/kafka:4.4.0@sha256:833b867a9585a141da455dc2b57431c65cbccb27f11c91f694444cca9f777e0f
+    cpus: 2
+    mem_limit: 1g
+    environment:
+      CLUSTER_ID: aGxkMTgtcmVwcm9kdWNlMQ
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_SHARE_COORDINATOR_STATE_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_SHARE_COORDINATOR_STATE_TOPIC_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"    # the lab creates its topics (one partition each)
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_HEAP_OPTS: -Xmx512m -Xms512m
+    tmpfs:
+      - /var/lib/kafka/data:mode=1777   # a fresh, empty log every time it starts (Kafka runs as appuser)
+    healthcheck:
+      # listening yet? (cheap: a JVM tool every few seconds would add noise to the timed runs; the lab waits for
+      # its topics itself)
+      test: ["CMD", "bash", "-c", "echo > /dev/tcp/localhost/9092"]
+      interval: 30s
+      start_period: 60s
+      start_interval: 1s
+
+  deposits:
+    # The deposits service (app/deposits_api.py): takes a deposit by HTTP, idempotent by key; declines ~1 card in 10
+    build: ./app
+    image: hld18-app
+    hostname: deposits
+    cpus: 1
+    mem_limit: 256m
+    volumes:
+      - ./app:/app/hld18:ro
+    environment: &env
+      BOOKINGS_DB: postgresql://postgres:hld18-local-only@bookings-db/bookings
+      DEPOSITS_DB: postgresql://postgres:hld18-local-only@deposits-db/deposits
+      KAFKA: kafka:9092
+      DEPOSITS_API: http://deposits:8080
+    command: ["python", "deposits_api.py"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8080/health')"]
+      interval: 30s
+      start_period: 30s
+      start_interval: 1s
+    depends_on:
+      deposits-db:
+        condition: service_healthy
+
+  lab:
+    # Python 3.14 + psycopg + confluent-kafka: runs the experiments (app/chaos.py, app/twopc.py) and the processes
+    # they start and kill (writer, relay, consumers, the saga orchestrator)
+    image: hld18-app
+    profiles: ["lab"]
+    cpus: 4
+    mem_limit: 1g
+    volumes:
+      - ./app:/app/hld18:ro
+      - ./runs:/runs
+    environment: *env
+    depends_on:
+      bookings-db:
+        condition: service_healthy
+      deposits-db:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+
+volumes:
+  bookings-data:
+  deposits-data:

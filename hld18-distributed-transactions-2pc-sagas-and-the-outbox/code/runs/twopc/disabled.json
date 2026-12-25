@@ -1,0 +1,8 @@
+{
+ "maxPreparedTransactions": "0",
+ "error": {
+  "sqlstate": "55000",
+  "message": "prepared transactions are disabled",
+  "hint": "Set max_prepared_transactions to a nonzero value."
+ }
+}

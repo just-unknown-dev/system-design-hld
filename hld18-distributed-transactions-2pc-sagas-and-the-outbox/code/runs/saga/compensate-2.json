@@ -1,0 +1,104 @@
+{
+ "mode": "compensate",
+ "seed": 2,
+ "requests": 1000,
+ "seconds": 6.0,
+ "process": {
+  "lives": 12,
+  "kills": 10,
+  "readyMedS": 0.256,
+  "workedS": 2.9,
+  "errors": [],
+  "recovered": [],
+  "detail": [
+   [
+    0.252,
+    0.4,
+    1
+   ],
+   [
+    0.25,
+    0.106,
+    1
+   ],
+   [
+    0.247,
+    0.46,
+    1
+   ],
+   [
+    0.259,
+    0.307,
+    1
+   ],
+   [
+    0.258,
+    0.296,
+    1
+   ],
+   [
+    0.255,
+    0.057,
+    1
+   ],
+   [
+    0.248,
+    0.318,
+    1
+   ],
+   [
+    0.237,
+    0.474,
+    1
+   ],
+   [
+    0.275,
+    0.074,
+    1
+   ],
+   [
+    0.27,
+    0.263,
+    1
+   ],
+   [
+    0.256,
+    0.042,
+    0
+   ],
+   [
+    0.26,
+    0.1,
+    0
+   ]
+  ]
+ },
+ "beforeRecovery": {
+  "confirmedWithDeposit": 879,
+  "cancelledNoDeposit": 114,
+  "doubleDeposit": 0,
+  "heldWithoutDeposit": 4,
+  "pendingWithDeposit": 2,
+  "depositWithoutBooking": 0,
+  "pending": 6,
+  "heldDeclined": 1,
+  "heldNotDeclined": 3,
+  "halfDone": 6,
+  "bookings": 999,
+  "declinedByRule": 115
+ },
+ "after": {
+  "confirmedWithDeposit": 879,
+  "cancelledNoDeposit": 114,
+  "doubleDeposit": 0,
+  "heldWithoutDeposit": 4,
+  "pendingWithDeposit": 2,
+  "depositWithoutBooking": 0,
+  "pending": 6,
+  "heldDeclined": 1,
+  "heldNotDeclined": 3,
+  "halfDone": 6,
+  "bookings": 999,
+  "declinedByRule": 115
+ }
+}

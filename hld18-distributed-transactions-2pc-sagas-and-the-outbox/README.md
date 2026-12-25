@@ -1,0 +1,7 @@
+# HLD18 · Distributed Transactions: 2PC, Sagas & the Outbox
+
+Episode 18 of *System Design: High-Level Design*. The change request, "Booking a room now also takes a deposit", where deposits belong to another service with its own database: the bookings service owns Postgres A, the deposits service Postgres B, and events go through one Kafka broker. No single transaction can cover both databases, so the episode tries every way of keeping them in step and kills the processes at random moments (`SIGKILL`: no warning, no cleanup) to count what each way leaves half done. Two-phase commit with Postgres's own `PREPARE TRANSACTION`: off by default, what it costs against one database and against two separate commits (timed), and its blocking problem (the coordinator dies right after both databases said yes, and another booking of that room waits, through a database restart, until someone rolls it back by hand). An orchestrated saga three ways: without compensation, with compensation kept in memory, and with a saga log and recovery. The dual write (save, then publish to Kafka, and the other way round), then the transactional outbox with a relay (none lost, some sent twice), a naive and an idempotent consumer of those events, and finally the choreographed saga with all five processes killed at once until it settles. Every number in the video comes from `runs/`.
+
+The code, its runs and every saved output are in [`code/`](code/): start with [`code/README.md`](code/README.md).
+
+The series playlist: https://www.youtube.com/playlist?list=PLDSLKgR7MmOE

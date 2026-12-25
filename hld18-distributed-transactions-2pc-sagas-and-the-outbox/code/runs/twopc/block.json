@@ -1,0 +1,124 @@
+{
+ "resolveAfterS": 60.0,
+ "events": [
+  {
+   "t": 0.258,
+   "who": "coordinator",
+   "what": "killed after prepare",
+   "exit": -9
+  },
+  {
+   "t": 0.264,
+   "who": "waiter-1",
+   "what": "asks for 4B 10:30-11:30"
+  },
+  {
+   "t": 20.436,
+   "who": "waiter-1",
+   "what": "error",
+   "error": "AdminShutdown: terminating connection due to administrator command",
+   "waitedS": 20.173
+  },
+  {
+   "t": 24.82,
+   "who": "bookings-db",
+   "what": "back after restart"
+  },
+  {
+   "t": 24.823,
+   "who": "waiter-2",
+   "what": "asks for 4B 10:30-11:30"
+  },
+  {
+   "t": 60.01,
+   "who": "operator",
+   "what": "ROLLBACK PREPARED"
+  },
+  {
+   "t": 60.011,
+   "who": "waiter-2",
+   "what": "booked",
+   "waitedS": 35.188
+  }
+ ],
+ "lockTimeout": "0",
+ "maxPreparedTransactions": "10",
+ "preparedA": [
+  {
+   "gid": "booking-9000",
+   "prepared": "2026-12-24T10:10:01.995008+00:00",
+   "owner": "postgres",
+   "database": "bookings"
+  }
+ ],
+ "preparedB": [
+  {
+   "gid": "booking-9000",
+   "prepared": "2026-12-24T10:10:01.996928+00:00",
+   "owner": "postgres",
+   "database": "deposits"
+  }
+ ],
+ "coordinatorLog": [],
+ "otherRoomMs": 4.067,
+ "readMs": 0.723,
+ "readSees": 0,
+ "waiting": [
+  {
+   "pid": 50,
+   "state": "active",
+   "wait_event_type": "Lock",
+   "wait_event": "transactionid",
+   "query": "INSERT INTO bookings (id, room_name, during, booked_by, status) VALUES ($1, $2, tsrange($3"
+  }
+ ],
+ "preparedLocks": [
+  {
+   "locktype": "relation",
+   "mode": "RowExclusiveLock",
+   "granted": true
+  },
+  {
+   "locktype": "relation",
+   "mode": "RowShareLock",
+   "granted": true
+  },
+  {
+   "locktype": "relation",
+   "mode": "RowShareLock",
+   "granted": true
+  },
+  {
+   "locktype": "transactionid",
+   "mode": "ExclusiveLock",
+   "granted": true
+  }
+ ],
+ "preparedAAfterRestart": [
+  {
+   "gid": "booking-9000",
+   "prepared": "2026-12-24T10:10:01.995008+00:00",
+   "owner": "postgres",
+   "database": "bookings"
+  }
+ ],
+ "waitingAfterRestart": [
+  {
+   "pid": 41,
+   "state": "active",
+   "wait_event_type": "Lock",
+   "wait_event": "transactionid",
+   "query": "INSERT INTO bookings (id, room_name, during, booked_by, status) VALUES ($1, $2, tsrange($3"
+  }
+ ],
+ "preparedAAfter": [],
+ "preparedBAfter": [],
+ "room4B": [
+  {
+   "id": 9002,
+   "booked_by": "waiter-2",
+   "start": "2027-01-04T10:30:00",
+   "status": "confirmed"
+  }
+ ]
+}
