@@ -1,0 +1,4 @@
+ Container hld17-driver-run-ed7374eadd6b Creating 
+ Container hld17-driver-run-ed7374eadd6b Created 
+READY 1798103678.291424
+DONE {'dc1 booked': 88, 'dc2 booked': 32, 'dc2 taken': 32, 'dc1 taken': 32, 'dc2 refused': 56}

@@ -1,0 +1,4 @@
+ Container hld17-driver-run-9e0680efafa1 Creating 
+ Container hld17-driver-run-9e0680efafa1 Created 
+READY 1798103916.139280
+DONE {'dc1 booked': 88, 'dc2 booked': 88, 'dc2 taken': 32, 'dc1 taken': 32}

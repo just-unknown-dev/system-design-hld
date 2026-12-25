@@ -1,0 +1,4 @@
+ Container hld17-driver-run-fefec3676cb6 Creating 
+ Container hld17-driver-run-fefec3676cb6 Created 
+READY 1798104014.471794
+DONE {'dc1 booked': 88, 'dc2 booked': 32, 'dc2 taken': 42, 'dc1 taken': 32, 'dc2 refused': 46}

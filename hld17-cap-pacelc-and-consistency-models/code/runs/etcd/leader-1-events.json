@@ -1,0 +1,26 @@
+{
+ "events": [
+  {
+   "action": "disconnect",
+   "container": "hld17-etcd3-1",
+   "time": 1798103092.112952
+  },
+  {
+   "action": "connect",
+   "container": "hld17-etcd3-1",
+   "time": 1798103101.0780249
+  }
+ ],
+ "host": [
+  {
+   "action": "cut",
+   "service": "etcd3",
+   "hostTime": 1798103091.9533055
+  },
+  {
+   "action": "heal",
+   "service": "etcd3",
+   "hostTime": 1798103100.9532373
+  }
+ ]
+}

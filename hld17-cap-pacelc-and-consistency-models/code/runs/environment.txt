@@ -1,0 +1,7 @@
+Docker engine 29.9.3
+Docker VM: 24 CPUs, 16619593728 bytes of memory
+Host CPU: 13th Gen Intel(R) Core(TM) i7-13700HX
+etcd Version: 3.7.5; Git SHA: fa584c3; Go Version: go1.26.12; Go OS/Arch: linux/amd64
+Python 3.14.10
+kv WAN delay (one way, between dc1 and dc2): 25 ms
+kv replica timeout: 1000 ms

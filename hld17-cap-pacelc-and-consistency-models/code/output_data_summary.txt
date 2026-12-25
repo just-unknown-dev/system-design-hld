@@ -1,0 +1,66 @@
+HLD17 numbers (from runs/):
+
+Docker engine 29.9.3
+Docker VM: 24 CPUs, 16619593728 bytes of memory
+Host CPU: 13th Gen Intel(R) Core(TM) i7-13700HX
+etcd Version: 3.7.5; Git SHA: fa584c3; Go Version: go1.26.12; Go OS/Arch: linux/amd64
+Python 3.14.10
+kv WAN delay (one way, between dc1 and dc2): 25 ms
+kv replica timeout: 1000 ms
+setup: {'n': 3, 'wanDelayMs': 25, 'replicaTimeoutMs': 1000, 'keys': 20, 'writesPerSecond': 100, 'readsPerSecondPerDc': 100, 'etcdClientTimeoutS': 15.0}
+
+etcd follower cut (3 rounds; shown round 1, the fastest by dc1 write p99 during the cut): cut at 8.17 s for 14.93 s
+    dc1 writes before {'count': 163, 'medMs': 1.34, 'p99Ms': 2.83, 'maxMs': 3.35}, during {'count': 298, 'medMs': 1.47, 'p99Ms': 2.18, 'maxMs': 2.73}, failed during 0
+    pooled: {'minorWriteAttempts': 30, 'minorWriteFailed': 26, 'minorWriteFailMedMs': 7002.2, 'minorWriteFailMinMs': 7001.1, 'minorWriteFailMaxMs': 7003.2, 'minorLinAttempts': 8, 'minorLinFailed': 5, 'minorAnsweredDuringCut': 0, 'minorProbes': 417, 'minorProbesFailed': 417, 'majorProbes': 447, 'majorProbesFailed': 0, 'caughtUpS': {'every': [4.351, 4.52, 4.834], 'min': 4.351, 'max': 4.834}, 'firstWriteOkS': {'every': [4.304, 4.435, 4.745], 'min': 4.304, 'max': 4.745}, 'pendingAtHealFailed': 8, 'pendingAtHeal': 12, 'serReads': 445, 'serAnswered': 445, 'serStale': 445, 'serMaxBehind': 299, 'majorWriteFailedDuring': 0}
+    round 1: cut 14.93 s; dc1 write during med 1.47 p99 2.18; dc2 writes 10/10 failed (med 7002.0 ms, ['context deadline exceeded', 'etcdserver: request timed out', 'etcdserver: request timed out, possibly due to connection lost']); lin 3/4 failed; ser {'reads': 149, 'answered': 149, 'stale': 149, 'stalePct': 100.0, 'maxBehind': 299, 'valuesServed': [161], 'newestAcked': 460, 'medMs': 0.99}; before {'linMs': {'count': 72, 'medMs': 1.44, 'p99Ms': 3.71, 'maxMs': 3.71}, 'serMs': {'count': 72, 'medMs': 0.79, 'p99Ms': 2.15, 'maxMs': 2.15}, 'serStale': 1}; after heal 4.304 s / caught up 4.351 s
+    round 2: cut 14.9 s; dc1 write during med 2.35 p99 7.09; dc2 writes 10/10 failed (med 7002.6 ms, ['context deadline exceeded', 'etcdserver: request timed out', 'etcdserver: request timed out, possibly due to connection lost']); lin 1/2 failed; ser {'reads': 148, 'answered': 148, 'stale': 148, 'stalePct': 100.0, 'maxBehind': 298, 'valuesServed': [162], 'newestAcked': 460, 'medMs': 1.54}; before {'linMs': {'count': 72, 'medMs': 2.79, 'p99Ms': 6.45, 'maxMs': 6.45}, 'serMs': {'count': 73, 'medMs': 1.51, 'p99Ms': 2.46, 'maxMs': 2.46}, 'serStale': 1}; after heal 4.435 s / caught up 4.52 s
+    round 3: cut 14.91 s; dc1 write during med 2.73 p99 4.56; dc2 writes 6/10 failed (med 7002.2 ms, ['context deadline exceeded', 'etcdserver: request timed out']); lin 1/2 failed; ser {'reads': 148, 'answered': 148, 'stale': 148, 'stalePct': 100.0, 'maxBehind': 298, 'valuesServed': [162], 'newestAcked': 460, 'medMs': 1.54}; before {'linMs': {'count': 72, 'medMs': 2.37, 'p99Ms': 3.9, 'maxMs': 3.9}, 'serMs': {'count': 73, 'medMs': 1.23, 'p99Ms': 3.21, 'maxMs': 3.21}, 'serStale': 1}; after heal 4.745 s / caught up 4.834 s
+etcd leader cut: new leader after {'every': [1.598, 0.866, 1.145, 1.035, 1.193], 'min': 0.866, 'max': 1.598} s (median 1.145), dc1 writes back {'every': [1.646, 0.943, 1.145, 1.04, 1.217], 'min': 0.943, 'max': 1.646} (median 1.145), stuck writes waited [7002.6, 7002.6, 7001.7, 7001.8, 7001.9] ms
+    round 1: new etcd2 after 1.598 s, old stepped down 1.188 s, dc1 writes back 1.646 s (probes failed 17), stuck [[-0.044, 7002.6, 'etcdserver: request timed out']], terms 4 -> 5, rejoined 0.131 s
+    round 2: new etcd1 after 0.866 s, old stepped down 1.074 s, dc1 writes back 0.943 s (probes failed 10), stuck [[-0.093, 7002.6, 'etcdserver: request timed out, possibly due to previous leader failure']], terms 6 -> 7, rejoined 0.06 s
+    round 3: new etcd1 after 1.145 s, old stepped down 1.194 s, dc1 writes back 1.145 s (probes failed 12), stuck [[-0.043, 7001.7, 'etcdserver: request timed out, possibly due to previous leader failure']], terms 8 -> 9, rejoined 0.152 s
+    round 4: new etcd2 after 1.035 s, old stepped down 1.136 s, dc1 writes back 1.04 s (probes failed 11), stuck [[-0.1, 7001.8, 'etcdserver: request timed out']], terms 10 -> 11, rejoined 0.137 s
+    round 5: new etcd2 after 1.193 s, old stepped down 1.191 s, dc1 writes back 1.217 s (probes failed 13), stuck [[-0.074, 7001.9, 'etcdserver: request timed out']], terms 12 -> 13, rejoined 0.149 s
+
+else w1r1: write med 2.02 p99 3.58 (round 1); dc1 read med 1.75 p99 3.19; dc2 read med 1.12 p99 2.07; stale dc1 0/5991, dc2 615/6000; refused 0
+    {'round': 1, 'writeP99Ms': 3.58, 'writeMedMs': 2.02, 'dc1P99Ms': 3.19, 'dc2P99Ms': 2.07, 'dc2MedMs': 1.12, 'staleDc1': 0, 'staleDc2': 204}
+    {'round': 2, 'writeP99Ms': 4.12, 'writeMedMs': 2.25, 'dc1P99Ms': 3.69, 'dc2P99Ms': 2.24, 'dc2MedMs': 1.26, 'staleDc1': 0, 'staleDc2': 208}
+    {'round': 3, 'writeP99Ms': 4.48, 'writeMedMs': 2.02, 'dc1P99Ms': 3.61, 'dc2P99Ms': 2.14, 'dc2MedMs': 1.18, 'staleDc1': 0, 'staleDc2': 203}
+else w2r2: write med 2.14 p99 3.57 (round 2); dc1 read med 1.91 p99 3.25; dc2 read med 51.56 p99 52.34; stale dc1 0/6000, dc2 0/6000; refused 0
+    {'round': 1, 'writeP99Ms': 3.69, 'writeMedMs': 2.21, 'dc1P99Ms': 3.47, 'dc2P99Ms': 52.38, 'dc2MedMs': 51.62, 'staleDc1': 0, 'staleDc2': 0}
+    {'round': 2, 'writeP99Ms': 3.57, 'writeMedMs': 2.14, 'dc1P99Ms': 3.25, 'dc2P99Ms': 52.34, 'dc2MedMs': 51.56, 'staleDc1': 0, 'staleDc2': 0}
+    {'round': 3, 'writeP99Ms': 4.52, 'writeMedMs': 2.23, 'dc1P99Ms': 3.62, 'dc2P99Ms': 52.44, 'dc2MedMs': 51.58, 'staleDc1': 0, 'staleDc2': 0}
+else w3r1: write med 52.17 p99 53.42 (round 1); dc1 read med 1.78 p99 3.2; dc2 read med 1.15 p99 1.91; stale dc1 0/6000, dc2 0/6000; refused 0
+    {'round': 1, 'writeP99Ms': 53.42, 'writeMedMs': 52.17, 'dc1P99Ms': 3.2, 'dc2P99Ms': 1.91, 'dc2MedMs': 1.15, 'staleDc1': 0, 'staleDc2': 0}
+    {'round': 2, 'writeP99Ms': 57.61, 'writeMedMs': 52.42, 'dc1P99Ms': 4.17, 'dc2P99Ms': 2.53, 'dc2MedMs': 1.29, 'staleDc1': 0, 'staleDc2': 0}
+    {'round': 3, 'writeP99Ms': 53.87, 'writeMedMs': 52.34, 'dc1P99Ms': 3.63, 'dc2P99Ms': 2.05, 'dc2MedMs': 1.2, 'staleDc1': 0, 'staleDc2': 0}
+else w1r3: write med 2.06 p99 3.59 (round 1); dc1 read med 51.94 p99 53.32; dc2 read med 51.75 p99 52.65; stale dc1 0/6000, dc2 0/6000; refused 0
+    {'round': 1, 'writeP99Ms': 3.59, 'writeMedMs': 2.06, 'dc1P99Ms': 53.32, 'dc2P99Ms': 52.65, 'dc2MedMs': 51.75, 'staleDc1': 0, 'staleDc2': 0}
+    {'round': 2, 'writeP99Ms': 4.71, 'writeMedMs': 2.34, 'dc1P99Ms': 54.54, 'dc2P99Ms': 53.23, 'dc2MedMs': 51.91, 'staleDc1': 0, 'staleDc2': 0}
+    {'round': 3, 'writeP99Ms': 3.9, 'writeMedMs': 2.19, 'dc1P99Ms': 53.67, 'dc2P99Ms': 52.98, 'dc2MedMs': 51.79, 'staleDc1': 0, 'staleDc2': 0}
+computed: {'staleDc2Pct11': 10.2}
+
+cut w1r1: dc1 {'writes': 1071, 'writesRefused': 0, 'reads': 2139, 'readsRefused': 0, 'stale': 1074, 'writesOk': 1071, 'readsOk': 2139, 'writesState': 'all', 'readsState': 'all'}
+        dc2 {'writes': 1077, 'writesRefused': 0, 'reads': 2143, 'readsRefused': 0, 'stale': 1076, 'writesOk': 1077, 'readsOk': 2143, 'writesState': 'all', 'readsState': 'all'}
+    round 1: cut 11.98 s, writes refused med None ms
+    round 2: cut 11.91 s, writes refused med None ms
+cut w2r2: dc1 {'writes': 1073, 'writesRefused': 0, 'reads': 2152, 'readsRefused': 0, 'stale': 0, 'writesOk': 1073, 'readsOk': 2152, 'writesState': 'all', 'readsState': 'all'}
+        dc2 {'writes': 876, 'writesRefused': 876, 'reads': 1646, 'readsRefused': 1646, 'stale': 0, 'writesOk': 0, 'readsOk': 0, 'writesState': 'none', 'readsState': 'none'}
+    round 1: cut 11.97 s, writes refused med 28.29 ms
+    round 2: cut 11.96 s, writes refused med 29.57 ms
+cut w3r1: dc1 {'writes': 209, 'writesRefused': 209, 'reads': 2147, 'readsRefused': 0, 'stale': 0, 'writesOk': 0, 'readsOk': 2147, 'writesState': 'none', 'readsState': 'all'}
+        dc2 {'writes': 987, 'writesRefused': 987, 'reads': 2144, 'readsRefused': 0, 'stale': 0, 'writesOk': 0, 'readsOk': 2144, 'writesState': 'none', 'readsState': 'all'}
+    round 1: cut 11.87 s, writes refused med 27.59 ms
+    round 2: cut 11.99 s, writes refused med 28.16 ms
+cut w1r3: dc1 {'writes': 1071, 'writesRefused': 0, 'reads': 200, 'readsRefused': 200, 'stale': 0, 'writesOk': 1071, 'readsOk': 0, 'writesState': 'all', 'readsState': 'none'}
+        dc2 {'writes': 1070, 'writesRefused': 0, 'reads': 1882, 'readsRefused': 1882, 'stale': 0, 'writesOk': 1070, 'readsOk': 0, 'writesState': 'all', 'readsState': 'none'}
+    round 1: cut 11.91 s, writes refused med None ms
+    round 2: cut 11.92 s, writes refused med None ms
+
+bookings ap: conflicts {'every': [56, 56, 56], 'min': 56, 'max': 56}, refused during {'every': [0, 0, 0], 'min': 0, 'max': 0}, booked during {'every': [109, 109, 109], 'min': 109, 'max': 109}, refused but stored 0; shown round 2: cut at 8.15 s for 14.01 s, booked 176, refused 0 (med None ms)
+    table {'dc1.before.booked': 17, 'dc1.before.taken': 16, 'dc1.before.refused': 0, 'dc1.during.booked': 54, 'dc1.during.taken': 0, 'dc1.during.refused': 0, 'dc1.after.booked': 17, 'dc1.after.taken': 16, 'dc1.after.refused': 0, 'dc2.before.booked': 16, 'dc2.before.taken': 16, 'dc2.before.refused': 0, 'dc2.during.booked': 55, 'dc2.during.taken': 1, 'dc2.during.refused': 0, 'dc2.after.booked': 17, 'dc2.after.taken': 15, 'dc2.after.refused': 0}
+    example {'slot': 'room-105@10:00', 'versions': [{'value': {'by': 'dc1'}, 'clock': {'a': 19}}, {'value': {'by': 'dc2'}, 'clock': {'c': 17}}]}
+bookings quorum: conflicts {'every': [0, 0, 0], 'min': 0, 'max': 0}, refused during {'every': [56, 56, 55], 'min': 55, 'max': 56}, booked during {'every': [54, 54, 54], 'min': 54, 'max': 54}, refused but stored 0; shown round 1: cut at 8.17 s for 13.92 s, booked 120, refused 56 (med 28.7 ms)
+    table {'dc1.before.booked': 17, 'dc1.before.taken': 16, 'dc1.before.refused': 0, 'dc1.during.booked': 54, 'dc1.during.taken': 0, 'dc1.during.refused': 0, 'dc1.after.booked': 17, 'dc1.after.taken': 16, 'dc1.after.refused': 0, 'dc2.before.booked': 16, 'dc2.before.taken': 16, 'dc2.before.refused': 0, 'dc2.during.booked': 0, 'dc2.during.taken': 0, 'dc2.during.refused': 56, 'dc2.after.booked': 16, 'dc2.after.taken': 16, 'dc2.after.refused': 0}
+bookings cp: conflicts {'every': [0, 0, 0], 'min': 0, 'max': 0}, refused during {'every': [56, 56, 44], 'min': 44, 'max': 56}, booked during {'every': [54, 54, 54], 'min': 54, 'max': 54}, refused but stored 0; shown round 1: cut at 8.21 s for 13.95 s, booked 120, refused 58 (med 3003.4 ms)
+    table {'dc1.before.booked': 17, 'dc1.before.taken': 16, 'dc1.before.refused': 0, 'dc1.during.booked': 54, 'dc1.during.taken': 0, 'dc1.during.refused': 0, 'dc1.after.booked': 18, 'dc1.after.taken': 15, 'dc1.after.refused': 0, 'dc2.before.booked': 16, 'dc2.before.taken': 16, 'dc2.before.refused': 0, 'dc2.during.booked': 0, 'dc2.during.taken': 0, 'dc2.during.refused': 56, 'dc2.after.booked': 15, 'dc2.after.taken': 15, 'dc2.after.refused': 2}

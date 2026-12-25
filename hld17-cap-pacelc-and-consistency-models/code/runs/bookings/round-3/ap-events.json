@@ -1,0 +1,26 @@
+{
+ "events": [
+  {
+   "action": "disconnect",
+   "container": "hld17-kv-c-1",
+   "time": 1798103924.3532267
+  },
+  {
+   "action": "connect",
+   "container": "hld17-kv-c-1",
+   "time": 1798103938.224463
+  }
+ ],
+ "host": [
+  {
+   "action": "cut",
+   "service": "kv-c",
+   "hostTime": 1798103924.1417406
+  },
+  {
+   "action": "heal",
+   "service": "kv-c",
+   "hostTime": 1798103938.1416128
+  }
+ ]
+}

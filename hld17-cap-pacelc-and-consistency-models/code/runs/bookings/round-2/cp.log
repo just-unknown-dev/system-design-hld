@@ -1,0 +1,4 @@
+ Container hld17-driver-run-7d88980474a8 Creating 
+ Container hld17-driver-run-7d88980474a8 Created 
+READY 1798103869.483177
+DONE {'dc1 booked': 89, 'dc2 booked': 31, 'dc2 taken': 32, 'dc1 taken': 31, 'dc2 refused': 57}
