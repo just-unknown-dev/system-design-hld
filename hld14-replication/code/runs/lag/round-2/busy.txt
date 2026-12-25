@@ -1,0 +1,1 @@
+lag/round-2/busy: 1001 of 1001 probes seen; lag ms median 1.81, p99 70.80, max 72.88; 5044.5 rows/s, 2.64 MB WAL/s, 14137 looks

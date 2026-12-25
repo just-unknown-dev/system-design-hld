@@ -1,0 +1,7 @@
+# HLD14 · Replication
+
+Episode 14 of *System Design: High-Level Design*. The booking service keeps its data on one Postgres primary and two streaming replicas (hot standbys): `replica1` next to the primary, and `replica2` behind `link`, a small proxy that holds every packet 25 ms each way, like a replica in another region. The change request, "Reads are 95% of traffic: add read replicas", is measured with k6: the same traffic with every read on the primary, then on one replica, then spread over both. Then what the copies cost: how far behind a replica is (replication lag, idle and under a heavy write load), how many people miss the booking they just saved when they read from a replica straight away, three ways to read your own writes (read from the primary for a second after a write, wait until the replica has replayed the write's log position, or make the write wait with `remote_apply`), monotonic reads (reads spread over both replicas vs pinned to one), what a synchronous replica adds to every commit and what happens when it freezes, and failover: the primary killed, a replica promoted, how long writes were down and which acknowledged bookings were lost, asynchronous vs synchronous. Every number in the video comes from `runs/`.
+
+The code, its runs and every saved output are in [`code/`](code/): start with [`code/README.md`](code/README.md).
+
+The series playlist: https://www.youtube.com/playlist?list=PLDSLKgR7MmOE

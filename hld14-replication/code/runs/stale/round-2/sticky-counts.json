@@ -1,0 +1,21 @@
+{
+ "service": {
+  "reads": "sticky",
+  "replicas": [
+   "replica2"
+  ],
+  "byServer": {
+   "primary": 1000
+  },
+  "waits": []
+ },
+ "settings": {
+  "READS": "sticky",
+  "REPLICAS": "replica2",
+  "STICKY_MS": "1000",
+  "WAIT_MS": "1000",
+  "WRITE_COMMIT": "on",
+  "POOL": "4",
+  "DELAY_MS": "25"
+ }
+}

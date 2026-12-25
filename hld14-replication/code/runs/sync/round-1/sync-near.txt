@@ -1,0 +1,1 @@
+sync/round-1/sync-near: 1000 commits (on, standbys 'replica1'): median 1.102 p99 1.716 max 2.468 ms

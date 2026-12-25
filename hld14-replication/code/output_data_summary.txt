@@ -1,0 +1,65 @@
+HLD14 numbers (from runs/):
+
+replicas 0 ([]): best round 1: 66.8 reads/s, 3.8 writes/s, read med 311.39 p99 680.24 ms, write med 294.6 p99 718.57 ms, failed 0; CPU % {'primary': 96.2, 'replica1': 2.7, 'replica2': 2.8, 'app': 12.1}; by server {'primary': 1353}
+    round 1: 66.8 reads/s, 3.8 writes/s, read p99 680.24 ms
+    round 2: 59.5 reads/s, 3.4 writes/s, read p99 706.73 ms
+    round 3: 56.8 reads/s, 3.2 writes/s, read p99 796.1 ms
+replicas 1 (['replica1']): best round 1: 66.6 reads/s, 3.7 writes/s, read med 383.85 p99 693.38 ms, write med 2.16 p99 8.96 ms, failed 0; CPU % {'primary': 3.0, 'replica1': 95.7, 'replica2': 2.7, 'app': 11.9}; by server {'replica1': 1352}
+    round 1: 66.6 reads/s, 3.7 writes/s, read p99 693.38 ms
+    round 2: 56.6 reads/s, 3.1 writes/s, read p99 804.44 ms
+    round 3: 25.9 reads/s, 1.4 writes/s, read p99 1694.91 ms
+replicas 2 (['replica1', 'replica2']): best round 1: 106.1 reads/s, 6.0 writes/s, read med 203.86 p99 603.18 ms, write med 2.34 p99 10.36 ms, failed 0; CPU % {'primary': 3.9, 'replica1': 95.5, 'replica2': 93.6, 'app': 17.1}; by server {'replica1': 1085, 'replica2': 1084}
+    round 1: 106.1 reads/s, 6.0 writes/s, read p99 603.18 ms
+    round 2: 102.4 reads/s, 5.8 writes/s, read p99 606.63 ms
+    round 3: 82.0 reads/s, 4.7 writes/s, read p99 903.09 ms
+computed: {'times0': 1.0, 'times1': 1.0, 'times2': 1.59}
+
+lag idle: 3003 probes, med 1.38 p99 2.34 max 3.12 min 0.43 ms, seen before the ack 0.0 %, typical round 3
+    round 1: med 1.4 p99 2.3 max 3.12 ms, 0.0 rows/s, 0.02 MB WAL/s, 14755 looks, 1001 of 1001 seen
+    round 2: med 1.33 p99 2.36 max 2.53 ms, 0.0 rows/s, 0.01 MB WAL/s, 14757 looks, 1001 of 1001 seen
+    round 3: med 1.39 p99 2.34 max 2.68 ms, 0.0 rows/s, 0.02 MB WAL/s, 14618 looks, 1001 of 1001 seen
+lag busy: 3003 probes, med 1.76 p99 56.79 max 76.76 min -67.05 ms, seen before the ack 0.2 %, typical round 3
+    round 1: med 1.71 p99 50.93 max 71.74 ms, 6939.5 rows/s, 3.56 MB WAL/s, 14548 looks, 1001 of 1001 seen
+    round 2: med 1.81 p99 70.8 max 72.88 ms, 5044.5 rows/s, 2.64 MB WAL/s, 14137 looks, 1001 of 1001 seen
+    round 3: med 1.77 p99 56.87 max 76.76 ms, 4699.6 rows/s, 2.44 MB WAL/s, 14391 looks, 1001 of 1001 seen
+lag slow: 3002 probes, med 7.3 p99 57.47 max 92.04 min -57.98 ms, seen before the ack 0.0 %, typical round 2
+    round 1: med 7.37 p99 56.33 max 82.74 ms, 6074.5 rows/s, 3.17 MB WAL/s, 1869 looks, 1001 of 1001 seen
+    round 2: med 7.28 p99 62.73 max 92.04 ms, 5314.6 rows/s, 2.77 MB WAL/s, 1868 looks, 1001 of 1001 seen
+    round 3: med 7.24 p99 65.37 max 79.74 ms, 4664.5 rows/s, 2.43 MB WAL/s, 1868 looks, 1000 of 1001 seen
+
+stale near: missing 154 of 3000 [69, 54, 31]; first reads from the primary 0.0 %; read med 1.72 p99 4.04 ms; write med 3.54 p99 86.89 ms; wait None; example {'round': 1, 'try': 0, 'id': 23694, 'lsn': '0/47E6060', 'replayed': '0/47C8F38', 'from': 'replica1', 'readAfterMs': 0.0, 'behindBytes': 119080}
+stale far: missing 2957 of 3000 [990, 987, 980]; first reads from the primary 0.0 %; read med 1.57 p99 3.51 ms; write med 3.27 p99 85.12 ms; wait None; example {'round': 1, 'try': 0, 'id': 71733, 'lsn': '0/5EEC3D8', 'replayed': '0/5EBAB30', 'from': 'replica2', 'readAfterMs': 0.0, 'behindBytes': 202920}
+stale sticky: missing 0 of 3000 [0, 0, 0]; first reads from the primary 100.0 %; read med 1.56 p99 79.9 ms; write med 3.26 p99 87.89 ms; wait None; example None
+stale lsn: missing 0 of 3000 [0, 0, 0]; first reads from the primary 0.0 %; read med 30.55 p99 96.11 ms; write med 65.67 p99 77.23 ms; wait {'medMs': 29.13, 'p99Ms': 94.98, 'maxMs': 123.05, 'count': 3000}; example None
+stale remote-apply: missing 0 of 3000 [0, 0, 0]; first reads from the primary 0.0 %; read med 1.14 p99 2.81 ms; write med 55.45 p99 99.58 ms; wait None; example None
+
+monotonic replicas: went back 615 of 3000, first read missing 1588, rounds [(212, 511), (199, 535), (204, 542)]; story {'round': 1, 'try': 3, 'reads': [{'found': True, 'from': 'replica1', 'at': 1e-06, 'ms': 2.37}, {'found': False, 'from': 'replica2', 'at': 0.012469, 'ms': 2.841}, {'found': True, 'from': 'replica2', 'at': 0.025562, 'ms': 1.746}, {'found': True, 'from': 'replica1', 'at': 0.037566, 'ms': 1.807}, {'found': True, 'from': 'replica1', 'at': 0.049522, 'ms': 2.372}]}
+monotonic pinned: went back 0 of 3000, first read missing 1567, rounds [(0, 517), (0, 517), (0, 533)]; story {'round': 1, 'try': 0, 'reads': [{'found': False, 'from': 'replica2', 'at': 1e-06, 'ms': 2.367}, {'found': False, 'from': 'replica2', 'at': 0.01248, 'ms': 1.56}, {'found': True, 'from': 'replica2', 'at': 0.02436, 'ms': 1.797}, {'found': True, 'from': 'replica2', 'at': 0.036264, 'ms': 1.492}, {'found': True, 'from': 'replica2', 'at': 0.047948, 'ms': 2.138}]}
+
+sync async ('', on): round 1: 1000 commits, med 0.736 p99 1.167 max 1.523 ms; rounds [(0.736, 1.167), (1.548, 7.832), (0.756, 1.342)]
+sync sync-near ('replica1', on): round 1: 1000 commits, med 1.102 p99 1.716 max 2.468 ms; rounds [(1.102, 1.716), (2.673, 7.5), (1.335, 2.381)]
+sync apply-near ('replica1', remote_apply): round 1: 1000 commits, med 1.2 p99 1.813 max 2.624 ms; rounds [(1.2, 1.813), (2.772, 9.327), (1.369, 2.282)]
+sync sync-far ('replica2', on): round 2: 278 commits, med 53.455 p99 59.97 max 65.26 ms; rounds [(53.396, 61.436), (53.455, 59.97), (55.433, 70.131)]
+computed: {'sync-nearTimesAsync': 1.5, 'apply-nearTimesAsync': 1.6, 'sync-farTimesAsync': 72.6}
+
+stall first ('replica1'): 11204 commits, paused 4.116-8.143 s; during the pause 0 (0.0/s) vs 1454.7/s before; longest gap 4026.6 ms; stuck 0
+stall any ('ANY 1 (replica1, replica2)'): 12358 commits, paused 4.109-8.079 s; during the pause 248 (73.6/s) vs 1515.0/s before; longest gap 54.5 ms; stuck 0
+
+failover async-near: lost [1, 0, 0, 0, 0] (total 1 of 26024 acknowledged); down med 479.5 min 471.6 max 502.1 ms
+    round 1: acked 5531, lost 1 [-0.29], unknown 8 (0 written), detect 351.1 promote 107.6 reconnect 20.5 down 479.2 ms, 1693.1 writes/s, last sample {'agoMs': 50.8, 'sentBytes': 0, 'writeBytes': 0, 'flushBytes': 0, 'replayBytes': 0, 'syncState': 'async'}, old primary has 1
+    round 2: acked 4792, lost 0 [], unknown 8 (0 written), detect 354.0 promote 107.5 reconnect 18.0 down 479.5 ms, 1467.5 writes/s, last sample {'agoMs': 21.5, 'sentBytes': 0, 'writeBytes': 1048, 'flushBytes': 1784, 'replayBytes': 1784, 'syncState': 'async'}, old primary has None
+    round 3: acked 4749, lost 0 [], unknown 8 (0 written), detect 368.7 promote 108.2 reconnect 25.2 down 502.1 ms, 1464.4 writes/s, last sample {'agoMs': 24.0, 'sentBytes': 0, 'writeBytes': 0, 'flushBytes': 0, 'replayBytes': 0, 'syncState': 'async'}, old primary has None
+    round 4: acked 5787, lost 0 [], unknown 8 (0 written), detect 344.0 promote 107.8 reconnect 19.8 down 471.6 ms, 1765.3 writes/s, last sample {'agoMs': 2.2, 'sentBytes': 1320, 'writeBytes': 1656, 'flushBytes': 2368, 'replayBytes': 2368, 'syncState': 'async'}, old primary has None
+    round 5: acked 5165, lost 0 [], unknown 8 (0 written), detect 362.2 promote 106.7 reconnect 17.3 down 486.2 ms, 1583.6 writes/s, last sample {'agoMs': 28.6, 'sentBytes': 0, 'writeBytes': 0, 'flushBytes': 0, 'replayBytes': 0, 'syncState': 'async'}, old primary has None
+failover async-far: lost [10, 30, 23, 44, 16] (total 123 of 26883 acknowledged); down med 478.9 min 446.5 max 526.2 ms
+    round 1: acked 5367, lost 10 [21.29, 21.56, 21.73, 22.62, 22.8, 23.23, 23.71, 23.94, 25.29, 26.35], unknown 8 (0 written), detect 314.8 promote 108.7 reconnect 23.0 down 446.5 ms, 1627.6 writes/s, last sample {'agoMs': 45.6, 'sentBytes': 608, 'writeBytes': 42304, 'flushBytes': 42304, 'replayBytes': 42304, 'syncState': 'async'}, old primary has 10
+    round 2: acked 5014, lost 30 [0.45, 0.98, 1.24, 1.49, 1.65, 2.03, 2.38, 2.56, 3.38, 4.24, 5.0, 5.22, 5.6, 5.77, 6.07, 7.6, 8.1, 8.55, 9.04, 9.44, 9.67, 10.25, 10.59, 10.91, 11.93, 12.08, 12.64, 13.33, 14.0, 14.94], unknown 8 (0 written), detect 350.0 promote 107.6 reconnect 21.3 down 478.9 ms, 1534.0 writes/s, last sample {'agoMs': 3.6, 'sentBytes': 0, 'writeBytes': 22472, 'flushBytes': 22472, 'replayBytes': 22472, 'syncState': 'async'}, old primary has 30
+    round 3: acked 5056, lost 23 [-0.31, 0.68, 0.88, 1.53, 1.85, 2.51, 40.85, 41.09, 41.36, 41.51, 41.99, 42.45, 42.75, 43.24, 43.71, 44.24, 44.38, 44.62, 44.96, 45.3, 46.27, 46.95, 47.76], unknown 8 (0 written), detect 356.0 promote 106.1 reconnect 16.7 down 478.8 ms, 1548.0 writes/s, last sample {'agoMs': 16.0, 'sentBytes': 0, 'writeBytes': 65600, 'flushBytes': 66312, 'replayBytes': 66312, 'syncState': 'async'}, old primary has 23
+    round 4: acked 5976, lost 44 [-0.5, -0.33, 0.73, 1.34, 1.52, 2.15, 2.33, 3.25, 3.46, 3.92, 4.24, 4.65, 5.11, 6.17, 6.34, 6.51, 6.91, 7.19, 7.61, 8.24, 8.35, 8.7, 9.49, 9.92, 10.47, 10.78, 11.29, 11.64, 11.89, 12.44, 12.56, 12.72, 13.08, 13.24, 14.01, 14.71, 15.01, 15.22, 15.35, 15.98, 17.32, 17.6, 52.58, 52.74], unknown 8 (0 written), detect 350.5 promote 107.5 reconnect 21.6 down 479.6 ms, 1831.1 writes/s, last sample {'agoMs': 31.6, 'sentBytes': 1592, 'writeBytes': 66240, 'flushBytes': 67120, 'replayBytes': 67120, 'syncState': 'async'}, old primary has 44
+    round 5: acked 5470, lost 16 [1.29, 1.92, 2.24, 40.05, 40.21, 40.43, 40.94, 41.35, 41.7, 42.36, 42.62, 42.81, 43.94, 44.26, 45.21, 47.01], unknown 8 (0 written), detect 397.7 promote 108.6 reconnect 19.9 down 526.2 ms, 1650.1 writes/s, last sample {'agoMs': 38.9, 'sentBytes': 992, 'writeBytes': 57584, 'flushBytes': 58192, 'replayBytes': 58192, 'syncState': 'async'}, old primary has 16
+failover sync-far: lost [0, 0, 0, 0, 0] (total 0 of 2344 acknowledged); down med 490.1 min 453.8 max 510.5 ms
+    round 1: acked 472, lost 0 [], unknown 8 (8 written), detect 357.2 promote 109.0 reconnect 23.9 down 490.1 ms, 145.0 writes/s, last sample {'agoMs': 32.4, 'sentBytes': 0, 'writeBytes': 3456, 'flushBytes': 3456, 'replayBytes': 3456, 'syncState': 'sync'}, old primary has None
+    round 2: acked 472, lost 0 [], unknown 8 (0 written), detect 385.2 promote 107.9 reconnect 17.4 down 510.5 ms, 146.2 writes/s, last sample {'agoMs': 49.4, 'sentBytes': 0, 'writeBytes': 3592, 'flushBytes': 3592, 'replayBytes': 3592, 'syncState': 'sync'}, old primary has None
+    round 3: acked 464, lost 0 [], unknown 8 (0 written), detect 329.9 promote 106.0 reconnect 17.9 down 453.8 ms, 145.8 writes/s, last sample {'agoMs': 1.0, 'sentBytes': 0, 'writeBytes': 3568, 'flushBytes': 3568, 'replayBytes': 3568, 'syncState': 'sync'}, old primary has None
+    round 4: acked 464, lost 0 [], unknown 8 (8 written), detect 330.4 promote 106.5 reconnect 19.9 down 456.8 ms, 145.8 writes/s, last sample {'agoMs': 1.7, 'sentBytes': 0, 'writeBytes': 3592, 'flushBytes': 3592, 'replayBytes': 3592, 'syncState': 'sync'}, old primary has None
+    round 5: acked 472, lost 0 [], unknown 8 (8 written), detect 377.6 promote 107.1 reconnect 16.3 down 501.0 ms, 145.9 writes/s, last sample {'agoMs': 2.7, 'sentBytes': 0, 'writeBytes': 11176, 'flushBytes': 11176, 'replayBytes': 11176, 'syncState': 'sync'}, old primary has None

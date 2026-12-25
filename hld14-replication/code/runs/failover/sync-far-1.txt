@@ -1,0 +1,1 @@
+failover/sync-far-1 ('replica2'): acked 472 before the crash, lost 0; unknown 8 (8 written); events {'first failed write': 3.2554, 'check failed 1': 3.3115, 'check failed 2': 3.512, 'check failed 3': 3.6126, 'declared dead': 3.6126, 'promoted': 3.7216, 'promoteReturned': True, 'first write on the new primary': 3.7455}

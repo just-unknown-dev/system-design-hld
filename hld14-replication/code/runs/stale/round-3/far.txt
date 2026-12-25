@@ -1,0 +1,1 @@
+stale/round-3/far: 1000 tries, first read missing 980, went back 0, 5.7 s

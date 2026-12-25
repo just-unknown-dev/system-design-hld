@@ -1,0 +1,28 @@
+Docker engine 29.9.3
+Docker VM: 24 CPUs, 16619593728 bytes of memory
+Host CPU: 13th Gen Intel(R) Core(TM) i7-13700HX
+Python 3.14.10
+postgres (PostgreSQL) 16.8
+k6 v2.3.0 (commit/e088784614, go1.27.1, linux/amd64)
+iniconfig==2.3.1
+packaging==26.3
+pluggy==1.7.0
+psycopg==3.3.8
+psycopg-binary==3.3.8
+Pygments==2.21.0
+pytest==9.2.0
+redis==8.2.0
+primary fsync = on
+primary hot_standby = on
+primary max_standby_streaming_delay = 30000
+primary max_wal_senders = 10
+primary shared_buffers = 16384
+primary synchronous_commit = on
+primary synchronous_standby_names = 
+primary wal_level = replica
+replication replica1 | streaming | async | 172.20.0.5
+replication replica2 | streaming | async | 172.20.0.3
+replica1 in recovery: t
+replica2 primary_conninfo host: link
+rows: 100 rooms, 10058 bookings
+link: 25 ms each way to replica2

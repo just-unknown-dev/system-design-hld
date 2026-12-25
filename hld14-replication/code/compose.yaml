@@ -1,0 +1,159 @@
+# HLD14: replication. The booking service with one Postgres primary and two streaming replicas (hot standbys) that
+# copy it with pg_basebackup and then replay its write-ahead log as it's written.
+#   primary   takes every write (and the reads, until we add replicas)
+#   replica1  next to it: gets the primary's changes straight away
+#   replica2  "far away": its changes travel through `link`, which holds every packet DELAY_MS (25 ms) each way
+#   app       our service (app/service.py + app/router.py); READS picks where reads go:
+#   READS=primary|replicas|sticky|lsn|pinned   REPLICAS=replica1,replica2   STICKY_MS=1000   WAIT_MS=1000
+#   WRITE_COMMIT=on|remote_apply   (the synchronous_commit level of a booking's write)
+#   Example: READS=replicas REPLICAS=replica1,replica2 docker compose up -d --wait primary replica1 replica2 link app
+#   docker compose run --rm k6 run mix.js                   95 % reads, 5 % writes (load/mix.js)
+#   docker compose run --rm driver python lag.py ...        the other drivers (load/*.py)
+# Every image is pinned to the exact build used for the video. Keep the episode folders side by side: the schema comes
+# from HLD01's folder, the busy office from HLD04's, and the app image from HLD03's (Python 3.14 + psycopg).
+name: hld14
+
+x-postgres: &postgres
+  image: postgres:16.8-alpine@sha256:3b057e1c2c6dfee60a30950096f3fab33be141dbb0fdd7af3d477083de94166c
+  cpus: 1
+  mem_limit: 768m
+  environment:
+    POSTGRES_PASSWORD: hld14-local-only
+    POSTGRES_DB: booking
+    PGPASSWORD: hld14-local-only      # the replicas log in as `replicator` with it (local only)
+  healthcheck:
+    test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "booking"]  # over TCP: ready once started
+    interval: 1s
+    retries: 60
+
+services:
+  base01:
+    # HLD01's booking service image (hld01-app), which HLD03's builds on: docker compose build base01
+    build: ../../hld01-what-is-high-level-design/code/app
+    image: hld01-app
+    profiles: ["build"]
+
+  base03:
+    # HLD03's image (hld03-app = hld01-app + the Redis client), which ours runs on: docker compose build base03
+    build: ../../hld03-scaling-101-vertical-horizontal-and-stateless/code/app
+    image: hld03-app
+    profiles: ["build"]
+
+  primary:
+    # PostgreSQL 16.8, the leader: HLD01's schema, HLD04's busy office, a role the replicas use (db/primary-init.sh).
+    # Replication needs no settings in Postgres 16 (wal_level=replica and 10 WAL senders are the defaults).
+    <<: *postgres
+    hostname: primary
+    volumes:
+      - ../../hld01-what-is-high-level-design/code/db/schema.sql:/docker-entrypoint-initdb.d/1-schema.sql:ro
+      - ../../hld04-latency-throughput-and-availability/code/db/seed.sql:/docker-entrypoint-initdb.d/2-seed.sql:ro
+      - ./db/primary-init.sh:/docker-entrypoint-initdb.d/3-replication.sh:ro
+      - primary-data:/var/lib/postgresql/data   # a real disk (the VM's), so a commit's flush costs what it costs
+
+  replica1:
+    # A hot standby next to the primary: pg_basebackup on first start, then it streams and replays the primary's WAL
+    <<: *postgres
+    hostname: replica1
+    entrypoint: ["/replica.sh"]
+    environment:
+      PGPASSWORD: hld14-local-only
+      NAME: replica1          # its name on the primary (pg_stat_replication, synchronous_standby_names)
+      UPSTREAM: primary       # where it streams from
+    volumes:
+      - ./db/replica.sh:/replica.sh:ro
+      - replica1-data:/var/lib/postgresql/data
+    depends_on:
+      primary:
+        condition: service_healthy
+
+  replica2:
+    # The same, but its changes come through `link` (25 ms each way): a replica in another region
+    <<: *postgres
+    hostname: replica2
+    entrypoint: ["/replica.sh"]
+    environment:
+      PGPASSWORD: hld14-local-only
+      NAME: replica2
+      UPSTREAM: link
+    volumes:
+      - ./db/replica.sh:/replica.sh:ro
+      - replica2-data:/var/lib/postgresql/data
+    depends_on:
+      primary:
+        condition: service_healthy
+      link:
+        condition: service_started
+
+  link:
+    # A slow network link (link/link.py): passes TCP to the primary, holding every chunk DELAY_MS each way
+    image: python:3.14-slim@sha256:930e1abba7c4e8f96ed93e8012c35d174d7732752731bbd5e8e757d7ec6f3966
+    hostname: link
+    cpus: 1
+    mem_limit: 128m
+    volumes:
+      - ./link:/link:ro
+    command: ["python", "-u", "/link/link.py"]
+    environment:
+      DELAY_MS: ${DELAY_MS:-25}
+      TARGET: primary:5432
+
+  app:
+    # Our service (app/service.py + app/router.py) on HLD03's image, one copy
+    image: hld03-app
+    hostname: app
+    cpus: 2
+    mem_limit: 512m
+    volumes:
+      - ./app:/app/hld14:ro
+    working_dir: /app/hld14
+    command: ["python", "service.py"]
+    environment:
+      PYTHONPATH: /app/hld14:/app/lld01:/app
+      PASSWORD: hld14-local-only
+      READS: ${READS:-primary}
+      REPLICAS: ${REPLICAS:-replica1,replica2}
+      STICKY_MS: ${STICKY_MS:-1000}
+      WAIT_MS: ${WAIT_MS:-1000}
+      WRITE_COMMIT: ${WRITE_COMMIT:-on}
+      POOL: ${POOL:-4}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 1s
+      retries: 60
+    depends_on:
+      primary:
+        condition: service_healthy
+      replica1:
+        condition: service_healthy
+      replica2:
+        condition: service_healthy
+
+  driver:
+    # Python 3.14 + psycopg (HLD03's image) for the lag probe, the stale-read tries, commits and the failover (load/*.py)
+    image: hld03-app
+    profiles: ["load"]
+    cpus: 4
+    mem_limit: 512m
+    volumes:
+      - ./load:/load:ro
+      - ./runs:/runs
+    working_dir: /load
+    environment:
+      PYTHONPATH: /load
+      PASSWORD: hld14-local-only
+
+  k6:
+    # k6 2.3.0, the load generator (only runs when asked: docker compose run --rm k6 ...)
+    image: grafana/k6@sha256:3e4186aea62e11a45560bfc51e19eeafe82fc07ce069c78aff44b7ff893d9a5e
+    profiles: ["load"]
+    cpus: 2
+    mem_limit: 1g
+    volumes:
+      - ./load:/load:ro
+      - ./runs:/runs
+    working_dir: /load
+
+volumes:
+  primary-data:
+  replica1-data:
+  replica2-data:

@@ -1,0 +1,1 @@
+sync/round-2/apply-near: 1000 commits (remote_apply, standbys 'replica1'): median 2.772 p99 9.327 max 25.384 ms

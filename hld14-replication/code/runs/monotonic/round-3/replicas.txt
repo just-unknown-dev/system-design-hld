@@ -1,0 +1,1 @@
+monotonic/round-3/replicas: 1000 tries, first read missing 542, went back 204, 12.7 s

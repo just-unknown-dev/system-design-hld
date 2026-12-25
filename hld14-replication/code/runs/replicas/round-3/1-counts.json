@@ -1,0 +1,28 @@
+{
+ "service": {
+  "reads": "replicas",
+  "replicas": [
+   "replica1"
+  ],
+  "byServer": {
+   "replica1": 535
+  },
+  "waits": []
+ },
+ "wallS": 22.442,
+ "cpuS": {
+  "primary": 1.515,
+  "replica1": 20.934,
+  "replica2": 1.421,
+  "app": 4.856
+ },
+ "settings": {
+  "READS": "replicas",
+  "REPLICAS": "replica1",
+  "STICKY_MS": "1000",
+  "WAIT_MS": "1000",
+  "WRITE_COMMIT": "on",
+  "POOL": "4",
+  "DELAY_MS": "25"
+ }
+}

@@ -1,0 +1,1 @@
+sync/round-3/sync-far: 267 commits (on, standbys 'replica2'): median 55.433 p99 70.131 max 91.119 ms

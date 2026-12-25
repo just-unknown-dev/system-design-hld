@@ -1,0 +1,33 @@
+
+
+  █ THRESHOLDS 
+
+    http_req_duration{kind:read}
+    ✓ 'max>=0' max=1.18s
+
+    http_req_duration{kind:write}
+    ✓ 'max>=0' max=9.87ms
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=397.28ms min=1.5ms   med=404.19ms p(90)=498ms    p(95)=584.16ms p(99)=804.02ms p(99.9)=1.09s  max=1.18s 
+      { expected_response:true }...: avg=397.28ms min=1.5ms   med=404.19ms p(90)=498ms    p(95)=584.16ms p(99)=804.02ms p(99.9)=1.09s  max=1.18s 
+      { kind:read }................: avg=419.08ms min=13.69ms med=405.38ms p(90)=498.77ms p(95)=591.14ms p(99)=804.26ms p(99.9)=1.09s  max=1.18s 
+      { kind:write }...............: avg=2.85ms   min=1.5ms   med=2.59ms   p(90)=3.43ms   p(95)=5.63ms   p(99)=7.65ms   p(99.9)=9.65ms max=9.87ms
+    http_req_failed................: 0.00%  0 out of 1222
+    http_reqs......................: 1222   59.749543/s
+
+    EXECUTION
+    iteration_duration.............: avg=397.44ms min=1.61ms  med=404.3ms  p(90)=498.12ms p(95)=584.27ms p(99)=804.17ms p(99.9)=1.09s  max=1.18s 
+    iterations.....................: 1222   59.749543/s
+    vus............................: 24     min=24        max=24
+    vus_max........................: 24     min=24        max=24
+
+    NETWORK
+    data_received..................: 5.9 MB 286 kB/s
+    data_sent......................: 120 kB 5.9 kB/s
+
+
+

@@ -1,0 +1,1 @@
+lag/round-1/idle: 1001 of 1001 probes seen; lag ms median 1.40, p99 2.30, max 3.12; 0.0 rows/s, 0.02 MB WAL/s, 14755 looks
