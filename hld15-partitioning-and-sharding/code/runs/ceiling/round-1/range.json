@@ -1,0 +1,1073 @@
+{
+ "name": "ceiling/round-1/range",
+ "strategy": "range",
+ "traffic": "base",
+ "load": "closed",
+ "rate": 0,
+ "users": 64,
+ "seconds": 15.0,
+ "warmup": 3,
+ "workers": 8,
+ "connectionsPerShardPerWorker": 4,
+ "mix": {
+  "book": 1.0
+ },
+ "seed": 1,
+ "requests": 107209,
+ "perSecond": 7147.3,
+ "errors": 0,
+ "errorSamples": [],
+ "latency": {
+  "n": 107209,
+  "medMs": 8.44,
+  "p95Ms": 13.72,
+  "p99Ms": 18.35,
+  "p999Ms": 28.36,
+  "maxMs": 151.39,
+  "avgMs": 8.86
+ },
+ "byKind": {
+  "book": {
+   "n": 107209,
+   "medMs": 8.44,
+   "p95Ms": 13.72,
+   "p99Ms": 18.35,
+   "p999Ms": 28.36,
+   "maxMs": 151.39,
+   "avgMs": 8.86
+  },
+  "room": {
+   "n": 0
+  },
+  "week": {
+   "n": 0
+  }
+ },
+ "byCustomer": {
+  "big": {
+   "n": 7015,
+   "medMs": 8.46,
+   "p95Ms": 13.86,
+   "p99Ms": 18.55,
+   "p999Ms": 28.62,
+   "maxMs": 60.18,
+   "avgMs": 8.89,
+   "sharePct": 6.54
+  },
+  "others": {
+   "n": 100194,
+   "medMs": 8.44,
+   "p95Ms": 13.72,
+   "p99Ms": 18.33,
+   "p999Ms": 28.32,
+   "maxMs": 151.39,
+   "avgMs": 8.86
+  }
+ },
+ "byKindCustomer": {
+  "book": {
+   "big": {
+    "n": 7015,
+    "medMs": 8.46,
+    "p95Ms": 13.86,
+    "p99Ms": 18.55,
+    "p999Ms": 28.62,
+    "maxMs": 60.18,
+    "avgMs": 8.89
+   },
+   "others": {
+    "n": 100194,
+    "medMs": 8.44,
+    "p95Ms": 13.72,
+    "p99Ms": 18.33,
+    "p999Ms": 28.32,
+    "maxMs": 151.39,
+    "avgMs": 8.86
+   }
+  },
+  "room": {
+   "big": {
+    "n": 0
+   },
+   "others": {
+    "n": 0
+   }
+  },
+  "week": {
+   "big": {
+    "n": 0
+   },
+   "others": {
+    "n": 0
+   }
+  }
+ },
+ "writes": 104754,
+ "conflicts": 2455,
+ "writesPerSecond": 6983.6,
+ "queries": 107209,
+ "cpuWindow": {
+  "fromS": 0.01,
+  "toS": 15.05
+ },
+ "shards": [
+  {
+   "shard": 1,
+   "queries": 0,
+   "queriesPerSecond": 0.0,
+   "byKind": {
+    "book": 0,
+    "room": 0,
+    "week": 0
+   },
+   "writes": 0,
+   "writesPerSecond": 0.0,
+   "sharePct": 0.0,
+   "latency": {
+    "n": 0
+   },
+   "serviceMs": {
+    "n": 0
+   },
+   "arrivedPerSecond": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "donePerSecond": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "p99PerSecond": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "histogram": [
+    {
+     "fromMs": 0,
+     "toMs": 0.5,
+     "count": 0
+    },
+    {
+     "fromMs": 0.5,
+     "toMs": 1,
+     "count": 0
+    },
+    {
+     "fromMs": 1,
+     "toMs": 2,
+     "count": 0
+    },
+    {
+     "fromMs": 2,
+     "toMs": 3,
+     "count": 0
+    },
+    {
+     "fromMs": 3,
+     "toMs": 5,
+     "count": 0
+    },
+    {
+     "fromMs": 5,
+     "toMs": 7.5,
+     "count": 0
+    },
+    {
+     "fromMs": 7.5,
+     "toMs": 10,
+     "count": 0
+    },
+    {
+     "fromMs": 10,
+     "toMs": 15,
+     "count": 0
+    },
+    {
+     "fromMs": 15,
+     "toMs": 20,
+     "count": 0
+    },
+    {
+     "fromMs": 20,
+     "toMs": 30,
+     "count": 0
+    },
+    {
+     "fromMs": 30,
+     "toMs": 50,
+     "count": 0
+    },
+    {
+     "fromMs": 50,
+     "toMs": 75,
+     "count": 0
+    },
+    {
+     "fromMs": 75,
+     "toMs": 100,
+     "count": 0
+    },
+    {
+     "fromMs": 100,
+     "toMs": 150,
+     "count": 0
+    },
+    {
+     "fromMs": 150,
+     "toMs": 200,
+     "count": 0
+    },
+    {
+     "fromMs": 200,
+     "toMs": 300,
+     "count": 0
+    },
+    {
+     "fromMs": 300,
+     "toMs": 500,
+     "count": 0
+    },
+    {
+     "fromMs": 500,
+     "toMs": 1000,
+     "count": 0
+    },
+    {
+     "fromMs": 1000,
+     "toMs": 2000,
+     "count": 0
+    },
+    {
+     "fromMs": 2000,
+     "toMs": 5000,
+     "count": 0
+    },
+    {
+     "fromMs": 5000,
+     "toMs": 10000,
+     "count": 0
+    },
+    {
+     "fromMs": 10000,
+     "toMs": 30000,
+     "count": 0
+    },
+    {
+     "fromMs": 30000,
+     "toMs": null,
+     "count": 0
+    }
+   ],
+   "cpuPct": 2.6,
+   "cpuPerSecond": [
+    2.6,
+    2.3,
+    2.5,
+    2.5,
+    2.4,
+    2.6,
+    2.2,
+    2.0,
+    2.3,
+    2.5,
+    2.3,
+    2.3,
+    2.5,
+    2.0,
+    6.8
+   ],
+   "pg": {
+    "commits": 46,
+    "inserted": 0,
+    "returned": 1124,
+    "fetched": 900
+   },
+   "table": {
+    "inserted": 0,
+    "autovacuums": 0,
+    "autoanalyzes": 0,
+    "seqScans": 0,
+    "seqTupRead": 0,
+    "indexes": {
+     "bookings_pkey": {
+      "scans": 0,
+      "entriesRead": 0
+     },
+     "bookings_customer_room_during_excl": {
+      "scans": 0,
+      "entriesRead": 0
+     },
+     "bookings_customer_start": {
+      "scans": 0,
+      "entriesRead": 0
+     },
+     "bookings_room_start": {
+      "scans": 0,
+      "entriesRead": 0
+     }
+    }
+   }
+  },
+  {
+   "shard": 2,
+   "queries": 0,
+   "queriesPerSecond": 0.0,
+   "byKind": {
+    "book": 0,
+    "room": 0,
+    "week": 0
+   },
+   "writes": 0,
+   "writesPerSecond": 0.0,
+   "sharePct": 0.0,
+   "latency": {
+    "n": 0
+   },
+   "serviceMs": {
+    "n": 0
+   },
+   "arrivedPerSecond": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "donePerSecond": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "p99PerSecond": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "histogram": [
+    {
+     "fromMs": 0,
+     "toMs": 0.5,
+     "count": 0
+    },
+    {
+     "fromMs": 0.5,
+     "toMs": 1,
+     "count": 0
+    },
+    {
+     "fromMs": 1,
+     "toMs": 2,
+     "count": 0
+    },
+    {
+     "fromMs": 2,
+     "toMs": 3,
+     "count": 0
+    },
+    {
+     "fromMs": 3,
+     "toMs": 5,
+     "count": 0
+    },
+    {
+     "fromMs": 5,
+     "toMs": 7.5,
+     "count": 0
+    },
+    {
+     "fromMs": 7.5,
+     "toMs": 10,
+     "count": 0
+    },
+    {
+     "fromMs": 10,
+     "toMs": 15,
+     "count": 0
+    },
+    {
+     "fromMs": 15,
+     "toMs": 20,
+     "count": 0
+    },
+    {
+     "fromMs": 20,
+     "toMs": 30,
+     "count": 0
+    },
+    {
+     "fromMs": 30,
+     "toMs": 50,
+     "count": 0
+    },
+    {
+     "fromMs": 50,
+     "toMs": 75,
+     "count": 0
+    },
+    {
+     "fromMs": 75,
+     "toMs": 100,
+     "count": 0
+    },
+    {
+     "fromMs": 100,
+     "toMs": 150,
+     "count": 0
+    },
+    {
+     "fromMs": 150,
+     "toMs": 200,
+     "count": 0
+    },
+    {
+     "fromMs": 200,
+     "toMs": 300,
+     "count": 0
+    },
+    {
+     "fromMs": 300,
+     "toMs": 500,
+     "count": 0
+    },
+    {
+     "fromMs": 500,
+     "toMs": 1000,
+     "count": 0
+    },
+    {
+     "fromMs": 1000,
+     "toMs": 2000,
+     "count": 0
+    },
+    {
+     "fromMs": 2000,
+     "toMs": 5000,
+     "count": 0
+    },
+    {
+     "fromMs": 5000,
+     "toMs": 10000,
+     "count": 0
+    },
+    {
+     "fromMs": 10000,
+     "toMs": 30000,
+     "count": 0
+    },
+    {
+     "fromMs": 30000,
+     "toMs": null,
+     "count": 0
+    }
+   ],
+   "cpuPct": 2.5,
+   "cpuPerSecond": [
+    1.9,
+    2.3,
+    2.2,
+    2.4,
+    2.2,
+    2.4,
+    2.2,
+    2.0,
+    2.3,
+    2.3,
+    2.2,
+    2.3,
+    2.5,
+    2.0,
+    6.9
+   ],
+   "pg": {
+    "commits": 46,
+    "inserted": 0,
+    "returned": 1124,
+    "fetched": 900
+   },
+   "table": {
+    "inserted": 0,
+    "autovacuums": 0,
+    "autoanalyzes": 0,
+    "seqScans": 0,
+    "seqTupRead": 0,
+    "indexes": {
+     "bookings_pkey": {
+      "scans": 0,
+      "entriesRead": 0
+     },
+     "bookings_customer_room_during_excl": {
+      "scans": 0,
+      "entriesRead": 0
+     },
+     "bookings_customer_start": {
+      "scans": 0,
+      "entriesRead": 0
+     },
+     "bookings_room_start": {
+      "scans": 0,
+      "entriesRead": 0
+     }
+    }
+   }
+  },
+  {
+   "shard": 3,
+   "queries": 0,
+   "queriesPerSecond": 0.0,
+   "byKind": {
+    "book": 0,
+    "room": 0,
+    "week": 0
+   },
+   "writes": 0,
+   "writesPerSecond": 0.0,
+   "sharePct": 0.0,
+   "latency": {
+    "n": 0
+   },
+   "serviceMs": {
+    "n": 0
+   },
+   "arrivedPerSecond": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "donePerSecond": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "p99PerSecond": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "histogram": [
+    {
+     "fromMs": 0,
+     "toMs": 0.5,
+     "count": 0
+    },
+    {
+     "fromMs": 0.5,
+     "toMs": 1,
+     "count": 0
+    },
+    {
+     "fromMs": 1,
+     "toMs": 2,
+     "count": 0
+    },
+    {
+     "fromMs": 2,
+     "toMs": 3,
+     "count": 0
+    },
+    {
+     "fromMs": 3,
+     "toMs": 5,
+     "count": 0
+    },
+    {
+     "fromMs": 5,
+     "toMs": 7.5,
+     "count": 0
+    },
+    {
+     "fromMs": 7.5,
+     "toMs": 10,
+     "count": 0
+    },
+    {
+     "fromMs": 10,
+     "toMs": 15,
+     "count": 0
+    },
+    {
+     "fromMs": 15,
+     "toMs": 20,
+     "count": 0
+    },
+    {
+     "fromMs": 20,
+     "toMs": 30,
+     "count": 0
+    },
+    {
+     "fromMs": 30,
+     "toMs": 50,
+     "count": 0
+    },
+    {
+     "fromMs": 50,
+     "toMs": 75,
+     "count": 0
+    },
+    {
+     "fromMs": 75,
+     "toMs": 100,
+     "count": 0
+    },
+    {
+     "fromMs": 100,
+     "toMs": 150,
+     "count": 0
+    },
+    {
+     "fromMs": 150,
+     "toMs": 200,
+     "count": 0
+    },
+    {
+     "fromMs": 200,
+     "toMs": 300,
+     "count": 0
+    },
+    {
+     "fromMs": 300,
+     "toMs": 500,
+     "count": 0
+    },
+    {
+     "fromMs": 500,
+     "toMs": 1000,
+     "count": 0
+    },
+    {
+     "fromMs": 1000,
+     "toMs": 2000,
+     "count": 0
+    },
+    {
+     "fromMs": 2000,
+     "toMs": 5000,
+     "count": 0
+    },
+    {
+     "fromMs": 5000,
+     "toMs": 10000,
+     "count": 0
+    },
+    {
+     "fromMs": 10000,
+     "toMs": 30000,
+     "count": 0
+    },
+    {
+     "fromMs": 30000,
+     "toMs": null,
+     "count": 0
+    }
+   ],
+   "cpuPct": 2.6,
+   "cpuPerSecond": [
+    2.5,
+    2.4,
+    2.4,
+    2.4,
+    2.3,
+    2.6,
+    2.2,
+    2.1,
+    2.3,
+    2.3,
+    2.3,
+    2.3,
+    2.5,
+    2.0,
+    6.9
+   ],
+   "pg": {
+    "commits": 46,
+    "inserted": 0,
+    "returned": 1124,
+    "fetched": 900
+   },
+   "table": {
+    "inserted": 0,
+    "autovacuums": 0,
+    "autoanalyzes": 0,
+    "seqScans": 0,
+    "seqTupRead": 0,
+    "indexes": {
+     "bookings_pkey": {
+      "scans": 0,
+      "entriesRead": 0
+     },
+     "bookings_customer_room_during_excl": {
+      "scans": 0,
+      "entriesRead": 0
+     },
+     "bookings_customer_start": {
+      "scans": 0,
+      "entriesRead": 0
+     },
+     "bookings_room_start": {
+      "scans": 0,
+      "entriesRead": 0
+     }
+    }
+   }
+  },
+  {
+   "shard": 4,
+   "queries": 107209,
+   "queriesPerSecond": 7147.3,
+   "byKind": {
+    "book": 107209,
+    "room": 0,
+    "week": 0
+   },
+   "writes": 104754,
+   "writesPerSecond": 6983.6,
+   "sharePct": 100.0,
+   "latency": {
+    "n": 107209,
+    "medMs": 8.44,
+    "p95Ms": 13.72,
+    "p99Ms": 18.35,
+    "p999Ms": 28.36,
+    "maxMs": 151.39,
+    "avgMs": 8.86
+   },
+   "serviceMs": {
+    "n": 107209,
+    "medMs": 4.13,
+    "p95Ms": 8.21,
+    "p99Ms": 12.58,
+    "p999Ms": 22.76,
+    "maxMs": 141.75,
+    "avgMs": 4.46
+   },
+   "arrivedPerSecond": [
+    8411,
+    7361,
+    7103,
+    7065,
+    7016,
+    7186,
+    7444,
+    7063,
+    7136,
+    6859,
+    7473,
+    6961,
+    6835,
+    7084,
+    6212
+   ],
+   "donePerSecond": [
+    8348,
+    7362,
+    7101,
+    7066,
+    7016,
+    7186,
+    7444,
+    7063,
+    7136,
+    6859,
+    7473,
+    6960,
+    6836,
+    7084,
+    6275
+   ],
+   "p99PerSecond": [
+    16.8,
+    16.5,
+    18.1,
+    17.2,
+    19.1,
+    19.9,
+    16.8,
+    17.3,
+    17.2,
+    20.2,
+    17.0,
+    19.1,
+    18.6,
+    22.2,
+    20.3
+   ],
+   "histogram": [
+    {
+     "fromMs": 0,
+     "toMs": 0.5,
+     "count": 35
+    },
+    {
+     "fromMs": 0.5,
+     "toMs": 1,
+     "count": 106
+    },
+    {
+     "fromMs": 1,
+     "toMs": 2,
+     "count": 206
+    },
+    {
+     "fromMs": 2,
+     "toMs": 3,
+     "count": 578
+    },
+    {
+     "fromMs": 3,
+     "toMs": 5,
+     "count": 3499
+    },
+    {
+     "fromMs": 5,
+     "toMs": 7.5,
+     "count": 24854
+    },
+    {
+     "fromMs": 7.5,
+     "toMs": 10,
+     "count": 53116
+    },
+    {
+     "fromMs": 10,
+     "toMs": 15,
+     "count": 21439
+    },
+    {
+     "fromMs": 15,
+     "toMs": 20,
+     "count": 2741
+    },
+    {
+     "fromMs": 20,
+     "toMs": 30,
+     "count": 547
+    },
+    {
+     "fromMs": 30,
+     "toMs": 50,
+     "count": 75
+    },
+    {
+     "fromMs": 50,
+     "toMs": 75,
+     "count": 12
+    },
+    {
+     "fromMs": 75,
+     "toMs": 100,
+     "count": 0
+    },
+    {
+     "fromMs": 100,
+     "toMs": 150,
+     "count": 0
+    },
+    {
+     "fromMs": 150,
+     "toMs": 200,
+     "count": 1
+    },
+    {
+     "fromMs": 200,
+     "toMs": 300,
+     "count": 0
+    },
+    {
+     "fromMs": 300,
+     "toMs": 500,
+     "count": 0
+    },
+    {
+     "fromMs": 500,
+     "toMs": 1000,
+     "count": 0
+    },
+    {
+     "fromMs": 1000,
+     "toMs": 2000,
+     "count": 0
+    },
+    {
+     "fromMs": 2000,
+     "toMs": 5000,
+     "count": 0
+    },
+    {
+     "fromMs": 5000,
+     "toMs": 10000,
+     "count": 0
+    },
+    {
+     "fromMs": 10000,
+     "toMs": 30000,
+     "count": 0
+    },
+    {
+     "fromMs": 30000,
+     "toMs": null,
+     "count": 0
+    }
+   ],
+   "cpuPct": 100.0,
+   "cpuPerSecond": [
+    100.1,
+    100.6,
+    99.1,
+    100.2,
+    99.7,
+    99.8,
+    99.9,
+    100.4,
+    99.8,
+    99.5,
+    100.7,
+    99.6,
+    100.0,
+    99.8,
+    101.4
+   ],
+   "pg": {
+    "commits": 128916,
+    "inserted": 126274,
+    "returned": 133720,
+    "fetched": 133439
+   },
+   "table": {
+    "inserted": 126274,
+    "autovacuums": 0,
+    "autoanalyzes": 0,
+    "seqScans": 0,
+    "seqTupRead": 0,
+    "indexes": {
+     "bookings_pkey": {
+      "scans": 128845,
+      "entriesRead": 0
+     },
+     "bookings_customer_room_during_excl": {
+      "scans": 255119,
+      "entriesRead": 128845
+     },
+     "bookings_customer_start": {
+      "scans": 0,
+      "entriesRead": 0
+     },
+     "bookings_room_start": {
+      "scans": 0,
+      "entriesRead": 0
+     }
+    }
+   }
+  }
+ ],
+ "driverLagMs": null,
+ "drainS": 1.0
+}

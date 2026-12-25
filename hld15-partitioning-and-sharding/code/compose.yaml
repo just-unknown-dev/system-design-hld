@@ -1,0 +1,78 @@
+# HLD15: partitioning and sharding. The booking service, sold to 1,000 companies, with its bookings split across
+# four Postgres servers (shards). The app decides which shard holds each booking (app/router.py); the load driver
+# plays the app's users (load/driver.py) and goes through that same router.
+#   docker compose up -d --wait                                   four shards + the app container
+#   docker compose exec app python seed.py --strategy hash        200,000 bookings, placed by the router
+#   docker compose exec app python driver.py --name try/hash --strategy hash --rate 1000 --seconds 20
+# Every image is pinned to the exact build used for the video. Keep the episode folders side by side: the app image
+# is HLD01's (Python 3.14 + psycopg), built once with: docker compose build base01
+name: hld15
+
+x-shard: &shard
+  # PostgreSQL 16.8, one CPU each. Each shard gets its own CPU (cpuset), the way separate servers would, and keeps
+  # its data in memory (tmpfs: a fresh, empty database every start), so a shard's limit is its CPU, not a shared disk.
+  # Autovacuum is off for the measurements: every run starts from freshly loaded, VACUUM ANALYZEd tables and lasts
+  # half a minute, and an automatic ANALYZE in the middle of a run can change a query's plan on one shard only (in
+  # a run with it on, one shard's queries suddenly read about 45 times as many rows: sources.md). Leave it on
+  # anywhere else.
+  image: postgres:16.8-alpine@sha256:3b057e1c2c6dfee60a30950096f3fab33be141dbb0fdd7af3d477083de94166c
+  command: ["postgres", "-c", "max_connections=200", "-c", "autovacuum=off"]
+  mem_limit: 768m
+  environment:
+    POSTGRES_PASSWORD: hld15-local-only
+    POSTGRES_DB: booking
+  volumes:
+    - ./db/shard.sql:/docker-entrypoint-initdb.d/1-shard.sql:ro
+  tmpfs:
+    - /var/lib/postgresql/data
+  healthcheck:
+    test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "booking"]  # over TCP: ready once set up
+    interval: 1s
+    retries: 30
+
+services:
+  base01:
+    # HLD01's booking service image (hld01-app: Python 3.14.10, psycopg 3.3.8): docker compose build base01
+    build: ../../hld01-what-is-high-level-design/code/app
+    image: hld01-app
+    profiles: ["build"]
+
+  shard-1:
+    <<: *shard
+    hostname: shard-1
+    cpuset: "4"
+  shard-2:
+    <<: *shard
+    hostname: shard-2
+    cpuset: "5"
+  shard-3:
+    <<: *shard
+    hostname: shard-3
+    cpuset: "6"
+  shard-4:
+    <<: *shard
+    hostname: shard-4
+    cpuset: "7"
+
+  app:
+    # The app's side: the router (app/router.py), the seeder and the load driver (load/*.py), on HLD01's image.
+    # Twelve CPUs of its own, so the driver is never what runs out first.
+    image: hld01-app
+    command: ["sleep", "infinity"]
+    cpuset: "8-19"
+    mem_limit: 3g
+    volumes:
+      - ./app:/app/hld15:ro
+      - ./load:/load:ro
+      - ./runs:/runs
+    working_dir: /load
+    environment:
+      PYTHONPATH: /app/hld15:/load
+      PYTHONDONTWRITEBYTECODE: "1"
+      SHARD_HOSTS: shard-1,shard-2,shard-3,shard-4
+      PGPASSWORD: hld15-local-only
+    depends_on:
+      shard-1: {condition: service_healthy}
+      shard-2: {condition: service_healthy}
+      shard-3: {condition: service_healthy}
+      shard-4: {condition: service_healthy}

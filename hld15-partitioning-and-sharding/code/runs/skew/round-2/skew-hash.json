@@ -1,0 +1,1391 @@
+{
+ "name": "skew/round-2/skew-hash",
+ "strategy": "hash",
+ "traffic": "skew",
+ "load": "open",
+ "rate": 9500.0,
+ "users": 0,
+ "seconds": 30.0,
+ "warmup": 3,
+ "workers": 8,
+ "connectionsPerShardPerWorker": 4,
+ "mix": {
+  "book": 0.5,
+  "room": 0.4,
+  "week": 0.1
+ },
+ "seed": 1,
+ "requests": 284860,
+ "perSecond": 9495.3,
+ "errors": 0,
+ "errorSamples": [],
+ "latency": {
+  "n": 284860,
+  "medMs": 1.14,
+  "p95Ms": 3.87,
+  "p99Ms": 16.39,
+  "p999Ms": 55.24,
+  "maxMs": 139.84,
+  "avgMs": 1.76
+ },
+ "byKind": {
+  "book": {
+   "n": 142084,
+   "medMs": 1.18,
+   "p95Ms": 3.98,
+   "p99Ms": 17.31,
+   "p999Ms": 57.45,
+   "maxMs": 131.61,
+   "avgMs": 1.82
+  },
+  "room": {
+   "n": 114359,
+   "medMs": 1.08,
+   "p95Ms": 3.75,
+   "p99Ms": 15.33,
+   "p999Ms": 52.88,
+   "maxMs": 121.19,
+   "avgMs": 1.67
+  },
+  "week": {
+   "n": 28417,
+   "medMs": 1.18,
+   "p95Ms": 3.83,
+   "p99Ms": 15.0,
+   "p999Ms": 48.6,
+   "maxMs": 139.84,
+   "avgMs": 1.75
+  }
+ },
+ "byCustomer": {
+  "big": {
+   "n": 113937,
+   "medMs": 1.34,
+   "p95Ms": 6.19,
+   "p99Ms": 28.98,
+   "p999Ms": 62.9,
+   "maxMs": 139.84,
+   "avgMs": 2.38,
+   "sharePct": 40.0
+  },
+  "others": {
+   "n": 170923,
+   "medMs": 1.03,
+   "p95Ms": 2.36,
+   "p99Ms": 7.05,
+   "p999Ms": 42.34,
+   "maxMs": 112.24,
+   "avgMs": 1.34
+  }
+ },
+ "byKindCustomer": {
+  "book": {
+   "big": {
+    "n": 56633,
+    "medMs": 1.37,
+    "p95Ms": 6.4,
+    "p99Ms": 30.39,
+    "p999Ms": 65.84,
+    "maxMs": 131.61,
+    "avgMs": 2.47
+   },
+   "others": {
+    "n": 85451,
+    "medMs": 1.07,
+    "p95Ms": 2.45,
+    "p99Ms": 7.24,
+    "p999Ms": 44.85,
+    "maxMs": 112.24,
+    "avgMs": 1.39
+   }
+  },
+  "room": {
+   "big": {
+    "n": 45937,
+    "medMs": 1.28,
+    "p95Ms": 6.01,
+    "p99Ms": 27.55,
+    "p999Ms": 60.16,
+    "maxMs": 121.19,
+    "avgMs": 2.27
+   },
+   "others": {
+    "n": 68422,
+    "medMs": 0.96,
+    "p95Ms": 2.25,
+    "p99Ms": 7.05,
+    "p999Ms": 39.58,
+    "maxMs": 93.41,
+    "avgMs": 1.27
+   }
+  },
+  "week": {
+   "big": {
+    "n": 11367,
+    "medMs": 1.38,
+    "p95Ms": 5.99,
+    "p99Ms": 27.64,
+    "p999Ms": 56.69,
+    "maxMs": 139.84,
+    "avgMs": 2.37
+   },
+   "others": {
+    "n": 17050,
+    "medMs": 1.06,
+    "p95Ms": 2.39,
+    "p99Ms": 6.27,
+    "p999Ms": 37.7,
+    "maxMs": 80.71,
+    "avgMs": 1.34
+   }
+  }
+ },
+ "writes": 137591,
+ "conflicts": 4493,
+ "writesPerSecond": 4586.4,
+ "queries": 284860,
+ "cpuWindow": {
+  "fromS": 0.14,
+  "toS": 30.05
+ },
+ "shards": [
+  {
+   "shard": 1,
+   "queries": 48352,
+   "queriesPerSecond": 1611.7,
+   "byKind": {
+    "book": 24035,
+    "room": 19412,
+    "week": 4905
+   },
+   "writes": 23599,
+   "writesPerSecond": 786.6,
+   "sharePct": 16.97,
+   "latency": {
+    "n": 48352,
+    "medMs": 0.96,
+    "p95Ms": 1.78,
+    "p99Ms": 2.66,
+    "p999Ms": 5.05,
+    "maxMs": 10.34,
+    "avgMs": 1.04
+   },
+   "serviceMs": {
+    "n": 48352,
+    "medMs": 0.4,
+    "p95Ms": 0.84,
+    "p99Ms": 1.79,
+    "p999Ms": 4.09,
+    "maxMs": 9.26,
+    "avgMs": 0.47
+   },
+   "arrivedPerSecond": [
+    1685,
+    1626,
+    1574,
+    1577,
+    1589,
+    1669,
+    1677,
+    1560,
+    1566,
+    1624,
+    1606,
+    1654,
+    1551,
+    1625,
+    1602,
+    1678,
+    1603,
+    1619,
+    1563,
+    1604,
+    1677,
+    1641,
+    1589,
+    1530,
+    1575,
+    1558,
+    1607,
+    1668,
+    1672,
+    1583
+   ],
+   "donePerSecond": [
+    1683,
+    1628,
+    1573,
+    1578,
+    1587,
+    1670,
+    1678,
+    1560,
+    1564,
+    1626,
+    1603,
+    1654,
+    1550,
+    1629,
+    1601,
+    1679,
+    1603,
+    1619,
+    1560,
+    1604,
+    1677,
+    1642,
+    1591,
+    1529,
+    1575,
+    1557,
+    1607,
+    1668,
+    1674,
+    1576
+   ],
+   "p99PerSecond": [
+    4.4,
+    2.4,
+    2.1,
+    2.7,
+    2.4,
+    2.3,
+    2.7,
+    2.7,
+    2.0,
+    1.9,
+    2.1,
+    3.6,
+    3.1,
+    2.0,
+    2.9,
+    2.7,
+    3.1,
+    2.4,
+    3.4,
+    2.2,
+    2.9,
+    3.1,
+    2.8,
+    1.9,
+    2.3,
+    2.7,
+    2.6,
+    2.4,
+    2.7,
+    2.5
+   ],
+   "histogram": [
+    {
+     "fromMs": 0,
+     "toMs": 0.5,
+     "count": 4368
+    },
+    {
+     "fromMs": 0.5,
+     "toMs": 1,
+     "count": 21368
+    },
+    {
+     "fromMs": 1,
+     "toMs": 2,
+     "count": 21286
+    },
+    {
+     "fromMs": 2,
+     "toMs": 3,
+     "count": 990
+    },
+    {
+     "fromMs": 3,
+     "toMs": 5,
+     "count": 286
+    },
+    {
+     "fromMs": 5,
+     "toMs": 7.5,
+     "count": 41
+    },
+    {
+     "fromMs": 7.5,
+     "toMs": 10,
+     "count": 11
+    },
+    {
+     "fromMs": 10,
+     "toMs": 15,
+     "count": 2
+    },
+    {
+     "fromMs": 15,
+     "toMs": 20,
+     "count": 0
+    },
+    {
+     "fromMs": 20,
+     "toMs": 30,
+     "count": 0
+    },
+    {
+     "fromMs": 30,
+     "toMs": 50,
+     "count": 0
+    },
+    {
+     "fromMs": 50,
+     "toMs": 75,
+     "count": 0
+    },
+    {
+     "fromMs": 75,
+     "toMs": 100,
+     "count": 0
+    },
+    {
+     "fromMs": 100,
+     "toMs": 150,
+     "count": 0
+    },
+    {
+     "fromMs": 150,
+     "toMs": 200,
+     "count": 0
+    },
+    {
+     "fromMs": 200,
+     "toMs": 300,
+     "count": 0
+    },
+    {
+     "fromMs": 300,
+     "toMs": 500,
+     "count": 0
+    },
+    {
+     "fromMs": 500,
+     "toMs": 1000,
+     "count": 0
+    },
+    {
+     "fromMs": 1000,
+     "toMs": 2000,
+     "count": 0
+    },
+    {
+     "fromMs": 2000,
+     "toMs": 5000,
+     "count": 0
+    },
+    {
+     "fromMs": 5000,
+     "toMs": 10000,
+     "count": 0
+    },
+    {
+     "fromMs": 10000,
+     "toMs": 30000,
+     "count": 0
+    },
+    {
+     "fromMs": 30000,
+     "toMs": null,
+     "count": 0
+    }
+   ],
+   "cpuPct": 32.5,
+   "cpuPerSecond": [
+    33.7,
+    34.5,
+    26.4,
+    27.4,
+    33.7,
+    33.6,
+    33.7,
+    29.1,
+    27.8,
+    28.8,
+    31.5,
+    37.6,
+    30.2,
+    32.1,
+    32.1,
+    34.2,
+    33.0,
+    31.9,
+    33.2,
+    29.7,
+    35.5,
+    35.6,
+    32.2,
+    29.9,
+    26.8,
+    34.1,
+    34.5,
+    34.7,
+    37.7,
+    38.1
+   ],
+   "pg": {
+    "commits": 53446,
+    "inserted": 26119,
+    "returned": 214877,
+    "fetched": 214573
+   },
+   "table": {
+    "inserted": 26119,
+    "autovacuums": 0,
+    "autoanalyzes": 0,
+    "seqScans": 0,
+    "seqTupRead": 0,
+    "indexes": {
+     "bookings_pkey": {
+      "scans": 26563,
+      "entriesRead": 0
+     },
+     "bookings_customer_room_during_excl": {
+      "scans": 52682,
+      "entriesRead": 26563
+     },
+     "bookings_customer_start": {
+      "scans": 5362,
+      "entriesRead": 170250
+     },
+     "bookings_room_start": {
+      "scans": 21350,
+      "entriesRead": 8131
+     }
+    }
+   }
+  },
+  {
+   "shard": 2,
+   "queries": 153485,
+   "queriesPerSecond": 5116.2,
+   "byKind": {
+    "book": 76434,
+    "room": 61734,
+    "week": 15317
+   },
+   "writes": 73049,
+   "writesPerSecond": 2435.0,
+   "sharePct": 53.88,
+   "latency": {
+    "n": 153485,
+    "medMs": 1.33,
+    "p95Ms": 6.16,
+    "p99Ms": 28.8,
+    "p999Ms": 63.58,
+    "maxMs": 139.84,
+    "avgMs": 2.37
+   },
+   "serviceMs": {
+    "n": 153485,
+    "medMs": 0.65,
+    "p95Ms": 4.17,
+    "p99Ms": 8.06,
+    "p999Ms": 16.45,
+    "maxMs": 94.12,
+    "avgMs": 1.19
+   },
+   "arrivedPerSecond": [
+    5112,
+    5023,
+    5078,
+    5309,
+    5073,
+    5136,
+    5113,
+    5237,
+    5199,
+    5183,
+    5140,
+    5064,
+    5118,
+    5073,
+    5041,
+    5099,
+    5066,
+    5095,
+    5099,
+    5098,
+    5021,
+    5047,
+    5102,
+    5225,
+    5128,
+    5064,
+    5107,
+    5046,
+    5204,
+    5185
+   ],
+   "donePerSecond": [
+    5100,
+    5025,
+    5084,
+    5311,
+    5057,
+    5148,
+    5112,
+    5236,
+    5202,
+    5177,
+    5142,
+    5066,
+    5121,
+    5074,
+    5041,
+    5092,
+    5074,
+    5095,
+    5096,
+    5097,
+    5018,
+    5046,
+    5098,
+    5234,
+    5120,
+    5070,
+    5102,
+    5055,
+    5202,
+    5171
+   ],
+   "p99PerSecond": [
+    11.8,
+    20.8,
+    3.2,
+    3.6,
+    5.3,
+    4.9,
+    6.9,
+    6.0,
+    3.1,
+    3.3,
+    6.1,
+    43.4,
+    4.1,
+    8.6,
+    4.9,
+    5.9,
+    5.7,
+    5.3,
+    38.4,
+    4.6,
+    6.6,
+    73.5,
+    11.2,
+    3.9,
+    5.6,
+    7.7,
+    15.8,
+    9.2,
+    45.2,
+    10.2
+   ],
+   "histogram": [
+    {
+     "fromMs": 0,
+     "toMs": 0.5,
+     "count": 6152
+    },
+    {
+     "fromMs": 0.5,
+     "toMs": 1,
+     "count": 40916
+    },
+    {
+     "fromMs": 1,
+     "toMs": 2,
+     "count": 71603
+    },
+    {
+     "fromMs": 2,
+     "toMs": 3,
+     "count": 15613
+    },
+    {
+     "fromMs": 3,
+     "toMs": 5,
+     "count": 9227
+    },
+    {
+     "fromMs": 5,
+     "toMs": 7.5,
+     "count": 3745
+    },
+    {
+     "fromMs": 7.5,
+     "toMs": 10,
+     "count": 1562
+    },
+    {
+     "fromMs": 10,
+     "toMs": 15,
+     "count": 1557
+    },
+    {
+     "fromMs": 15,
+     "toMs": 20,
+     "count": 747
+    },
+    {
+     "fromMs": 20,
+     "toMs": 30,
+     "count": 919
+    },
+    {
+     "fromMs": 30,
+     "toMs": 50,
+     "count": 1039
+    },
+    {
+     "fromMs": 50,
+     "toMs": 75,
+     "count": 357
+    },
+    {
+     "fromMs": 75,
+     "toMs": 100,
+     "count": 36
+    },
+    {
+     "fromMs": 100,
+     "toMs": 150,
+     "count": 12
+    },
+    {
+     "fromMs": 150,
+     "toMs": 200,
+     "count": 0
+    },
+    {
+     "fromMs": 200,
+     "toMs": 300,
+     "count": 0
+    },
+    {
+     "fromMs": 300,
+     "toMs": 500,
+     "count": 0
+    },
+    {
+     "fromMs": 500,
+     "toMs": 1000,
+     "count": 0
+    },
+    {
+     "fromMs": 1000,
+     "toMs": 2000,
+     "count": 0
+    },
+    {
+     "fromMs": 2000,
+     "toMs": 5000,
+     "count": 0
+    },
+    {
+     "fromMs": 5000,
+     "toMs": 10000,
+     "count": 0
+    },
+    {
+     "fromMs": 10000,
+     "toMs": 30000,
+     "count": 0
+    },
+    {
+     "fromMs": 30000,
+     "toMs": null,
+     "count": 0
+    }
+   ],
+   "cpuPct": 83.1,
+   "cpuPerSecond": [
+    85.4,
+    85.4,
+    73.1,
+    75.3,
+    84.7,
+    86.6,
+    83.7,
+    82.1,
+    73.2,
+    75.7,
+    82.6,
+    92.5,
+    77.3,
+    82.5,
+    81.0,
+    85.5,
+    84.5,
+    80.5,
+    84.4,
+    78.2,
+    86.8,
+    88.6,
+    82.8,
+    80.2,
+    78.7,
+    83.0,
+    88.2,
+    87.0,
+    93.0,
+    88.7
+   ],
+   "pg": {
+    "commits": 168972,
+    "inserted": 80699,
+    "returned": 922435,
+    "fetched": 922130
+   },
+   "table": {
+    "inserted": 80699,
+    "autovacuums": 0,
+    "autoanalyzes": 0,
+    "seqScans": 0,
+    "seqTupRead": 0,
+    "indexes": {
+     "bookings_pkey": {
+      "scans": 84128,
+      "entriesRead": 0
+     },
+     "bookings_customer_room_during_excl": {
+      "scans": 164827,
+      "entriesRead": 84128
+     },
+     "bookings_customer_start": {
+      "scans": 16884,
+      "entriesRead": 761135
+     },
+     "bookings_room_start": {
+      "scans": 67794,
+      "entriesRead": 67337
+     }
+    }
+   }
+  },
+  {
+   "shard": 3,
+   "queries": 38844,
+   "queriesPerSecond": 1294.8,
+   "byKind": {
+    "book": 19455,
+    "room": 15605,
+    "week": 3784
+   },
+   "writes": 19141,
+   "writesPerSecond": 638.0,
+   "sharePct": 13.64,
+   "latency": {
+    "n": 38844,
+    "medMs": 0.95,
+    "p95Ms": 1.77,
+    "p99Ms": 2.64,
+    "p999Ms": 5.04,
+    "maxMs": 8.38,
+    "avgMs": 1.04
+   },
+   "serviceMs": {
+    "n": 38844,
+    "medMs": 0.4,
+    "p95Ms": 0.82,
+    "p99Ms": 1.75,
+    "p999Ms": 4.09,
+    "maxMs": 6.9,
+    "avgMs": 0.46
+   },
+   "arrivedPerSecond": [
+    1286,
+    1297,
+    1306,
+    1299,
+    1347,
+    1338,
+    1277,
+    1296,
+    1302,
+    1272,
+    1271,
+    1253,
+    1263,
+    1290,
+    1234,
+    1266,
+    1335,
+    1284,
+    1269,
+    1276,
+    1334,
+    1317,
+    1297,
+    1279,
+    1305,
+    1298,
+    1343,
+    1243,
+    1341,
+    1326
+   ],
+   "donePerSecond": [
+    1284,
+    1295,
+    1308,
+    1301,
+    1346,
+    1339,
+    1275,
+    1295,
+    1302,
+    1272,
+    1274,
+    1252,
+    1264,
+    1287,
+    1235,
+    1263,
+    1339,
+    1284,
+    1270,
+    1276,
+    1333,
+    1318,
+    1296,
+    1277,
+    1306,
+    1299,
+    1344,
+    1242,
+    1340,
+    1326
+   ],
+   "p99PerSecond": [
+    3.4,
+    2.7,
+    2.1,
+    2.6,
+    2.6,
+    2.6,
+    3.3,
+    2.4,
+    2.5,
+    2.0,
+    2.2,
+    4.8,
+    2.4,
+    2.5,
+    2.4,
+    2.6,
+    3.3,
+    2.7,
+    3.9,
+    1.9,
+    2.7,
+    2.8,
+    2.4,
+    1.9,
+    3.0,
+    2.5,
+    2.5,
+    2.8,
+    2.7,
+    2.7
+   ],
+   "histogram": [
+    {
+     "fromMs": 0,
+     "toMs": 0.5,
+     "count": 3535
+    },
+    {
+     "fromMs": 0.5,
+     "toMs": 1,
+     "count": 17171
+    },
+    {
+     "fromMs": 1,
+     "toMs": 2,
+     "count": 17147
+    },
+    {
+     "fromMs": 2,
+     "toMs": 3,
+     "count": 710
+    },
+    {
+     "fromMs": 3,
+     "toMs": 5,
+     "count": 240
+    },
+    {
+     "fromMs": 5,
+     "toMs": 7.5,
+     "count": 38
+    },
+    {
+     "fromMs": 7.5,
+     "toMs": 10,
+     "count": 3
+    },
+    {
+     "fromMs": 10,
+     "toMs": 15,
+     "count": 0
+    },
+    {
+     "fromMs": 15,
+     "toMs": 20,
+     "count": 0
+    },
+    {
+     "fromMs": 20,
+     "toMs": 30,
+     "count": 0
+    },
+    {
+     "fromMs": 30,
+     "toMs": 50,
+     "count": 0
+    },
+    {
+     "fromMs": 50,
+     "toMs": 75,
+     "count": 0
+    },
+    {
+     "fromMs": 75,
+     "toMs": 100,
+     "count": 0
+    },
+    {
+     "fromMs": 100,
+     "toMs": 150,
+     "count": 0
+    },
+    {
+     "fromMs": 150,
+     "toMs": 200,
+     "count": 0
+    },
+    {
+     "fromMs": 200,
+     "toMs": 300,
+     "count": 0
+    },
+    {
+     "fromMs": 300,
+     "toMs": 500,
+     "count": 0
+    },
+    {
+     "fromMs": 500,
+     "toMs": 1000,
+     "count": 0
+    },
+    {
+     "fromMs": 1000,
+     "toMs": 2000,
+     "count": 0
+    },
+    {
+     "fromMs": 2000,
+     "toMs": 5000,
+     "count": 0
+    },
+    {
+     "fromMs": 5000,
+     "toMs": 10000,
+     "count": 0
+    },
+    {
+     "fromMs": 10000,
+     "toMs": 30000,
+     "count": 0
+    },
+    {
+     "fromMs": 30000,
+     "toMs": null,
+     "count": 0
+    }
+   ],
+   "cpuPct": 27.5,
+   "cpuPerSecond": [
+    28.6,
+    28.8,
+    21.9,
+    24.6,
+    29.0,
+    28.8,
+    28.1,
+    25.6,
+    24.1,
+    23.8,
+    25.6,
+    30.9,
+    25.3,
+    27.3,
+    26.0,
+    27.6,
+    29.5,
+    27.4,
+    27.5,
+    24.9,
+    29.6,
+    29.9,
+    27.5,
+    25.3,
+    23.3,
+    29.1,
+    29.8,
+    27.7,
+    31.8,
+    33.8
+   ],
+   "pg": {
+    "commits": 42893,
+    "inserted": 21067,
+    "returned": 175859,
+    "fetched": 175553
+   },
+   "table": {
+    "inserted": 21067,
+    "autovacuums": 0,
+    "autoanalyzes": 0,
+    "seqScans": 0,
+    "seqTupRead": 0,
+    "indexes": {
+     "bookings_pkey": {
+      "scans": 21388,
+      "entriesRead": 0
+     },
+     "bookings_customer_room_during_excl": {
+      "scans": 42455,
+      "entriesRead": 21388
+     },
+     "bookings_customer_start": {
+      "scans": 4173,
+      "entriesRead": 137856
+     },
+     "bookings_room_start": {
+      "scans": 17162,
+      "entriesRead": 6689
+     }
+    }
+   }
+  },
+  {
+   "shard": 4,
+   "queries": 44179,
+   "queriesPerSecond": 1472.6,
+   "byKind": {
+    "book": 22160,
+    "room": 17608,
+    "week": 4411
+   },
+   "writes": 21802,
+   "writesPerSecond": 726.7,
+   "sharePct": 15.51,
+   "latency": {
+    "n": 44179,
+    "medMs": 0.96,
+    "p95Ms": 1.76,
+    "p99Ms": 2.51,
+    "p999Ms": 4.61,
+    "maxMs": 8.61,
+    "avgMs": 1.03
+   },
+   "serviceMs": {
+    "n": 44179,
+    "medMs": 0.4,
+    "p95Ms": 0.82,
+    "p99Ms": 1.65,
+    "p999Ms": 3.67,
+    "maxMs": 7.7,
+    "avgMs": 0.46
+   },
+   "arrivedPerSecond": [
+    1398,
+    1461,
+    1469,
+    1472,
+    1465,
+    1462,
+    1496,
+    1552,
+    1523,
+    1470,
+    1461,
+    1476,
+    1510,
+    1437,
+    1440,
+    1452,
+    1501,
+    1468,
+    1445,
+    1461,
+    1514,
+    1479,
+    1493,
+    1476,
+    1438,
+    1551,
+    1385,
+    1444,
+    1467,
+    1513
+   ],
+   "donePerSecond": [
+    1398,
+    1456,
+    1471,
+    1473,
+    1467,
+    1461,
+    1496,
+    1553,
+    1520,
+    1472,
+    1460,
+    1475,
+    1512,
+    1436,
+    1441,
+    1451,
+    1503,
+    1467,
+    1445,
+    1461,
+    1513,
+    1476,
+    1495,
+    1478,
+    1438,
+    1552,
+    1383,
+    1444,
+    1468,
+    1511
+   ],
+   "p99PerSecond": [
+    3.8,
+    2.3,
+    2.1,
+    3.4,
+    2.4,
+    2.9,
+    2.6,
+    2.2,
+    2.1,
+    2.1,
+    2.1,
+    3.4,
+    2.4,
+    2.5,
+    2.6,
+    2.5,
+    2.3,
+    2.3,
+    2.6,
+    2.1,
+    2.5,
+    2.7,
+    2.4,
+    2.1,
+    2.2,
+    2.5,
+    2.7,
+    2.9,
+    3.0,
+    2.3
+   ],
+   "histogram": [
+    {
+     "fromMs": 0,
+     "toMs": 0.5,
+     "count": 3999
+    },
+    {
+     "fromMs": 0.5,
+     "toMs": 1,
+     "count": 19564
+    },
+    {
+     "fromMs": 1,
+     "toMs": 2,
+     "count": 19557
+    },
+    {
+     "fromMs": 2,
+     "toMs": 3,
+     "count": 778
+    },
+    {
+     "fromMs": 3,
+     "toMs": 5,
+     "count": 255
+    },
+    {
+     "fromMs": 5,
+     "toMs": 7.5,
+     "count": 20
+    },
+    {
+     "fromMs": 7.5,
+     "toMs": 10,
+     "count": 6
+    },
+    {
+     "fromMs": 10,
+     "toMs": 15,
+     "count": 0
+    },
+    {
+     "fromMs": 15,
+     "toMs": 20,
+     "count": 0
+    },
+    {
+     "fromMs": 20,
+     "toMs": 30,
+     "count": 0
+    },
+    {
+     "fromMs": 30,
+     "toMs": 50,
+     "count": 0
+    },
+    {
+     "fromMs": 50,
+     "toMs": 75,
+     "count": 0
+    },
+    {
+     "fromMs": 75,
+     "toMs": 100,
+     "count": 0
+    },
+    {
+     "fromMs": 100,
+     "toMs": 150,
+     "count": 0
+    },
+    {
+     "fromMs": 150,
+     "toMs": 200,
+     "count": 0
+    },
+    {
+     "fromMs": 200,
+     "toMs": 300,
+     "count": 0
+    },
+    {
+     "fromMs": 300,
+     "toMs": 500,
+     "count": 0
+    },
+    {
+     "fromMs": 500,
+     "toMs": 1000,
+     "count": 0
+    },
+    {
+     "fromMs": 1000,
+     "toMs": 2000,
+     "count": 0
+    },
+    {
+     "fromMs": 2000,
+     "toMs": 5000,
+     "count": 0
+    },
+    {
+     "fromMs": 5000,
+     "toMs": 10000,
+     "count": 0
+    },
+    {
+     "fromMs": 10000,
+     "toMs": 30000,
+     "count": 0
+    },
+    {
+     "fromMs": 30000,
+     "toMs": null,
+     "count": 0
+    }
+   ],
+   "cpuPct": 30.5,
+   "cpuPerSecond": [
+    30.6,
+    31.2,
+    26.9,
+    27.0,
+    31.0,
+    31.9,
+    31.7,
+    29.6,
+    26.5,
+    26.6,
+    29.8,
+    35.0,
+    27.3,
+    29.9,
+    29.8,
+    30.8,
+    31.9,
+    28.7,
+    31.4,
+    28.3,
+    33.2,
+    32.5,
+    30.5,
+    29.2,
+    28.0,
+    32.9,
+    31.0,
+    31.2,
+    33.9,
+    36.2
+   ],
+   "pg": {
+    "commits": 48761,
+    "inserted": 24000,
+    "returned": 205837,
+    "fetched": 205529
+   },
+   "table": {
+    "inserted": 24000,
+    "autovacuums": 0,
+    "autoanalyzes": 0,
+    "seqScans": 0,
+    "seqTupRead": 0,
+    "indexes": {
+     "bookings_pkey": {
+      "scans": 24367,
+      "entriesRead": 0
+     },
+     "bookings_customer_room_during_excl": {
+      "scans": 48367,
+      "entriesRead": 24367
+     },
+     "bookings_customer_start": {
+      "scans": 4859,
+      "entriesRead": 164140
+     },
+     "bookings_room_start": {
+      "scans": 19365,
+      "entriesRead": 7405
+     }
+    }
+   }
+  }
+ ],
+ "driverLagMs": {
+  "medMs": 0.37,
+  "p99Ms": 1.14,
+  "maxMs": 7.41
+ },
+ "drainS": 1.0
+}

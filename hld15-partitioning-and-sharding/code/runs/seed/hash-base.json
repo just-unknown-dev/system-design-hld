@@ -1,0 +1,12 @@
+{
+ "strategy": "hash",
+ "traffic": "base",
+ "rows": [
+  52512,
+  56387,
+  42324,
+  48777
+ ],
+ "total": 200000,
+ "seconds": 2.26
+}

@@ -1,0 +1,57 @@
+CREATE TABLE bookings_parted (id BIGINT, customer INTEGER, room INTEGER, during TSRANGE, booked_by TEXT)
+    PARTITION BY HASH (customer);
+CREATE TABLE
+CREATE TABLE bookings_parted_1 PARTITION OF bookings_parted FOR VALUES WITH (MODULUS 4, REMAINDER 0);
+CREATE TABLE
+CREATE TABLE bookings_parted_2 PARTITION OF bookings_parted FOR VALUES WITH (MODULUS 4, REMAINDER 1);
+CREATE TABLE
+CREATE TABLE bookings_parted_3 PARTITION OF bookings_parted FOR VALUES WITH (MODULUS 4, REMAINDER 2);
+CREATE TABLE
+CREATE TABLE bookings_parted_4 PARTITION OF bookings_parted FOR VALUES WITH (MODULUS 4, REMAINDER 3);
+CREATE TABLE
+INSERT INTO bookings_parted SELECT id, customer, room, during, booked_by FROM bookings;
+INSERT 0 200000
+CREATE INDEX ON bookings_parted (customer, lower(during));
+CREATE INDEX
+ANALYZE bookings_parted;
+ANALYZE
+SELECT tableoid::regclass AS partition, count(*) AS bookings FROM bookings_parted GROUP BY 1 ORDER BY 1;
+     partition     | bookings 
+-------------------+----------
+ bookings_parted_1 |    57121
+ bookings_parted_2 |    51315
+ bookings_parted_3 |    49112
+ bookings_parted_4 |    42452
+(4 rows)
+
+EXPLAIN (COSTS OFF) SELECT * FROM bookings_parted
+    WHERE customer = 42 AND lower(during) >= '2026-11-02' AND lower(during) < '2026-11-09';
+                                                                                        QUERY PLAN                                                                                        
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on bookings_parted_3 bookings_parted
+   Recheck Cond: ((customer = 42) AND (lower(during) >= '2026-11-02 00:00:00'::timestamp without time zone) AND (lower(during) < '2026-11-09 00:00:00'::timestamp without time zone))
+   ->  Bitmap Index Scan on bookings_parted_3_customer_lower_idx
+         Index Cond: ((customer = 42) AND (lower(during) >= '2026-11-02 00:00:00'::timestamp without time zone) AND (lower(during) < '2026-11-09 00:00:00'::timestamp without time zone))
+(4 rows)
+
+EXPLAIN (COSTS OFF) SELECT count(*) FROM bookings_parted
+    WHERE lower(during) >= '2026-11-02' AND lower(during) < '2026-11-09';
+                                                                                     QUERY PLAN                                                                                     
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate
+   ->  Gather
+         Workers Planned: 2
+         ->  Partial Aggregate
+               ->  Parallel Append
+                     ->  Parallel Seq Scan on bookings_parted_1
+                           Filter: ((lower(during) >= '2026-11-02 00:00:00'::timestamp without time zone) AND (lower(during) < '2026-11-09 00:00:00'::timestamp without time zone))
+                     ->  Parallel Seq Scan on bookings_parted_2
+                           Filter: ((lower(during) >= '2026-11-02 00:00:00'::timestamp without time zone) AND (lower(during) < '2026-11-09 00:00:00'::timestamp without time zone))
+                     ->  Parallel Seq Scan on bookings_parted_3
+                           Filter: ((lower(during) >= '2026-11-02 00:00:00'::timestamp without time zone) AND (lower(during) < '2026-11-09 00:00:00'::timestamp without time zone))
+                     ->  Parallel Seq Scan on bookings_parted_4
+                           Filter: ((lower(during) >= '2026-11-02 00:00:00'::timestamp without time zone) AND (lower(during) < '2026-11-09 00:00:00'::timestamp without time zone))
+(13 rows)
+
+DROP TABLE bookings_parted;
+DROP TABLE

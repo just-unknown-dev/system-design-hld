@@ -1,0 +1,12 @@
+{
+ "strategy": "hash",
+ "traffic": "skew",
+ "rows": [
+  33970,
+  107834,
+  27157,
+  31039
+ ],
+ "total": 200000,
+ "seconds": 4.04
+}

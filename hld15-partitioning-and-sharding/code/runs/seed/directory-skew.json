@@ -1,0 +1,12 @@
+{
+ "strategy": "directory",
+ "traffic": "skew",
+ "rows": [
+  40054,
+  79928,
+  39967,
+  40051
+ ],
+ "total": 200000,
+ "seconds": 3.17
+}

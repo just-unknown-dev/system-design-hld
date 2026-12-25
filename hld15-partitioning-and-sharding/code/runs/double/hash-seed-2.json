@@ -1,0 +1,114 @@
+{
+ "strategy": "hash",
+ "seed": 2,
+ "pairs": 100,
+ "sameShard": 100,
+ "differentShards": 0,
+ "rejected": 100,
+ "doubleBooked": 0,
+ "rowsFound": 100,
+ "examples": [
+  {
+   "customer": 123,
+   "room": 8,
+   "day": "2026-12-01",
+   "bookings": [
+    {
+     "id": 5002000001,
+     "shard": 1,
+     "result": "booked"
+    },
+    {
+     "id": 5002000002,
+     "shard": 1,
+     "result": "rejected"
+    }
+   ]
+  },
+  {
+   "customer": 243,
+   "room": 4,
+   "day": "2026-12-02",
+   "bookings": [
+    {
+     "id": 5002000003,
+     "shard": 2,
+     "result": "booked"
+    },
+    {
+     "id": 5002000004,
+     "shard": 2,
+     "result": "rejected"
+    }
+   ]
+  },
+  {
+   "customer": 625,
+   "room": 2,
+   "day": "2026-12-03",
+   "bookings": [
+    {
+     "id": 5002000005,
+     "shard": 3,
+     "result": "booked"
+    },
+    {
+     "id": 5002000006,
+     "shard": 3,
+     "result": "rejected"
+    }
+   ]
+  },
+  {
+   "customer": 1000,
+   "room": 2,
+   "day": "2026-12-04",
+   "bookings": [
+    {
+     "id": 5002000007,
+     "shard": 2,
+     "result": "booked"
+    },
+    {
+     "id": 5002000008,
+     "shard": 2,
+     "result": "rejected"
+    }
+   ]
+  },
+  {
+   "customer": 36,
+   "room": 24,
+   "day": "2026-12-05",
+   "bookings": [
+    {
+     "id": 5002000009,
+     "shard": 3,
+     "result": "booked"
+    },
+    {
+     "id": 5002000010,
+     "shard": 3,
+     "result": "rejected"
+    }
+   ]
+  },
+  {
+   "customer": 2,
+   "room": 177,
+   "day": "2026-12-06",
+   "bookings": [
+    {
+     "id": 5002000011,
+     "shard": 3,
+     "result": "booked"
+    },
+    {
+     "id": 5002000012,
+     "shard": 3,
+     "result": "rejected"
+    }
+   ]
+  }
+ ]
+}

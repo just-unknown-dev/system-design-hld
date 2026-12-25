@@ -1,0 +1,93 @@
+HLD15 data, from runs/ (times in ms)
+
+docker: Docker engine 29.9.3
+vm: Docker VM: 24 CPUs, 16619593728 bytes of memory
+hostCpu: 13th Gen Intel(R) Core(TM) i7-13700HX
+python: Python 3.14.10
+postgres: postgres (PostgreSQL) 16.8
+psycopg: psycopg==3.3.8
+shards: shards: shard-1 cpuset 4 memory 805306368, shard-2 cpuset 5 memory 805306368, shard-3 cpuset 6 memory 805306368, shard-4 cpuset 7 memory 805306368
+app: app: cpuset 8-19 memory 3221225472
+postgresSettings: shared_buffers 128MB, max_connections 200, autovacuum off
+
+partitions (one server): [{'partition': 'bookings_parted_1', 'bookings': 57121}, {'partition': 'bookings_parted_2', 'bookings': 51315}, {'partition': 'bookings_parted_3', 'bookings': 49112}, {'partition': 'bookings_parted_4', 'bookings': 42452}]; a query naming the customer scans 1 partition(s), without it 4
+computed: top shares {'base': [6.46, 3.71, 2.68, 2.13, 1.78], 'skew': [40.0, 2.38, 1.72, 1.37, 1.14]}; customers per shard [282, 252, 226, 240]; traffic per shard {'baseHash': [26.47, 28.08, 21.2, 24.25], 'skewHash': [16.98, 53.87, 13.6, 15.56], 'skewDirectory': [20.0, 40.0, 20.0, 20.0]}; big customer on shard 2; the directory moves 251 customers; example {'customer': 42, 'key': 'customer-42', 'md5': 'cd8e59ee8a860085890d6eac45cd29b0', 'hash': '14811875105529266309', 'mod4': 1, 'shard': 2, 'mod5': 4, 'shardOf5': 5}; ideal moved 20 %
+seed rows: {'booking-base': [49966, 49866, 49849, 50319], 'directory-skew': [40054, 79928, 39967, 40051], 'hash-base': [52512, 56387, 42324, 48777], 'hash-skew': [33970, 107834, 27157, 31039], 'one-base': [200000, 0, 0, 0], 'range-base': [54160, 54760, 55025, 36055], 'split-skew': [54306, 45863, 47301, 52530]}
+
+ceiling one (round 1, most writes): 6578.7 bookings/s, p99 19.58 ms, CPU per booking 163.4 µs; per shard writes % [100.0, 0.0, 0.0, 0.0], CPU % [100.1, 2.5, 2.5, 2.4], writes/s [6578.7, 0.0, 0.0, 0.0]
+    every: [(1, 6578.7, [100.1, 2.5, 2.5, 2.4]), (2, 5323.2, [100.0, 2.9, 3.2, 3.2]), (3, 5248.3, [100.2, 3.1, 3.2, 3.2])]
+ceiling range (round 1, most writes): 6983.6 bookings/s, p99 18.35 ms, CPU per booking 154.2 µs; per shard writes % [0.0, 0.0, 0.0, 100.0], CPU % [2.6, 2.5, 2.6, 100.0], writes/s [0.0, 0.0, 0.0, 6983.6]
+    every: [(1, 6983.6, [2.6, 2.5, 2.6, 100.0]), (2, 5993.1, [2.9, 3.3, 3.3, 100.0]), (3, 5669.8, [2.8, 2.8, 2.8, 100.0])]
+ceiling hash (round 1, most writes): 15958.9 bookings/s, p99 19.78 ms, CPU per booking 234.8 µs; per shard writes % [26.5, 28.1, 21.3, 24.1], CPU % [97.6, 99.6, 85.3, 92.2], writes/s [4228.8, 4480.6, 3399.1, 3850.4]
+    every: [(1, 15958.9, [97.6, 99.6, 85.3, 92.2]), (2, 14132.6, [97.4, 99.5, 85.4, 92.1]), (3, 14841.7, [97.9, 98.9, 84.9, 91.7])]
+    computed: {'hashTimesOne': 2.43, 'rangeTimesOne': 1.06, 'cpuPerWriteHashOverOne': 1.44}
+
+skew baseHash @ 9500/s (round 3, fastest by p99): 285321 requests (9510.7/s), med 1.05 p99 2.99 max 65.26 ms, errors 0, writes 4626.5/s, conflicts 3563, lag p99 1.15 ms, drain 1.0 s; big {'sharePct': 6.52, 'medMs': 1.06, 'p99Ms': 3.46}, others {'medMs': 1.05, 'p99Ms': 2.97}
+    by kind {'book': {'medMs': 1.09, 'p99Ms': 3.11, 'n': 142359}, 'room': {'medMs': 0.98, 'p99Ms': 2.85, 'n': 114313}, 'week': {'medMs': 1.09, 'p99Ms': 2.98, 'n': 28649}}
+    week: big {'medMs': 1.15, 'p99Ms': 3.16, 'n': 1870}, others {'medMs': 1.09, 'p99Ms': 2.98, 'n': 26779}
+    shard 1: 26.31 % of queries (2502.1/s), CPU 49.0 %, med 1.05 p99 2.97 max 12.84 ms, by kind {'book': 37410, 'room': 30073, 'week': 7580}
+    shard 2: 28.15 % of queries (2676.9/s), CPU 51.7 %, med 1.06 p99 3.35 max 65.26 ms, by kind {'book': 40058, 'room': 32226, 'week': 8022}
+    shard 3: 21.17 % of queries (2013.2/s), CPU 40.9 %, med 1.03 p99 2.77 max 9.79 ms, by kind {'book': 30088, 'room': 24163, 'week': 6146}
+    shard 4: 24.38 % of queries (2318.5/s), CPU 46.0 %, med 1.05 p99 2.89 max 9.47 ms, by kind {'book': 34803, 'room': 27851, 'week': 6901}
+    round 1: p99 3.91 med 1.14 ms, hot shard 2 CPU 56.6 % p99 4.37 ms; CPU [53.8, 56.6, 45.6, 50.9]
+    round 2: p99 3.08 med 1.04 ms, hot shard 2 CPU 51.4 % p99 3.3 ms; CPU [48.6, 51.4, 41.0, 45.9]
+    round 3: p99 2.99 med 1.05 ms, hot shard 2 CPU 51.7 % p99 3.35 ms; CPU [49.0, 51.7, 40.9, 46.0]
+skew skewHash @ 9500/s (round 2, fastest by p99): 284860 requests (9495.3/s), med 1.14 p99 16.39 max 139.84 ms, errors 0, writes 4586.4/s, conflicts 4493, lag p99 1.14 ms, drain 1.0 s; big {'sharePct': 40.0, 'medMs': 1.34, 'p99Ms': 28.98}, others {'medMs': 1.03, 'p99Ms': 7.05}
+    by kind {'book': {'medMs': 1.18, 'p99Ms': 17.31, 'n': 142084}, 'room': {'medMs': 1.08, 'p99Ms': 15.33, 'n': 114359}, 'week': {'medMs': 1.18, 'p99Ms': 15.0, 'n': 28417}}
+    week: big {'medMs': 1.38, 'p99Ms': 27.64, 'n': 11367}, others {'medMs': 1.06, 'p99Ms': 6.27, 'n': 17050}
+    shard 1: 16.97 % of queries (1611.7/s), CPU 32.5 %, med 0.96 p99 2.66 max 10.34 ms, by kind {'book': 24035, 'room': 19412, 'week': 4905}
+    shard 2: 53.88 % of queries (5116.2/s), CPU 83.1 %, med 1.33 p99 28.8 max 139.84 ms, by kind {'book': 76434, 'room': 61734, 'week': 15317}
+    shard 3: 13.64 % of queries (1294.8/s), CPU 27.5 %, med 0.95 p99 2.64 max 8.38 ms, by kind {'book': 19455, 'room': 15605, 'week': 3784}
+    shard 4: 15.51 % of queries (1472.6/s), CPU 30.5 %, med 0.96 p99 2.51 max 8.61 ms, by kind {'book': 22160, 'room': 17608, 'week': 4411}
+    round 1: p99 55.57 med 1.37 ms, hot shard 2 CPU 91.3 % p99 70.72 ms; CPU [36.7, 91.3, 31.0, 34.6]
+    round 2: p99 16.39 med 1.14 ms, hot shard 2 CPU 83.1 % p99 28.8 ms; CPU [32.5, 83.1, 27.5, 30.5]
+    round 3: p99 17.22 med 1.15 ms, hot shard 2 CPU 83.9 % p99 27.24 ms; CPU [33.0, 83.9, 27.9, 31.0]
+skew skewDirectory @ 9500/s (round 2, fastest by p99): 284860 requests (9495.3/s), med 1.08 p99 4.54 max 142.89 ms, errors 0, writes 4586.4/s, conflicts 4493, lag p99 1.15 ms, drain 1.0 s; big {'sharePct': 40.0, 'medMs': 1.23, 'p99Ms': 6.95}, others {'medMs': 1.0, 'p99Ms': 2.81}
+    by kind {'book': {'medMs': 1.12, 'p99Ms': 4.62, 'n': 142084}, 'room': {'medMs': 1.02, 'p99Ms': 4.36, 'n': 114359}, 'week': {'medMs': 1.17, 'p99Ms': 4.73, 'n': 28417}}
+    week: big {'medMs': 1.38, 'p99Ms': 7.04, 'n': 11367}, others {'medMs': 1.03, 'p99Ms': 2.8, 'n': 17050}
+    shard 1: 19.94 % of queries (1893.6/s), CPU 38.7 %, med 1.0 p99 2.8 max 19.05 ms, by kind {'book': 28205, 'room': 22841, 'week': 5763}
+    shard 2: 40.0 % of queries (3797.9/s), CPU 73.0 %, med 1.23 p99 6.95 max 142.89 ms, by kind {'book': 56633, 'room': 45937, 'week': 11367}
+    shard 3: 20.06 % of queries (1904.4/s), CPU 39.3 %, med 1.0 p99 2.93 max 19.5 ms, by kind {'book': 28630, 'room': 22898, 'week': 5605}
+    shard 4: 20.0 % of queries (1899.4/s), CPU 39.0 %, med 1.0 p99 2.71 max 16.68 ms, by kind {'book': 28616, 'room': 22683, 'week': 5682}
+    round 1: p99 5.34 med 1.14 ms, hot shard 2 CPU 76.9 % p99 11.21 ms; CPU [40.6, 76.9, 41.2, 41.1]
+    round 2: p99 4.54 med 1.08 ms, hot shard 2 CPU 73.0 % p99 6.95 ms; CPU [38.7, 73.0, 39.3, 39.0]
+    round 3: p99 17.21 med 1.14 ms, hot shard 2 CPU 77.3 % p99 51.68 ms; CPU [41.0, 77.3, 41.4, 41.4]
+skew skewSplit @ 9500/s (round 1, fastest by p99): 284860 requests (9495.3/s), med 1.21 p99 4.87 max 80.24 ms, errors 0, writes 4586.4/s, conflicts 4493, lag p99 1.23 ms, drain 1.0 s; big {'sharePct': 40.0, 'medMs': 1.24, 'p99Ms': 5.05}, others {'medMs': 1.19, 'p99Ms': 4.72}
+    by kind {'book': {'medMs': 1.24, 'p99Ms': 4.86, 'n': 142084}, 'room': {'medMs': 1.12, 'p99Ms': 4.63, 'n': 114359}, 'week': {'medMs': 1.42, 'p99Ms': 5.72, 'n': 28417}}
+    week: big {'medMs': 1.77, 'p99Ms': 6.65, 'n': 11367}, others {'medMs': 1.21, 'p99Ms': 4.59, 'n': 17050}
+    shard 1: 26.86 % of queries (2855.8/s), CPU 60.5 %, med 1.22 p99 5.12 max 80.24 ms, by kind {'book': 38314, 'room': 31088, 'week': 16272}
+    shard 2: 23.23 % of queries (2469.3/s), CPU 54.6 %, med 1.21 p99 4.46 max 59.71 ms, by kind {'book': 32624, 'room': 26138, 'week': 15317}
+    shard 3: 23.87 % of queries (2537.9/s), CPU 55.9 %, med 1.22 p99 4.43 max 51.1 ms, by kind {'book': 33755, 'room': 27230, 'week': 15151}
+    shard 4: 26.04 % of queries (2769.1/s), CPU 60.0 %, med 1.25 p99 5.01 max 49.55 ms, by kind {'book': 37391, 'room': 29903, 'week': 15778}
+    gather: 11367 requests, med 1.77 p99 6.65 ms; slowest shard counts [1456, 1695, 2601, 5615]; spread med 0.46 p99 4.36 ms; examples {'median': {'ms': 1.77, 'kind': 'week', 'shards': [{'shard': 1, 'ms': 1.52}, {'shard': 2, 'ms': 1.77}, {'shard': 3, 'ms': 1.63}, {'shard': 4, 'ms': 1.59}]}, 'p99': {'ms': 6.65, 'kind': 'week', 'shards': [{'shard': 1, 'ms': 6.65}, {'shard': 2, 'ms': 1.58}, {'shard': 3, 'ms': 2.27}, {'shard': 4, 'ms': 2.55}]}}
+    round 1: p99 4.87 med 1.21 ms, hot shard 1 CPU 60.5 % p99 5.12 ms; CPU [60.5, 54.6, 55.9, 60.0]
+    round 2: p99 5.47 med 1.25 ms, hot shard 1 CPU 61.9 % p99 6.03 ms; CPU [61.9, 56.1, 57.3, 61.2]
+    round 3: p99 4.88 med 1.24 ms, hot shard 1 CPU 61.7 % p99 5.57 ms; CPU [61.7, 55.8, 57.1, 61.5]
+
+scatter hash @ 4000/s (round 3, fastest by p99): 120403 requests (4013.4/s), med 1.02 p99 2.44 max 25.0 ms, errors 0, writes 1976.2/s, conflicts 750, lag p99 1.24 ms, drain 1.0 s; big {'sharePct': 6.45, 'medMs': 1.03, 'p99Ms': 2.53}, others {'medMs': 1.02, 'p99Ms': 2.44}
+    by kind {'book': {'medMs': 1.06, 'p99Ms': 2.49, 'n': 60035}, 'room': {'medMs': 0.96, 'p99Ms': 2.36, 'n': 48446}, 'week': {'medMs': 1.04, 'p99Ms': 2.5, 'n': 11922}}
+    week: big {'medMs': 1.07, 'p99Ms': 2.59, 'n': 794}, others {'medMs': 1.03, 'p99Ms': 2.48, 'n': 11128}
+    shard 1: 26.4 % of queries (1059.7/s), CPU 19.9 %, med 1.02 p99 2.51 max 6.4 ms, by kind {'book': 15946, 'room': 12703, 'week': 3143}
+    shard 2: 28.06 % of queries (1126.1/s), CPU 20.9 %, med 1.02 p99 2.47 max 25.0 ms, by kind {'book': 16769, 'room': 13663, 'week': 3352}
+    shard 3: 21.02 % of queries (843.5/s), CPU 16.7 %, med 1.01 p99 2.44 max 8.14 ms, by kind {'book': 12605, 'room': 10158, 'week': 2543}
+    shard 4: 24.52 % of queries (984.0/s), CPU 18.7 %, med 1.02 p99 2.35 max 7.0 ms, by kind {'book': 14715, 'room': 11922, 'week': 2884}
+    round 1: p99 2.54 med 1.05 ms, hot shard 2 CPU 22.5 % p99 2.48 ms; CPU [21.6, 22.5, 17.9, 20.2]
+    round 2: p99 2.45 med 1.03 ms, hot shard 2 CPU 21.3 % p99 2.45 ms; CPU [20.5, 21.3, 17.0, 19.3]
+    round 3: p99 2.44 med 1.02 ms, hot shard 2 CPU 20.9 % p99 2.47 ms; CPU [19.9, 20.9, 16.7, 18.7]
+scatter booking @ 4000/s (round 3, fastest by p99): 120403 requests (4013.4/s), med 1.21 p99 3.06 max 24.29 ms, errors 0, writes 1995.2/s, conflicts 178, lag p99 1.24 ms, drain 1.0 s; big {'sharePct': 6.45, 'medMs': 1.22, 'p99Ms': 3.19}, others {'medMs': 1.21, 'p99Ms': 3.05}
+    by kind {'book': {'medMs': 1.12, 'p99Ms': 2.59, 'n': 60035}, 'room': {'medMs': 1.29, 'p99Ms': 3.54, 'n': 48446}, 'week': {'medMs': 1.37, 'p99Ms': 3.59, 'n': 11922}}
+    week: big {'medMs': 1.46, 'p99Ms': 3.57, 'n': 794}, others {'medMs': 1.36, 'p99Ms': 3.6, 'n': 11128}
+    shard 1: 25.01 % of queries (2513.6/s), CPU 33.5 %, med 1.11 p99 2.53 max 11.73 ms, by kind {'book': 15041, 'room': 48446, 'week': 11922}
+    shard 2: 25.03 % of queries (2515.3/s), CPU 33.8 %, med 1.15 p99 2.61 max 8.87 ms, by kind {'book': 15092, 'room': 48446, 'week': 11922}
+    shard 3: 24.97 % of queries (2509.2/s), CPU 33.9 %, med 1.19 p99 2.69 max 9.33 ms, by kind {'book': 14909, 'room': 48446, 'week': 11922}
+    shard 4: 24.99 % of queries (2512.0/s), CPU 34.2 %, med 1.23 p99 2.71 max 24.29 ms, by kind {'book': 14993, 'room': 48446, 'week': 11922}
+    gather: 60368 requests, med 1.31 p99 3.57 ms; slowest shard counts [2577, 4851, 11494, 41446]; spread med 0.15 p99 2.29 ms; examples {'median': {'ms': 1.31, 'kind': 'room', 'shards': [{'shard': 1, 'ms': 1.27}, {'shard': 2, 'ms': 1.24}, {'shard': 3, 'ms': 1.29}, {'shard': 4, 'ms': 1.31}]}, 'p99': {'ms': 3.57, 'kind': 'room', 'shards': [{'shard': 1, 'ms': 1.97}, {'shard': 2, 'ms': 2.91}, {'shard': 3, 'ms': 3.57}, {'shard': 4, 'ms': 2.86}]}}
+    round 1: p99 3.2 med 1.22 ms, hot shard 2 CPU 34.0 % p99 2.64 ms; CPU [33.9, 34.0, 34.0, 34.3]
+    round 2: p99 3.67 med 1.24 ms, hot shard 2 CPU 35.3 % p99 3.01 ms; CPU [35.2, 35.3, 35.3, 35.6]
+    round 3: p99 3.06 med 1.21 ms, hot shard 2 CPU 33.8 % p99 2.61 ms; CPU [33.5, 33.8, 33.9, 34.2]
+    computed: {'queriesPerRequest': {'hash': 1.0, 'booking': 2.5}, 'cpuTimes': 1.78, 'overlapsSaved': 572}
+
+double hash: pairs 300, same shard 300, different 0, rejected 300, double booked 0; every [{'seed': 1, 'pairs': 100, 'sameShard': 100, 'differentShards': 0, 'rejected': 100, 'doubleBooked': 0}, {'seed': 2, 'pairs': 100, 'sameShard': 100, 'differentShards': 0, 'rejected': 100, 'doubleBooked': 0}, {'seed': 3, 'pairs': 100, 'sameShard': 100, 'differentShards': 0, 'rejected': 100, 'doubleBooked': 0}]; example {'customer': 3, 'room': 164, 'day': '2026-12-01', 'bookings': [{'id': 5001000001, 'shard': 4, 'result': 'booked'}, {'id': 5001000002, 'shard': 4, 'result': 'rejected'}]}
+double booking: pairs 300, same shard 73, different 227, rejected 73, double booked 227; every [{'seed': 1, 'pairs': 100, 'sameShard': 26, 'differentShards': 74, 'rejected': 26, 'doubleBooked': 74}, {'seed': 2, 'pairs': 100, 'sameShard': 28, 'differentShards': 72, 'rejected': 28, 'doubleBooked': 72}, {'seed': 3, 'pairs': 100, 'sameShard': 19, 'differentShards': 81, 'rejected': 19, 'doubleBooked': 81}]; example {'customer': 3, 'room': 164, 'day': '2026-12-01', 'bookings': [{'id': 5001000001, 'shard': 3, 'result': 'booked'}, {'id': 5001000002, 'shard': 4, 'result': 'booked'}]}
+reshard base: 798 of 1000 customers (79.8 %), 154620 of 200000 rows (77.31 %) move; misplaced 0; rows per new shard [35874, 36287, 47731, 50209, 29899]; flows [[13393, 8648, 13806, 7510, 9155], [10202, 7998, 9477, 21960, 6750], [6583, 8316, 11836, 8586, 7003], [5696, 11325, 12612, 12153, 6991]]
+reshard skew: 798 of 1000 customers (79.8 %), 170639 of 200000 rows (85.32 %) move; misplaced 0; rows per new shard [23039, 23272, 30867, 103607, 19215]; flows [[8726, 5466, 9047, 4846, 5885], [6598, 5198, 5885, 85730, 4423], [4142, 5349, 7780, 5374, 4512], [3573, 7259, 8155, 7657, 4395]]

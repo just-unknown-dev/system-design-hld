@@ -1,0 +1,12 @@
+{
+ "strategy": "range",
+ "traffic": "base",
+ "rows": [
+  54160,
+  54760,
+  55025,
+  36055
+ ],
+ "total": 200000,
+ "seconds": 1.99
+}

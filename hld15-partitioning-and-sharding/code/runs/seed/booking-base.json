@@ -1,0 +1,12 @@
+{
+ "strategy": "booking",
+ "traffic": "base",
+ "rows": [
+  49966,
+  49866,
+  49849,
+  50319
+ ],
+ "total": 200000,
+ "seconds": 2.45
+}

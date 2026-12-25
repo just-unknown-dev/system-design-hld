@@ -1,0 +1,12 @@
+{
+ "strategy": "split",
+ "traffic": "skew",
+ "rows": [
+  54306,
+  45863,
+  47301,
+  52530
+ ],
+ "total": 200000,
+ "seconds": 3.15
+}
