@@ -1,0 +1,22 @@
+{
+ "before": {
+  "service": "bookings",
+  "host": "bookings",
+  "workers": 8,
+  "busy": 0,
+  "waiting": 0,
+  "counts": {
+   "GET /rooms 200": 100
+  }
+ },
+ "after": {
+  "service": "bookings",
+  "host": "bookings",
+  "workers": 8,
+  "busy": 0,
+  "waiting": 0,
+  "counts": {
+   "GET /rooms 200": 150
+  }
+ }
+}

@@ -1,0 +1,24 @@
+ Container hld11-k6-run-5771fb936dd6 Creating 
+ Container hld11-k6-run-5771fb936dd6 Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=2.26ms min=328.32µs med=2.85ms p(95)=3.71ms p(99)=4.16ms max=5.01ms
+      { expected_response:true }...: avg=2.26ms min=328.32µs med=2.85ms p(95)=3.71ms p(99)=4.16ms max=5.01ms
+    http_req_failed................: 0.00%  0 out of 601
+    http_reqs......................: 601    29.868233/s
+
+    EXECUTION
+    iteration_duration.............: avg=3.33ms min=2.67ms   med=3.26ms p(95)=4.07ms p(99)=4.51ms max=5.3ms 
+    iterations.....................: 401    19.928721/s
+    vus............................: 0      min=0        max=0 
+    vus_max........................: 20     min=20       max=20
+
+    NETWORK
+    data_received..................: 214 kB 11 kB/s
+    data_sent......................: 100 kB 4.9 kB/s
+
+
+

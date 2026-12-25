@@ -1,0 +1,35 @@
+ Container hld11-k6-run-422e0ad17546 Creating 
+ Container hld11-k6-run-422e0ad17546 Created 
+time="2026-12-24T11:12:57Z" level=warning msg="Request Failed" error="Get \"http://gateway/api/payments/245\": request timeout"
+time="2026-12-24T11:13:02Z" level=warning msg="Request Failed" error="Get \"http://gateway/api/payments/192\": request timeout"
+time="2026-12-24T11:13:02Z" level=warning msg="Request Failed" error="Get \"http://gateway/api/payments/975\": request timeout"
+time="2026-12-24T11:13:07Z" level=warning msg="Request Failed" error="Get \"http://gateway/api/payments/316\": request timeout"
+time="2026-12-24T11:13:07Z" level=warning msg="Request Failed" error="Get \"http://gateway/api/payments/177\": request timeout"
+time="2026-12-24T11:13:12Z" level=warning msg="Request Failed" error="Get \"http://gateway/api/payments/362\": request timeout"
+time="2026-12-24T11:13:12Z" level=warning msg="Request Failed" error="Get \"http://gateway/api/payments/84\": request timeout"
+time="2026-12-24T11:13:17Z" level=warning msg="Request Failed" error="Get \"http://gateway/api/payments/361\": request timeout"
+time="2026-12-24T11:13:17Z" level=warning msg="Request Failed" error="Get \"http://gateway/api/payments/128\": request timeout"
+time="2026-12-24T11:13:22Z" level=warning msg="Request Failed" error="Get \"http://gateway/api/payments/495\": request timeout"
+time="2026-12-24T11:13:22Z" level=warning msg="Request Failed" error="Get \"http://gateway/api/payments/53\": request timeout"
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=87.7ms  min=324.68µs med=1.91ms p(95)=505.11ms p(99)=2.27s max=3s   
+      { expected_response:true }...: avg=74.08ms min=324.68µs med=1.91ms p(95)=504.71ms p(99)=1.89s max=2.78s
+    http_req_failed................: 0.46%  11 out of 2363
+    http_reqs......................: 2363   39.313715/s
+
+    EXECUTION
+    iteration_duration.............: avg=95.99ms min=1.22ms   med=2.14ms p(95)=508.71ms p(99)=2.5s  max=3s   
+    iterations.....................: 2163   35.986274/s
+    vus............................: 0      min=0          max=12 
+    vus_max........................: 184    min=184        max=184
+
+    NETWORK
+    data_received..................: 1.8 MB 30 kB/s
+    data_sent......................: 458 kB 7.6 kB/s
+
+
+

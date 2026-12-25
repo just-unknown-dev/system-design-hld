@@ -1,0 +1,24 @@
+ Container hld11-k6-run-add06582a69f Creating 
+ Container hld11-k6-run-add06582a69f Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=7.8ms  min=403.14µs med=2.07ms p(95)=4.19ms p(99)=11.74ms max=1s     
+      { expected_response:true }...: avg=2.34ms min=403.14µs med=2.07ms p(95)=4.14ms p(99)=5.38ms  max=35.32ms
+    http_req_failed................: 1.52%  25 out of 1643
+    http_reqs......................: 1643   40.941109/s
+
+    EXECUTION
+    iteration_duration.............: avg=9.1ms  min=1.09ms   med=2.39ms p(95)=4.57ms p(99)=21.8ms  max=1s     
+    iterations.....................: 1443   35.957408/s
+    vus............................: 0      min=0          max=6  
+    vus_max........................: 184    min=184        max=184
+
+    NETWORK
+    data_received..................: 1.2 MB 30 kB/s
+    data_sent......................: 324 kB 8.1 kB/s
+
+
+

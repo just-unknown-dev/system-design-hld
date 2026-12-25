@@ -1,0 +1,24 @@
+ Container hld11-k6-run-ea018a4fc805 Creating 
+ Container hld11-k6-run-ea018a4fc805 Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=2.18ms min=265.94µs med=2.84ms p(95)=3.54ms p(99)=4.03ms max=5.12ms
+      { expected_response:true }...: avg=2.18ms min=265.94µs med=2.84ms p(95)=3.54ms p(99)=4.03ms max=5.12ms
+    http_req_failed................: 0.00%  0 out of 601
+    http_reqs......................: 601    29.910939/s
+
+    EXECUTION
+    iteration_duration.............: avg=3.27ms min=2.47ms   med=3.22ms p(95)=3.89ms p(99)=4.45ms max=5.41ms
+    iterations.....................: 401    19.957215/s
+    vus............................: 0      min=0        max=0 
+    vus_max........................: 20     min=20       max=20
+
+    NETWORK
+    data_received..................: 214 kB 11 kB/s
+    data_sent......................: 100 kB 5.0 kB/s
+
+
+

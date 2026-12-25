@@ -1,0 +1,904 @@
+{
+ "leaseTtl": 10,
+ "lifecycle": [
+  {
+   "t": 1798097606.5218153,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "listening",
+   "workers": 8
+  },
+  {
+   "t": 1798097606.5938833,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "listening",
+   "workers": 8
+  },
+  {
+   "t": 1798097606.7296736,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "listening",
+   "workers": 8
+  },
+  {
+   "t": 1798097607.0227287,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097607.0945938,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097607.2300344,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097607.523068,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097607.5953095,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097607.730398,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097608.0234566,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097608.0957148,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097608.2307642,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097608.5237188,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097608.596023,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097608.7309537,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097609.024272,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097609.096547,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097609.232056,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097609.5245273,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097609.5968785,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097609.7322543,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097610.0249372,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097610.0971782,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097610.2325592,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097610.525131,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097610.5972981,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097610.7328253,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097611.0253675,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097611.0979228,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097611.233025,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097611.5256295,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097611.5980957,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097611.7332344,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097612.0259547,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097612.0984418,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097612.2336063,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097612.5261905,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097612.5986674,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097612.7338445,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097613.0263944,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097613.0990324,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097613.2340486,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097613.5267367,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097613.599293,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097613.7344325,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097614.0269299,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097614.0995107,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097614.2353404,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097614.2863953,
+   "host": "payments-2",
+   "pid": 7,
+   "event": "crash"
+  },
+  {
+   "t": 1798097614.5272572,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097614.735746,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097615.0275273,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097615.235917,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097615.5277731,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097615.7361197,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097616.0280092,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097616.2363422,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097616.52831,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097616.7367437,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097617.028866,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097617.2369647,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097617.529337,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097617.7372913,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097618.0298336,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097618.2375054,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097618.5300524,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097618.7377913,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097619.0302675,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097619.2380016,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097619.5305521,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097619.738273,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097620.0307848,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097620.238574,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097620.531044,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097620.7387652,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097621.0312822,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097621.2389684,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097621.531712,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097621.7391891,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097622.032111,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097622.2396076,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097622.532408,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097622.7398226,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097623.0327363,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097623.2400696,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097623.5332057,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097623.7402985,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097624.0336132,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097624.2405238,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097624.53397,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097624.7409763,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097625.0341878,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097625.2411919,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097625.5345201,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097625.7414138,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097626.0347261,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097626.241665,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097626.5352178,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097626.7419407,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097627.0357218,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097627.2421618,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097627.5359118,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097627.7423997,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097628.0361164,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097628.2426965,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097628.536344,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097628.7429495,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097629.036571,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097629.243263,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097629.5369885,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097629.7435544,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097630.0372553,
+   "host": "payments-3",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798097630.2437975,
+   "host": "payments-1",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  }
+ ]
+}

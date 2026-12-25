@@ -1,0 +1,24 @@
+ Container hld11-k6-run-3fdc8339cc85 Creating 
+ Container hld11-k6-run-3fdc8339cc85 Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=7.86ms min=305.9µs  med=2.14ms p(95)=4.41ms p(99)=6.24ms max=1s     
+      { expected_response:true }...: avg=2.4ms  min=305.9µs  med=2.14ms p(95)=4.37ms p(99)=5.35ms max=21.85ms
+    http_req_failed................: 1.58%  26 out of 1643
+    http_reqs......................: 1643   40.959036/s
+
+    EXECUTION
+    iteration_duration.............: avg=9.14ms min=923.01µs med=2.46ms p(95)=4.75ms p(99)=14ms   max=1s     
+    iterations.....................: 1443   35.973152/s
+    vus............................: 0      min=0          max=6  
+    vus_max........................: 184    min=184        max=184
+
+    NETWORK
+    data_received..................: 1.2 MB 31 kB/s
+    data_sent......................: 324 kB 8.1 kB/s
+
+
+

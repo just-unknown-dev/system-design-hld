@@ -1,0 +1,225 @@
+# HLD11: the booking app as one process (a monolith) and as three services behind an API gateway, side by side.
+#   docker compose up -d --wait            Postgres, the auth service, the monolith, the three services, two gateways
+#   curl -s localhost:4710/api/login -d '{"user": "ana"}'       a token (gateway in front of the services)
+#   curl -s localhost:4710/api/rooms -H "Authorization: Bearer <token>"
+#   localhost:4711 is the same gateway in front of the monolith.
+#   docker compose --profile discovery up -d --wait etcd payments-1 payments-2 payments-3   service discovery (etcd)
+#   docker compose run --rm k6 run traffic.js               load (load/*.js); drivers: docker compose run --rm driver ...
+# Settings (environment variables): WORKERS (worker threads per service, 8), PAYMENTS_TIMEOUT (how long bookings waits
+# for payments: unset = forever), FALLBACK=pending, LEASE_TTL (the discovery copies' lease, seconds).
+# Images: the official ones pinned by digest; HLD01's booking-service image (hld01-app: Python 3.14 + psycopg) is
+# built from HLD01's folder (docker compose build base01). Keep the episode folders side by side.
+name: hld11
+
+x-python: &python
+  image: hld01-app
+  volumes:
+    - ./app:/app/hld11:ro
+    - lifecycle:/lifecycle            # when each process started and stopped (the experiments read it)
+  working_dir: /app/hld11
+  command: ["sh", "run.sh", "service.py"]
+  cpus: 1
+  mem_limit: 256m
+  healthcheck:
+    test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=2)"]
+    interval: 1s
+    retries: 60
+
+x-env: &env
+  PYTHONPATH: /app/hld11
+  PYTHONDONTWRITEBYTECODE: "1"
+  PYTHONUNBUFFERED: "1"
+  LIFECYCLE_LOG: /lifecycle/events.log
+  SAMPLE_S: "0.5"                     # log workers busy / requests waiting twice a second
+  WORKERS: ${WORKERS:-8}
+
+services:
+  base01:
+    # HLD01's booking service image (Python 3.14.10, psycopg 3.3.8), which our services run on: docker compose build base01
+    build: ../../hld01-what-is-high-level-design/code/app
+    image: hld01-app
+    profiles: ["build"]
+
+  db:
+    # PostgreSQL 16.8: one database, three schemas, one role per owner (db/init.sql)
+    image: postgres:16.8-alpine@sha256:3b057e1c2c6dfee60a30950096f3fab33be141dbb0fdd7af3d477083de94166c
+    cpus: 1
+    mem_limit: 512m
+    environment:
+      POSTGRES_PASSWORD: hld11-local-only
+      POSTGRES_DB: booking
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    tmpfs:
+      - /var/lib/postgresql/data   # a fresh, empty database every time it starts
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "booking"]
+      interval: 1s
+      retries: 30
+
+  auth:
+    # The gateway's auth check (app/auth.py)
+    <<: *python
+    hostname: auth
+    command: ["sh", "run.sh", "auth.py"]
+    environment:
+      <<: *env
+      AUTH_SECRET: hld11-local-only-secret
+
+  monolith:
+    # The whole app as one process (app/monolith.py): bookings, payments and notifications as modules
+    <<: *python
+    hostname: monolith
+    command: ["sh", "run.sh", "monolith.py"]
+    environment:
+      <<: *env
+      DATABASE_URL: postgresql://monolith:hld11-local-only@db/booking
+    depends_on:
+      db:
+        condition: service_healthy
+
+  bookings:
+    # The same code as three services (app/service.py)
+    <<: *python
+    hostname: bookings
+    environment:
+      <<: *env
+      SERVICE: bookings
+      DATABASE_URL: postgresql://bookings_svc:hld11-local-only@db/booking
+      PAYMENTS_URL: http://payments:8000
+      NOTIFICATIONS_URL: http://notifications:8000
+      PAYMENTS_TIMEOUT: ${PAYMENTS_TIMEOUT:-}
+      FALLBACK: ${FALLBACK:-}
+    depends_on:
+      db:
+        condition: service_healthy
+
+  payments:
+    <<: *python
+    hostname: payments
+    environment:
+      <<: *env
+      SERVICE: payments
+      DATABASE_URL: postgresql://payments_svc:hld11-local-only@db/booking
+    depends_on:
+      db:
+        condition: service_healthy
+
+  notifications:
+    <<: *python
+    hostname: notifications
+    environment:
+      <<: *env
+      SERVICE: notifications
+      DATABASE_URL: postgresql://notifications_svc:hld11-local-only@db/booking
+    depends_on:
+      db:
+        condition: service_healthy
+
+  gateway:
+    # nginx 1.31.8 as the API gateway in front of the three services (gateway/nginx.conf + routes-services.conf)
+    image: nginx:alpine@sha256:785835ea65db4bba6f021acc0f3be91b0fef76a53fe41f8588c6698d2aed0606
+    hostname: gateway
+    cpus: 1
+    mem_limit: 128m
+    volumes:
+      - ./gateway/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./gateway/routes-services.conf:/etc/nginx/routes.conf:ro
+    ports:
+      - "4710:80"     # try it: curl -s localhost:4710/api/login -d '{"user": "ana"}'
+    depends_on:       # started last: nginx looks the services' names up as it starts
+      auth:
+        condition: service_healthy
+      bookings:
+        condition: service_healthy
+      payments:
+        condition: service_healthy
+      notifications:
+        condition: service_healthy
+
+  gateway-mono:
+    # the same gateway in front of the monolith (gateway/nginx.conf + routes-monolith.conf)
+    image: nginx:alpine@sha256:785835ea65db4bba6f021acc0f3be91b0fef76a53fe41f8588c6698d2aed0606
+    hostname: gateway-mono
+    cpus: 1
+    mem_limit: 128m
+    volumes:
+      - ./gateway/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./gateway/routes-monolith.conf:/etc/nginx/routes.conf:ro
+    ports:
+      - "4711:80"
+    depends_on:
+      auth:
+        condition: service_healthy
+      monolith:
+        condition: service_healthy
+
+  etcd:
+    # etcd 3.7.5, one node: the service registry (leases). Its JSON API is at http://etcd:2379/v3/...
+    image: quay.io/coreos/etcd:v3.7.5@sha256:9d4c55d4ff7ba40f5571860249f505982eedbc35e8e652bc3e986d6e2cb09275
+    profiles: ["discovery"]
+    hostname: etcd
+    cpus: 1
+    mem_limit: 256m
+    command: ["/usr/local/bin/etcd", "--name", "etcd", "--data-dir", "/var/lib/etcd/data",
+              "--listen-client-urls", "http://0.0.0.0:2379", "--advertise-client-urls", "http://etcd:2379",
+              "--listen-peer-urls", "http://0.0.0.0:2380", "--initial-advertise-peer-urls", "http://etcd:2380",
+              "--initial-cluster", "etcd=http://etcd:2380"]
+    tmpfs:
+      - /var/lib/etcd
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/etcdctl", "endpoint", "health"]
+      interval: 1s
+      retries: 30
+
+  payments-1: &copy
+    # three copies of payments that register themselves in etcd with a lease of LEASE_TTL seconds
+    <<: *python
+    profiles: ["discovery"]
+    hostname: payments-1
+    environment:
+      <<: *env
+      SERVICE: payments
+      DATABASE_URL: postgresql://payments_svc:hld11-local-only@db/booking
+      REGISTRY: http://etcd:2379
+      LEASE_TTL: ${LEASE_TTL:-10}
+    depends_on:
+      etcd:
+        condition: service_healthy
+  payments-2:
+    <<: *copy
+    hostname: payments-2
+  payments-3:
+    <<: *copy
+    hostname: payments-3
+
+  driver:
+    # Python 3.14 (HLD01's image) for the hop timer and the discovery caller (load/*.py), on the same network
+    image: hld01-app
+    profiles: ["load"]
+    cpus: 1
+    mem_limit: 256m
+    volumes:
+      - ./app:/app/hld11:ro
+      - ./load:/load:ro
+      - ./runs:/runs
+      - lifecycle:/lifecycle
+    working_dir: /load
+    environment:
+      PYTHONPATH: /load:/app/hld11
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+
+  k6:
+    # k6 2.3.0, the load generator (only runs when asked: docker compose run --rm k6 ...)
+    image: grafana/k6@sha256:3e4186aea62e11a45560bfc51e19eeafe82fc07ce069c78aff44b7ff893d9a5e
+    profiles: ["load"]
+    cpus: 2
+    mem_limit: 1g
+    volumes:
+      - ./load:/load:ro
+      - ./runs:/runs
+    working_dir: /load
+
+volumes:
+  lifecycle:

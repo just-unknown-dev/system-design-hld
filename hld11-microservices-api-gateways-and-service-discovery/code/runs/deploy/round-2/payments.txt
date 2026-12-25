@@ -1,0 +1,24 @@
+ Container hld11-k6-run-369cfae346a7 Creating 
+ Container hld11-k6-run-369cfae346a7 Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=3.45ms min=329.89µs med=2.06ms p(95)=4.83ms p(99)=5.84ms max=1.03s
+      { expected_response:true }...: avg=2.84ms min=329.89µs med=2.06ms p(95)=4.81ms p(99)=5.81ms max=1.03s
+    http_req_failed................: 0.18%  3 out of 1643
+    http_reqs......................: 1643   40.960619/s
+
+    EXECUTION
+    iteration_duration.............: avg=4.14ms min=1.52ms   med=2.33ms p(95)=5.15ms p(99)=6.58ms max=1.03s
+    iterations.....................: 1443   35.974543/s
+    vus............................: 0      min=0         max=2  
+    vus_max........................: 184    min=184       max=184
+
+    NETWORK
+    data_received..................: 1.2 MB 31 kB/s
+    data_sent......................: 316 kB 7.9 kB/s
+
+
+

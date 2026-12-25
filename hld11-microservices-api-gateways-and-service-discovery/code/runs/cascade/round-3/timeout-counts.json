@@ -1,0 +1,5445 @@
+{
+ "lifecycle": [
+  {
+   "t": 1798111056.7298756,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111056.7300136,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111056.8329542,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111056.883015,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111056.9712327,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111057.230189,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111057.2302375,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111057.3331554,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111057.383243,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111057.4715335,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111057.7304058,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111057.7304397,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111057.8335721,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111057.8835747,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111057.9717388,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111058.23073,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111058.2308745,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111058.3340826,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111058.3838372,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111058.47209,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111058.7309468,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111058.7310753,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111058.8344262,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111058.8840969,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111058.9726799,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111059.2315233,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111059.2315354,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111059.3348527,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111059.384349,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111059.4730546,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111059.7318826,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111059.7322016,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111059.8351247,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111059.8846312,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111059.973758,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111060.2321296,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111060.2323983,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111060.3355243,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111060.3852131,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111060.4742088,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111060.732565,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111060.732844,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111060.8359294,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111060.8855386,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111060.9744353,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111061.2328098,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111061.233047,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111061.3361301,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111061.3858016,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111061.474734,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111061.7331173,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111061.7333028,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111061.8364341,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111061.8860893,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111061.975035,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111062.2335742,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111062.2337167,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111062.3366356,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111062.3862755,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111062.4752371,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111062.7339706,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111062.7339988,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111062.8369095,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111062.8866177,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111062.9758399,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111063.2343788,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111063.234379,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111063.3371408,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111063.3873703,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111063.476083,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111063.734663,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111063.7346866,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111063.8374202,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111063.887691,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111063.976373,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111064.2348711,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111064.234913,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111064.3377216,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111064.3879259,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111064.4766796,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111064.7351685,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111064.7352505,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111064.8381374,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111064.8881874,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111064.9770124,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111065.2355032,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111065.2355332,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111065.3383384,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111065.388431,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111065.477456,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111065.7357018,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111065.7357013,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111065.838567,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111065.888739,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111065.9778001,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111066.2359672,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111066.2361732,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111066.3388839,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111066.3890831,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111066.4780283,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111066.7361958,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111066.7363908,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111066.839165,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111066.88928,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111066.9782603,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111067.236556,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111067.23671,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111067.339598,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111067.389614,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111067.4787755,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111067.7368128,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111067.736936,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111067.839919,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111067.8898814,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111067.9789844,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111068.2372305,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111068.2372308,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111068.3405309,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111068.3904188,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111068.4792297,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111068.7374394,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111068.737443,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111068.8408818,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111068.8906758,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111068.9794433,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111069.2377813,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111069.2378411,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111069.3414354,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111069.3909516,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111069.479725,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111069.7381155,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111069.7381756,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111069.8418808,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111069.8914313,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111069.9801707,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111070.2384412,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111070.2385204,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111070.3421793,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111070.391868,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111070.4805741,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111070.7387464,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111070.7388728,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111070.842393,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111070.8920758,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111070.981167,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111071.238992,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111071.2390392,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111071.3427653,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111071.3926198,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111071.4814465,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111071.7392454,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111071.7392457,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111071.8430314,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111071.8928597,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111071.9817612,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111072.2395873,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111072.2396586,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111072.3432107,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111072.3930838,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111072.4820375,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111072.7401185,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111072.7403603,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111072.8435078,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111072.8934493,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111072.9825737,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111073.2405276,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111073.2405953,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111073.3437004,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111073.390589,
+   "host": "payments",
+   "pid": 7,
+   "event": "slow",
+   "seconds": 5.0
+  },
+  {
+   "t": 1798111073.3936584,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111073.4827933,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111073.7410233,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111073.7410867,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111073.8439362,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0
+  },
+  {
+   "t": 1798111073.8940134,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111073.9830842,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111074.241312,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111074.241312,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111074.3443177,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 4,
+   "waiting": 0
+  },
+  {
+   "t": 1798111074.3942945,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111074.483308,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111074.7415342,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111074.7416673,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111074.8446827,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 6,
+   "waiting": 0
+  },
+  {
+   "t": 1798111074.8946218,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111074.983736,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111075.2417538,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111075.2419007,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111075.3450167,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 0
+  },
+  {
+   "t": 1798111075.3951466,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111075.4841359,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111075.7419336,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111075.7421155,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111075.8452535,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 4
+  },
+  {
+   "t": 1798111075.8955183,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111075.9847288,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111076.242207,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111076.2423148,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111076.3455784,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 8
+  },
+  {
+   "t": 1798111076.3957605,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111076.4852645,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111076.742417,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111076.7425432,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111076.8457978,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 12
+  },
+  {
+   "t": 1798111076.8959658,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111076.98582,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111077.2427511,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111077.2429225,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111077.3461776,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 16
+  },
+  {
+   "t": 1798111077.3963213,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111077.4860375,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111077.7431111,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111077.7431812,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111077.8463483,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 20
+  },
+  {
+   "t": 1798111077.8965192,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111077.9863093,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111078.2436483,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111078.2436478,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111078.3469071,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 24
+  },
+  {
+   "t": 1798111078.3968809,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111078.4866824,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111078.7439163,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111078.7440023,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111078.847215,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 2
+  },
+  {
+   "t": 1798111078.8970237,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111078.986869,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 3
+  },
+  {
+   "t": 1798111079.2441938,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111079.2442436,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111079.3474243,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 2
+  },
+  {
+   "t": 1798111079.3976429,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111079.4872122,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 3
+  },
+  {
+   "t": 1798111079.7443964,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111079.7444384,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111079.847808,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 2
+  },
+  {
+   "t": 1798111079.8978176,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111079.9875016,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 3
+  },
+  {
+   "t": 1798111080.2446895,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111080.2446976,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111080.3482983,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111080.3982136,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111080.487972,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 3
+  },
+  {
+   "t": 1798111080.744996,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111080.745113,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 1,
+   "waiting": 0
+  },
+  {
+   "t": 1798111080.8485625,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 5
+  },
+  {
+   "t": 1798111080.8987882,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111080.9885375,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111081.2451723,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111081.2453015,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111081.348785,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 9
+  },
+  {
+   "t": 1798111081.3991463,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111081.4890597,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111081.7453454,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111081.7456799,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 1
+  },
+  {
+   "t": 1798111081.8489807,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 13
+  },
+  {
+   "t": 1798111081.899331,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111081.989449,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111082.2455509,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111082.2460039,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 1,
+   "waiting": 0
+  },
+  {
+   "t": 1798111082.3492377,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 17
+  },
+  {
+   "t": 1798111082.3997746,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111082.4897695,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111082.7458148,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111082.7461896,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 1,
+   "waiting": 0
+  },
+  {
+   "t": 1798111082.8494585,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 21
+  },
+  {
+   "t": 1798111082.9000623,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111082.9900203,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111083.246038,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111083.2473197,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111083.3496664,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 25
+  },
+  {
+   "t": 1798111083.4003432,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111083.4902556,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111083.7462018,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111083.7475576,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111083.8498993,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111083.9005692,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111083.9909904,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111084.2463813,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111084.247719,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111084.3501105,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111084.400873,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111084.4912207,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111084.7466655,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111084.7480023,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111084.8503647,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111084.9012518,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111084.9915192,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111085.2468584,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111085.248208,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111085.3506665,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111085.4014382,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111085.491795,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111085.7472248,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111085.7487252,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111085.8510287,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 5
+  },
+  {
+   "t": 1798111085.9016027,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111085.9920175,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111086.24743,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111086.2489903,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111086.3513217,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 9
+  },
+  {
+   "t": 1798111086.4018211,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111086.4924033,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111086.7476363,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111086.7491558,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111086.851787,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 13
+  },
+  {
+   "t": 1798111086.9022245,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111086.992664,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111087.247885,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111087.2493296,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111087.3523936,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 17
+  },
+  {
+   "t": 1798111087.402441,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111087.4928985,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111087.748062,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111087.749474,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 1,
+   "waiting": 0
+  },
+  {
+   "t": 1798111087.8526402,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 21
+  },
+  {
+   "t": 1798111087.9026835,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111087.993133,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111088.2482605,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111088.2498562,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111088.3532557,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 25
+  },
+  {
+   "t": 1798111088.4031305,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111088.4933956,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111088.7484584,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111088.7500594,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111088.8534534,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111088.9032834,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111088.9937012,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111089.2489486,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111089.250727,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111089.353929,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111089.4035242,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111089.4940119,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111089.7491918,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111089.7509465,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111089.8541617,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111089.9037428,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111089.9941988,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111090.2493675,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111090.2512405,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111090.3544278,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111090.404002,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111090.494415,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111090.7495825,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111090.7515047,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111090.854754,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 5
+  },
+  {
+   "t": 1798111090.904283,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111090.9946394,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111091.2499692,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111091.2518525,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111091.3551493,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 9
+  },
+  {
+   "t": 1798111091.4046302,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111091.4948485,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111091.750224,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111091.7520573,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111091.8553514,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 13
+  },
+  {
+   "t": 1798111091.9049346,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111091.995165,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111092.2503939,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111092.2522275,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111092.35563,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 17
+  },
+  {
+   "t": 1798111092.4051552,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111092.4954224,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111092.7509446,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111092.7523663,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111092.8559408,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 21
+  },
+  {
+   "t": 1798111092.9054425,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111092.9958043,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111093.2511058,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111093.2525256,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111093.3561585,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 25
+  },
+  {
+   "t": 1798111093.4058292,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111093.4959865,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111093.751508,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111093.7527354,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111093.856452,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111093.906417,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111093.9962807,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111094.2518144,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111094.2529328,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111094.3566997,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111094.4066389,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111094.4967372,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111094.7520142,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111094.7532692,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111094.8573902,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111094.9068818,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111094.997027,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111095.2523441,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111095.253507,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111095.358068,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111095.40722,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111095.4972541,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 3
+  },
+  {
+   "t": 1798111095.7527552,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111095.7537067,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111095.8584123,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 5
+  },
+  {
+   "t": 1798111095.907501,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111095.9974093,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 3
+  },
+  {
+   "t": 1798111096.252978,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111096.2538588,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111096.3586557,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 9
+  },
+  {
+   "t": 1798111096.4078772,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111096.4976377,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 3
+  },
+  {
+   "t": 1798111096.7532504,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111096.7541506,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111096.8593438,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 13
+  },
+  {
+   "t": 1798111096.9081516,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111096.9979384,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 3
+  },
+  {
+   "t": 1798111097.25351,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111097.254339,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111097.3595598,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 17
+  },
+  {
+   "t": 1798111097.4084578,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111097.4981608,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111097.7537782,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111097.7545528,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111097.8599615,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 21
+  },
+  {
+   "t": 1798111097.9089055,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111097.9994376,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 1,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111098.2539976,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111098.2547333,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111098.3602805,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 25
+  },
+  {
+   "t": 1798111098.4092426,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111098.4996948,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 3
+  },
+  {
+   "t": 1798111098.754382,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111098.7549872,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111098.8604684,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111098.909663,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111098.99985,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 3
+  },
+  {
+   "t": 1798111099.2546022,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111099.2552137,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111099.3611348,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111099.409893,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111099.5000849,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 3
+  },
+  {
+   "t": 1798111099.7548506,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111099.755529,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111099.8614686,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111099.9101408,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111100.0002785,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 3
+  },
+  {
+   "t": 1798111100.2550542,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111100.255697,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111100.361755,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 1
+  },
+  {
+   "t": 1798111100.4104235,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111100.5010035,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 3,
+   "waiting": 0,
+   "onPayments": 3
+  },
+  {
+   "t": 1798111100.755622,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111100.7559178,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111100.8622828,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 5
+  },
+  {
+   "t": 1798111100.9108853,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111101.0012078,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111101.2557936,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111101.2560468,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111101.3624806,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 9
+  },
+  {
+   "t": 1798111101.411247,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111101.5014966,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111101.7560806,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111101.7562115,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111101.862682,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 13
+  },
+  {
+   "t": 1798111101.9115386,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111102.0016594,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111102.25631,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111102.2564237,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111102.3629727,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 17
+  },
+  {
+   "t": 1798111102.411757,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111102.501848,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111102.756789,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111102.7568994,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111102.8632262,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 21
+  },
+  {
+   "t": 1798111102.9119415,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111103.002313,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111103.2569711,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111103.257086,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111103.3635256,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 8,
+   "waiting": 25
+  },
+  {
+   "t": 1798111103.400876,
+   "host": "payments",
+   "pid": 7,
+   "event": "slow",
+   "seconds": 0.0
+  },
+  {
+   "t": 1798111103.4121346,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111103.5024817,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0,
+   "onPayments": 2
+  },
+  {
+   "t": 1798111103.7573123,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111103.7573326,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111103.8638651,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 6,
+   "waiting": 0
+  },
+  {
+   "t": 1798111103.9123957,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111104.0026631,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111104.2577224,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111104.2577705,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111104.3640487,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 4,
+   "waiting": 0
+  },
+  {
+   "t": 1798111104.4125996,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111104.5029407,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111104.7579682,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111104.7580392,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111104.8645644,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 2,
+   "waiting": 0
+  },
+  {
+   "t": 1798111104.9129648,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111105.0031939,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111105.2583566,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111105.2583783,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111105.3651154,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111105.4132254,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111105.5033891,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111105.7588737,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111105.758914,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111105.8654187,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111105.9134743,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111106.003575,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111106.2591975,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111106.2591972,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111106.365753,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111106.4138873,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111106.503773,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111106.7595296,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111106.7595553,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111106.8662395,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111106.9142983,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111107.0039818,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111107.2597103,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111107.2597682,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111107.3665032,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111107.4148023,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111107.5042036,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111107.7598784,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111107.7599826,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111107.8670685,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111107.9150186,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111108.0049894,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111108.2602422,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111108.2602777,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111108.367275,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111108.4152272,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111108.5053413,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111108.7604675,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111108.7604952,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111108.8675065,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111108.9155943,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111109.0056508,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111109.2607121,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111109.260722,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111109.3681128,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111109.4160457,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111109.5057902,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111109.761247,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111109.7613778,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111109.868373,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111109.9163065,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111110.006161,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111110.261502,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111110.2615716,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111110.3685892,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111110.4167137,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111110.5066302,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111110.761836,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111110.761841,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111110.8688207,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111110.9169376,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111111.0068448,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111111.2622888,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111111.2624404,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111111.3694205,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111111.41738,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111111.5076094,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111111.7625196,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111111.762686,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111111.869622,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111111.9176328,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111112.00779,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111112.2628498,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111112.2629128,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111112.3699455,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111112.4178805,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111112.508133,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111112.763104,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111112.7631326,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111112.8701413,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111112.9181025,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111113.008712,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111113.2632964,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111113.2633324,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111113.370427,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111113.418554,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111113.5090897,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111113.763911,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111113.7640247,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111113.8706274,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111113.9188545,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111114.009455,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111114.264069,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111114.2642033,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111114.370806,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111114.4196255,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111114.5100296,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111114.7643187,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111114.7644339,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111114.8711464,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111114.919971,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111115.0102131,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111115.2647083,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111115.2648685,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111115.371409,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111115.4202256,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111115.5104136,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111115.764923,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111115.7650473,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111115.8716722,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111115.9204838,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111116.010928,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111116.2655115,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111116.2655108,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111116.3718622,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111116.420805,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111116.5111372,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111116.7658517,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111116.7660286,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111116.872325,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111116.9211235,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111117.0116787,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111117.266093,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111117.2661633,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111117.3726656,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111117.4215086,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111117.5119596,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111117.7663555,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111117.7663903,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111117.8730075,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111117.921838,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111118.012864,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111118.266558,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111118.2665849,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111118.373218,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111118.4223092,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111118.5135996,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111118.7667284,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111118.7668362,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111118.8735285,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111118.9227734,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111119.0140684,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111119.267097,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111119.2672718,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111119.3737915,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111119.4230115,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111119.5146828,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111119.7675154,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111119.767547,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111119.873975,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111119.9232213,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111120.0153246,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111120.2677588,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111120.2678885,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111120.3742366,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111120.4235942,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111120.5156488,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111120.7682006,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111120.7683105,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111120.8745832,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111120.923823,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111121.0159216,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111121.2688248,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111121.2688243,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111121.3748252,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111121.4241362,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111121.51623,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  },
+  {
+   "t": 1798111121.7690985,
+   "host": "monolith",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111121.7690988,
+   "host": "notifications",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111121.875041,
+   "host": "payments",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111121.924374,
+   "host": "auth",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0
+  },
+  {
+   "t": 1798111122.0164638,
+   "host": "bookings",
+   "pid": 7,
+   "event": "sample",
+   "busy": 0,
+   "waiting": 0,
+   "onPayments": 0
+  }
+ ],
+ "settings": {
+  "PAYMENTS_TIMEOUT": "0.5",
+  "FALLBACK": "pending",
+  "LEASE_TTL": "10",
+  "WORKERS": "8"
+ },
+ "stats": {
+  "bookings": {
+   "service": "bookings",
+   "host": "bookings",
+   "workers": 8,
+   "busy": 0,
+   "waiting": 0,
+   "counts": {
+    "GET /rooms 200": 1206,
+    "POST /bookings 201": 122,
+    "POST /bookings 202": 119
+   }
+  },
+  "payments": {
+   "service": "payments",
+   "host": "payments",
+   "workers": 8,
+   "busy": 0,
+   "waiting": 0,
+   "counts": {
+    "GET /payments/quote 200": 1443,
+    "GET /payments/(?P<bid>\\d+) 200": 1445,
+    "POST /payments/charges 201": 1231,
+    "POST /admin/slow 200": 12
+   }
+  },
+  "notifications": {
+   "service": "notifications",
+   "host": "notifications",
+   "workers": 8,
+   "busy": 0,
+   "waiting": 0,
+   "counts": {
+    "GET /notifications 200": 2886,
+    "POST /notifications 201": 1443
+   }
+  }
+ },
+ "bookingsMade": [
+  {
+   "status": "confirmed",
+   "count": 122,
+   "charged": 122
+  },
+  {
+   "status": "payment_pending",
+   "count": 119,
+   "charged": 49
+  }
+ ]
+}

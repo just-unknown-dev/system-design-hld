@@ -1,0 +1,22 @@
+ Container hld11-k6-run-0b12651dfa7b Creating 
+ Container hld11-k6-run-0b12651dfa7b Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=1.16ms min=351.54µs med=1.05ms   max=17.74ms p(90)=1.85ms p(95)=2.14ms
+      { expected_response:true }...: avg=1.13ms min=351.54µs med=496.59µs max=17.74ms p(90)=2.1ms  p(95)=2.42ms
+    http_req_failed................: 50.00% 300 out of 600
+    http_reqs......................: 600    2216.411972/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.56ms min=687.64µs med=1.29ms   max=17.95ms p(90)=2.14ms p(95)=2.5ms 
+    iterations.....................: 400    1477.607981/s
+
+    NETWORK
+    data_received..................: 263 kB 972 kB/s
+    data_sent......................: 83 kB  305 kB/s
+
+
+

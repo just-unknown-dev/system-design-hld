@@ -1,0 +1,24 @@
+ Container hld11-k6-run-75531863ac96 Creating 
+ Container hld11-k6-run-75531863ac96 Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=2.79ms min=320.67µs med=3.69ms p(95)=4.53ms p(99)=5.06ms max=5.75ms
+      { expected_response:true }...: avg=2.79ms min=320.67µs med=3.69ms p(95)=4.53ms p(99)=5.06ms max=5.75ms
+    http_req_failed................: 0.00%  0 out of 601
+    http_reqs......................: 601    29.893092/s
+
+    EXECUTION
+    iteration_duration.............: avg=4.16ms min=3.39ms   med=4.08ms p(95)=4.96ms p(99)=5.47ms max=5.97ms
+    iterations.....................: 401    19.945307/s
+    vus............................: 0      min=0        max=0 
+    vus_max........................: 20     min=20       max=20
+
+    NETWORK
+    data_received..................: 214 kB 11 kB/s
+    data_sent......................: 100 kB 5.0 kB/s
+
+
+

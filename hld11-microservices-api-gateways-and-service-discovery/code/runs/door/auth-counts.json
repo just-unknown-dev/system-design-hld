@@ -1,0 +1,32 @@
+{
+ "before": {
+  "service": "bookings",
+  "host": "bookings",
+  "workers": 8,
+  "busy": 0,
+  "waiting": 0,
+  "counts": {}
+ },
+ "after": {
+  "service": "bookings",
+  "host": "bookings",
+  "workers": 8,
+  "busy": 0,
+  "waiting": 0,
+  "counts": {
+   "GET /rooms 200": 100
+  }
+ },
+ "auth": {
+  "service": "auth",
+  "host": "auth",
+  "workers": 8,
+  "busy": 0,
+  "waiting": 0,
+  "counts": {
+   "POST /login 200": 200,
+   "GET /check 401": 300,
+   "GET /check 200": 100
+  }
+ }
+}

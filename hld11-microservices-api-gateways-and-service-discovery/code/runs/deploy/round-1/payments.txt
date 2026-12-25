@@ -1,0 +1,24 @@
+ Container hld11-k6-run-44bfaead3e51 Creating 
+ Container hld11-k6-run-44bfaead3e51 Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=3.5ms  min=412.12µs med=2.02ms p(95)=4.96ms p(99)=6.25ms max=1.01s
+      { expected_response:true }...: avg=2.89ms min=412.12µs med=2.02ms p(95)=4.96ms p(99)=6.2ms  max=1.01s
+    http_req_failed................: 0.30%  5 out of 1644
+    http_reqs......................: 1644   40.954075/s
+
+    EXECUTION
+    iteration_duration.............: avg=4.16ms min=1.35ms   med=2.28ms p(95)=5.27ms p(99)=8.4ms  max=1.01s
+    iterations.....................: 1444   35.971828/s
+    vus............................: 0      min=0         max=2  
+    vus_max........................: 184    min=184       max=184
+
+    NETWORK
+    data_received..................: 1.2 MB 30 kB/s
+    data_sent......................: 316 kB 7.9 kB/s
+
+
+

@@ -1,0 +1,18 @@
+Docker engine 29.9.3
+Docker VM: 24 CPUs, 16619593728 bytes of memory
+Host CPU: 13th Gen Intel(R) Core(TM) i7-13700HX
+hld01-app image: sha256:19faacc2ac0dc562e13d2ce8ec2b52ffa2790c914e6c8805ab77c02fe44d626f
+Python 3.14.10
+postgres (PostgreSQL) 16.8
+nginx version: nginx/1.31.8
+k6 v2.3.0 (commit/e088784614, go1.27.1, linux/amd64)
+iniconfig==2.3.1
+packaging==26.3
+pluggy==1.7.0
+psycopg==3.3.8
+psycopg-binary==3.3.8
+Pygments==2.21.0
+pytest==9.2.0
+workers per service: 8
+rows: 20 rooms, 1000 bookings, 1000 payments, 1000 notifications
+etcd Version: 3.7.5; Git SHA: fa584c3; Go Version: go1.26.12; Go OS/Arch: linux/amd64

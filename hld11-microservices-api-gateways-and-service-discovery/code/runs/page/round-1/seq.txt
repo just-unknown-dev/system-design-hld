@@ -1,0 +1,24 @@
+ Container hld11-k6-run-80b73064018a Creating 
+ Container hld11-k6-run-80b73064018a Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=2.82ms min=305.45µs med=3.68ms p(95)=4.56ms p(99)=5.3ms  max=35.28ms
+      { expected_response:true }...: avg=2.82ms min=305.45µs med=3.68ms p(95)=4.56ms p(99)=5.3ms  max=35.28ms
+    http_req_failed................: 0.00%  0 out of 601
+    http_reqs......................: 601    29.890867/s
+
+    EXECUTION
+    iteration_duration.............: avg=4.21ms min=3.42ms   med=4.06ms p(95)=4.93ms p(99)=5.76ms max=35.68ms
+    iterations.....................: 401    19.943823/s
+    vus............................: 0      min=0        max=0 
+    vus_max........................: 20     min=20       max=20
+
+    NETWORK
+    data_received..................: 214 kB 11 kB/s
+    data_sent......................: 100 kB 4.9 kB/s
+
+
+

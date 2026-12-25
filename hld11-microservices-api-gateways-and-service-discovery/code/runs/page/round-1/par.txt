@@ -1,0 +1,24 @@
+ Container hld11-k6-run-8f9bf0477c2f Creating 
+ Container hld11-k6-run-8f9bf0477c2f Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=2.15ms min=311.65µs med=2.76ms p(95)=3.53ms p(99)=4.03ms max=8.56ms
+      { expected_response:true }...: avg=2.15ms min=311.65µs med=2.76ms p(95)=3.53ms p(99)=4.03ms max=8.56ms
+    http_req_failed................: 0.00%  0 out of 601
+    http_reqs......................: 601    29.886684/s
+
+    EXECUTION
+    iteration_duration.............: avg=3.2ms  min=2.62ms   med=3.08ms p(95)=3.86ms p(99)=4.55ms max=9.36ms
+    iterations.....................: 401    19.941032/s
+    vus............................: 0      min=0        max=0 
+    vus_max........................: 20     min=20       max=20
+
+    NETWORK
+    data_received..................: 214 kB 11 kB/s
+    data_sent......................: 100 kB 4.9 kB/s
+
+
+

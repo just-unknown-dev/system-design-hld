@@ -1,0 +1,24 @@
+ Container hld11-k6-run-af20bf0dc4a7 Creating 
+ Container hld11-k6-run-af20bf0dc4a7 Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=7.78ms min=306.12µs med=2.11ms p(95)=4.28ms p(99)=5.66ms  max=1s     
+      { expected_response:true }...: avg=2.32ms min=306.12µs med=2.11ms p(95)=4.24ms p(99)=5.21ms  max=12.82ms
+    http_req_failed................: 1.46%  24 out of 1643
+    http_reqs......................: 1643   40.963734/s
+
+    EXECUTION
+    iteration_duration.............: avg=9.1ms  min=1.09ms   med=2.43ms p(95)=4.72ms p(99)=12.49ms max=1s     
+    iterations.....................: 1443   35.977278/s
+    vus............................: 0      min=0          max=5  
+    vus_max........................: 184    min=184        max=184
+
+    NETWORK
+    data_received..................: 1.2 MB 31 kB/s
+    data_sent......................: 324 kB 8.1 kB/s
+
+
+

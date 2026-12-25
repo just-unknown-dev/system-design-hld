@@ -1,0 +1,16 @@
+# 1642 requests; kept: every answer that wasn't 2xx, and every change of a service's address
+1798097102.794 0.001 200 POST /api/login "172.20.0.2:8000" "200" "0.001"
+1798097102.897 0.002 200 GET /api/notifications?user=user-199 "172.20.0.4:8000" "200" "0.001"
+1798097102.897 0.002 200 GET /api/payments/61 "172.20.0.6:8000" "200" "0.001"
+1798097102.897 0.002 200 GET /api/rooms "172.20.0.7:8000" "200" "0.001"
+1798097102.900 0.005 201 POST /api/bookings "172.20.0.7:8000" "201" "0.005"
+1798097115.647 0.001 502 GET /api/payments/348 "172.20.0.6:8000" "502" "0.000"
+1798097115.652 0.006 503 POST /api/bookings "172.20.0.7:8000" "503" "0.005"
+1798097116.146 0.001 502 GET /api/payments/156 "172.20.0.6:8000" "502" "0.000"
+1798097116.149 0.004 503 POST /api/bookings "172.20.0.7:8000" "503" "0.002"
+1798097116.896 1.000 504 GET /api/payments/558 "172.20.0.6:8000" "504" "1.000"
+1798097118.896 3.000 499 POST /api/bookings "172.20.0.7:8000" "-" "3.000"
+# error log
+2026/12/24 07:25:15 [error] 30#30: *3682 connect() failed (111: Connection refused) while connecting to upstream, client: 172.20.0.10, server: , request: "GET /api/payments/348 HTTP/1.1", upstream: "http://172.20.0.6:8000/payments/348", host: "gateway"
+2026/12/24 07:25:16 [error] 30#30: *3293 connect() failed (111: Connection refused) while connecting to upstream, client: 172.20.0.10, server: , request: "GET /api/payments/156 HTTP/1.1", upstream: "http://172.20.0.6:8000/payments/156", host: "gateway"
+2026/12/24 07:25:16 [error] 30#30: *3277 upstream timed out (110: Operation timed out) while connecting to upstream, client: 172.20.0.10, server: , request: "GET /api/payments/558 HTTP/1.1", upstream: "http://172.20.0.6:8000/payments/558", host: "gateway"

@@ -1,0 +1,24 @@
+ Container hld11-k6-run-d4b43202cb93 Creating 
+ Container hld11-k6-run-d4b43202cb93 Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=625.74µs min=168.34µs med=338.14µs max=2.64ms p(90)=1.97ms p(95)=2.19ms
+      { expected_response:true }...: avg=2.05ms   min=937.68µs med=2.04ms   max=2.64ms p(90)=2.45ms p(95)=2.55ms
+    http_req_failed................: 82.83% 251 out of 303
+    http_reqs......................: 303    100.839604/s
+
+    EXECUTION
+    iteration_duration.............: avg=851.21µs min=257.43µs med=518.02µs max=3.16ms p(90)=2.18ms p(95)=2.74ms
+    iterations.....................: 301    100.173996/s
+    vus............................: 0      min=0          max=0 
+    vus_max........................: 50     min=50         max=50
+
+    NETWORK
+    data_received..................: 141 kB 47 kB/s
+    data_sent......................: 45 kB  15 kB/s
+
+
+

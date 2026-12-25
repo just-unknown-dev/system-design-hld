@@ -1,0 +1,23 @@
+[
+ {
+  "role": "payments_svc",
+  "sql": "SELECT count(*) FROM bookings.bookings",
+  "stdout": "",
+  "stderr": "ERROR:  permission denied for schema bookings\nLINE 1: SELECT count(*) FROM bookings.bookings\n                             ^\n",
+  "exit": 1
+ },
+ {
+  "role": "payments_svc",
+  "sql": "SELECT count(*) FROM payments.payments",
+  "stdout": " count \n-------\n  1000\n(1 row)\n\n",
+  "stderr": "",
+  "exit": 0
+ },
+ {
+  "role": "monolith",
+  "sql": "SELECT count(*) FROM bookings.bookings",
+  "stdout": " count \n-------\n  1000\n(1 row)\n\n",
+  "stderr": "",
+  "exit": 0
+ }
+]

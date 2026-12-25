@@ -1,0 +1,26 @@
+HLD11 · numbers the script uses (from code/runs/, made by make_hld11_data.py). Intel Core i7-13700HX, Docker 29.9.3, nginx 1.31.8, etcd 3.7.5, Python 3.14.10, Postgres 16.8, k6 v2.3.0; 8 workers and 1 CPU per service.
+
+Boundary: payments_svc -> ERROR:  permission denied for schema bookings; own table count 1000; monolith role count 1000
+Hops (2000 calls at 200/s, fastest round by p99):
+  inproc       median     6.74 us  p99    18.12 us  rounds (median) 7.74, 6.74, 7.05
+  direct       median    661.3 us  p99   983.85 us  rounds (median) 661.3, 661.82, 662.54
+  gateway      median   826.12 us  p99  1242.58 us  rounds (median) 826.12, 845.05, 885.06
+  gatewayAuth  median  1473.14 us  p99  1988.58 us  rounds (median) 1473.14, 1462.04, 1452.76
+  computed: {'directTimesInproc': 98, 'gatewayAuthTimesInproc': 219, 'addedByHopMs': 0.655, 'addedByGatewayMs': 0.165, 'addedByAuthMs': 0.647}
+Page (20/s, 20 s, fastest round by p99):
+  monolith  median 2.49 ms  p99 3.35 ms  failed 0  rounds 2.45/3.56, 2.49/3.35, 2.51/3.72
+  seq       median 3.9 ms  p99 5.14 ms  failed 0  rounds 3.86/5.48, 3.9/5.14, 3.93/5.57
+  par       median 3.03 ms  p99 4.26 ms  failed 0  rounds 2.89/4.3, 3.03/4.26, 3.06/4.3
+  computed: {'seqMinusMonolithMs': 1.41, 'parMinusMonolithMs': 0.54, 'seqMinusParMs': 0.87}
+Door: auth kinds {'forged': {'401': 100}, 'expired': {'401': 100}, 'none': {'401': 100}, 'valid': {'200': 100}}; bookings answered 100; auth service answered {'401': 300, '200': 100}
+      burst 100/s x 3 s: sent 301, accepted 50, rejected 251, other 0, bookings answered 50
+Deploy monolith (round 1 shown): down 653 ms, failed 25 ({'rooms': 13, 'book': 3, 'receipt': 3, 'notifications': 6}), failures over 1275 ms; never failed: []; rounds [25, 26, 24], total 75
+Deploy payments (round 1 shown): down 616 ms, failed 5 ({'rooms': 0, 'book': 2, 'receipt': 3, 'notifications': 0}), failures over 1001 ms; never failed: ['rooms', 'notifications']; rounds [5, 3, 6], total 14
+  computed: {'monolithTimesPaymentsFailed': 5.0}
+Cascade no-timeout (round 3 shown): failed {'rooms': 510, 'book': 110, 'receipt': 6, 'notifications': 0}; p99 {'rooms': 3000.99, 'book': 3000.96, 'receipt': 3000.82, 'notifications': 4.14}; max busy 8, max waiting 436, max on payments 8; confirmed 241 (charged 241), k6 saw 201 x 131 202 x 0, gave up but booked 110; pending 0 (charged 0)
+  rounds: {'rooms': 510, 'book': 110, 'receipt': 6, 'notifications': 0} waiting 436 pending 0/0 gaveUp 110; {'rooms': 511, 'book': 110, 'receipt': 6, 'notifications': 0} waiting 435 pending 0/0 gaveUp 110; {'rooms': 510, 'book': 110, 'receipt': 6, 'notifications': 0} waiting 436 pending 0/0 gaveUp 110
+Cascade timeout (round 1 shown): failed {'rooms': 0, 'book': 0, 'receipt': 11, 'notifications': 0}; p99 {'rooms': 3.66, 'book': 771.44, 'receipt': 3000.83, 'notifications': 3.2}; max busy 3, max waiting 0, max on payments 2; confirmed 121 (charged 121), k6 saw 201 x 121 202 x 119, gave up but booked 0; pending 119 (charged 48)
+  rounds: {'rooms': 0, 'book': 0, 'receipt': 11, 'notifications': 0} waiting 0 pending 119/48 gaveUp 0; {'rooms': 0, 'book': 0, 'receipt': 11, 'notifications': 0} waiting 0 pending 119/48 gaveUp 0; {'rooms': 0, 'book': 0, 'receipt': 10, 'notifications': 0} waiting 1 pending 119/49 gaveUp 0
+Discovery crash-ttl10 (round 3 shown): on the list 9330 ms after the kill, 187 of 1200 calls failed; rounds 9451 ms/189, 9230 ms/185, 9330 ms/187
+Discovery crash-ttl2 (round 2 shown): on the list 2066 ms after the kill, 41 of 1200 calls failed; rounds 1892 ms/38, 2066 ms/41, 2222 ms/45
+Discovery stop-ttl10 (round 2 shown): on the list 8 ms after the kill, 0 of 1200 calls failed; rounds 9 ms/0, 8 ms/0, 8 ms/0
