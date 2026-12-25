@@ -1,0 +1,2 @@
+"test","rps","avg_latency_ms","min_latency_ms","p50_latency_ms","p95_latency_ms","p99_latency_ms","max_latency_ms"
+"EVALSHA 67d1eb4c37489f2ba0cfe983f1cc98586da37283 1 rl:sliding_log:user-__rand_int__ 100 60000  m-__rand_int__","83542.19","0.544","0.120","0.527","0.791","1.087","3.175"

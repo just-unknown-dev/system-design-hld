@@ -1,0 +1,26 @@
+{
+ "app1": {
+  "copy": "app1",
+  "limiter": "none",
+  "fail": "open",
+  "requests": 95,
+  "source:none": 95,
+  "allowed": 95
+ },
+ "app2": {
+  "copy": "app2",
+  "limiter": "none",
+  "fail": "open",
+  "requests": 93,
+  "source:none": 93,
+  "allowed": 93
+ },
+ "app3": {
+  "copy": "app3",
+  "limiter": "none",
+  "fail": "open",
+  "requests": 95,
+  "source:none": 95,
+  "allowed": 95
+ }
+}

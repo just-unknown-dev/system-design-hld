@@ -1,0 +1,2 @@
+"test","rps","avg_latency_ms","min_latency_ms","p50_latency_ms","p95_latency_ms","p99_latency_ms","max_latency_ms"
+"EVALSHA 2800d942709e6587c0483b4b6c0696651a36a2e0 1 rl:leaky_bucket:user-__rand_int__ 100 60000  m-__rand_int__","78277.88","0.584","0.112","0.559","0.903","1.431","3.847"

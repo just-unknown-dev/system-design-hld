@@ -1,0 +1,11657 @@
+{
+"limit": 100,
+"windowMs": 60000,
+"baseMs": 600000,
+"algorithms": {
+"fixed_window": {
+"decisions": [
+{
+"seq": 0,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 1,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 2,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 3,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 4,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 95
+},
+{
+"seq": 5,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 94
+},
+{
+"seq": 6,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 93
+},
+{
+"seq": 7,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 92
+},
+{
+"seq": 8,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 91
+},
+{
+"seq": 9,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 90
+},
+{
+"seq": 10,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 89
+},
+{
+"seq": 11,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 88
+},
+{
+"seq": 12,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 87
+},
+{
+"seq": 13,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 86
+},
+{
+"seq": 14,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 85
+},
+{
+"seq": 15,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 84
+},
+{
+"seq": 16,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 83
+},
+{
+"seq": 17,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 82
+},
+{
+"seq": 18,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 81
+},
+{
+"seq": 19,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 80
+},
+{
+"seq": 20,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 79
+},
+{
+"seq": 21,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 22,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 23,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 76
+},
+{
+"seq": 24,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 75
+},
+{
+"seq": 25,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 74
+},
+{
+"seq": 26,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 73
+},
+{
+"seq": 27,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 28,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 71
+},
+{
+"seq": 29,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 70
+},
+{
+"seq": 30,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 69
+},
+{
+"seq": 31,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 68
+},
+{
+"seq": 32,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 67
+},
+{
+"seq": 33,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 66
+},
+{
+"seq": 34,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 65
+},
+{
+"seq": 35,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 64
+},
+{
+"seq": 36,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 63
+},
+{
+"seq": 37,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 62
+},
+{
+"seq": 38,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 61
+},
+{
+"seq": 39,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 40,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 59
+},
+{
+"seq": 41,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 58
+},
+{
+"seq": 42,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 57
+},
+{
+"seq": 43,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 56
+},
+{
+"seq": 44,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 45,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 54
+},
+{
+"seq": 46,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 53
+},
+{
+"seq": 47,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 52
+},
+{
+"seq": 48,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 51
+},
+{
+"seq": 49,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 50,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 49
+},
+{
+"seq": 51,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 48
+},
+{
+"seq": 52,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 47
+},
+{
+"seq": 53,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 46
+},
+{
+"seq": 54,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 55,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 44
+},
+{
+"seq": 56,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 43
+},
+{
+"seq": 57,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 42
+},
+{
+"seq": 58,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 59,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 60,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 61,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 62,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 63,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 36
+},
+{
+"seq": 64,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 35
+},
+{
+"seq": 65,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 34
+},
+{
+"seq": 66,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 33
+},
+{
+"seq": 67,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 68,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 69,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 70,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 71,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 95
+},
+{
+"seq": 72,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 94
+},
+{
+"seq": 73,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 93
+},
+{
+"seq": 74,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 92
+},
+{
+"seq": 75,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 91
+},
+{
+"seq": 76,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 90
+},
+{
+"seq": 77,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 89
+},
+{
+"seq": 78,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 88
+},
+{
+"seq": 79,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 87
+},
+{
+"seq": 80,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 86
+},
+{
+"seq": 81,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 85
+},
+{
+"seq": 82,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 84
+},
+{
+"seq": 83,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 83
+},
+{
+"seq": 84,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 82
+},
+{
+"seq": 85,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 81
+},
+{
+"seq": 86,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 80
+},
+{
+"seq": 87,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 79
+},
+{
+"seq": 88,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 89,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 90,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 76
+},
+{
+"seq": 91,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 75
+},
+{
+"seq": 92,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 74
+},
+{
+"seq": 93,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 73
+},
+{
+"seq": 94,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 95,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 71
+},
+{
+"seq": 96,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 70
+},
+{
+"seq": 97,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 69
+},
+{
+"seq": 98,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 68
+},
+{
+"seq": 99,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 67
+},
+{
+"seq": 100,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 66
+},
+{
+"seq": 101,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 65
+},
+{
+"seq": 102,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 64
+},
+{
+"seq": 103,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 63
+},
+{
+"seq": 104,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 62
+},
+{
+"seq": 105,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 61
+},
+{
+"seq": 106,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 107,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 59
+},
+{
+"seq": 108,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 58
+},
+{
+"seq": 109,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 57
+},
+{
+"seq": 110,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 56
+},
+{
+"seq": 111,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 112,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 54
+},
+{
+"seq": 113,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 53
+},
+{
+"seq": 114,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 52
+},
+{
+"seq": 115,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 51
+},
+{
+"seq": 116,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 117,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 49
+},
+{
+"seq": 118,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 48
+},
+{
+"seq": 119,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 47
+},
+{
+"seq": 120,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 46
+},
+{
+"seq": 121,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 122,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 44
+},
+{
+"seq": 123,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 43
+},
+{
+"seq": 124,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 42
+},
+{
+"seq": 125,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 126,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 127,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 128,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 129,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 130,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 36
+},
+{
+"seq": 131,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 35
+},
+{
+"seq": 132,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 34
+},
+{
+"seq": 133,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 33
+},
+{
+"seq": 134,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 32
+},
+{
+"seq": 135,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 31
+},
+{
+"seq": 136,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 137,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 138,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 28
+},
+{
+"seq": 139,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 27
+},
+{
+"seq": 140,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 26
+},
+{
+"seq": 141,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 25
+},
+{
+"seq": 142,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 143,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 23
+},
+{
+"seq": 144,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 22
+},
+{
+"seq": 145,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 21
+},
+{
+"seq": 146,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 20
+},
+{
+"seq": 147,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 19
+},
+{
+"seq": 148,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 18
+},
+{
+"seq": 149,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 17
+},
+{
+"seq": 150,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 16
+},
+{
+"seq": 151,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 15
+},
+{
+"seq": 152,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 14
+},
+{
+"seq": 153,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 13
+},
+{
+"seq": 154,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 155,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 156,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 10
+},
+{
+"seq": 157,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 158,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 159,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 7
+},
+{
+"seq": 160,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 6
+},
+{
+"seq": 161,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 5
+},
+{
+"seq": 162,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 4
+},
+{
+"seq": 163,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 3
+},
+{
+"seq": 164,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 165,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 166,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 167,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49159,
+"remaining": 0
+},
+{
+"seq": 168,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49149,
+"remaining": 0
+},
+{
+"seq": 169,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49138,
+"remaining": 0
+},
+{
+"seq": 170,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49129,
+"remaining": 0
+},
+{
+"seq": 171,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49118,
+"remaining": 0
+},
+{
+"seq": 172,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49109,
+"remaining": 0
+},
+{
+"seq": 173,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49099,
+"remaining": 0
+},
+{
+"seq": 174,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49088,
+"remaining": 0
+},
+{
+"seq": 175,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49078,
+"remaining": 0
+},
+{
+"seq": 176,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49069,
+"remaining": 0
+},
+{
+"seq": 177,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49058,
+"remaining": 0
+},
+{
+"seq": 178,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49049,
+"remaining": 0
+},
+{
+"seq": 179,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49038,
+"remaining": 0
+},
+{
+"seq": 180,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49029,
+"remaining": 0
+},
+{
+"seq": 181,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49019,
+"remaining": 0
+},
+{
+"seq": 182,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49008,
+"remaining": 0
+},
+{
+"seq": 183,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 49000,
+"remaining": 0
+},
+{
+"seq": 184,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48989,
+"remaining": 0
+},
+{
+"seq": 185,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48980,
+"remaining": 0
+},
+{
+"seq": 186,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48969,
+"remaining": 0
+},
+{
+"seq": 187,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48959,
+"remaining": 0
+},
+{
+"seq": 188,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48950,
+"remaining": 0
+},
+{
+"seq": 189,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48939,
+"remaining": 0
+},
+{
+"seq": 190,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48930,
+"remaining": 0
+},
+{
+"seq": 191,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48919,
+"remaining": 0
+},
+{
+"seq": 192,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48908,
+"remaining": 0
+},
+{
+"seq": 193,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48899,
+"remaining": 0
+},
+{
+"seq": 194,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48889,
+"remaining": 0
+},
+{
+"seq": 195,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48880,
+"remaining": 0
+},
+{
+"seq": 196,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48870,
+"remaining": 0
+},
+{
+"seq": 197,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48859,
+"remaining": 0
+},
+{
+"seq": 198,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48849,
+"remaining": 0
+},
+{
+"seq": 199,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48841,
+"remaining": 0
+},
+{
+"seq": 200,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48830,
+"remaining": 0
+},
+{
+"seq": 201,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48819,
+"remaining": 0
+},
+{
+"seq": 202,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48809,
+"remaining": 0
+},
+{
+"seq": 203,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48800,
+"remaining": 0
+},
+{
+"seq": 204,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48790,
+"remaining": 0
+},
+{
+"seq": 205,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48780,
+"remaining": 0
+},
+{
+"seq": 206,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48769,
+"remaining": 0
+},
+{
+"seq": 207,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48760,
+"remaining": 0
+},
+{
+"seq": 208,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48750,
+"remaining": 0
+},
+{
+"seq": 209,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48740,
+"remaining": 0
+},
+{
+"seq": 210,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48729,
+"remaining": 0
+},
+{
+"seq": 211,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48721,
+"remaining": 0
+},
+{
+"seq": 212,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48710,
+"remaining": 0
+},
+{
+"seq": 213,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48700,
+"remaining": 0
+},
+{
+"seq": 214,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48689,
+"remaining": 0
+},
+{
+"seq": 215,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48681,
+"remaining": 0
+},
+{
+"seq": 216,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48670,
+"remaining": 0
+},
+{
+"seq": 217,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48659,
+"remaining": 0
+},
+{
+"seq": 218,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48648,
+"remaining": 0
+},
+{
+"seq": 219,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48641,
+"remaining": 0
+},
+{
+"seq": 220,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48630,
+"remaining": 0
+},
+{
+"seq": 221,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48619,
+"remaining": 0
+},
+{
+"seq": 222,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48609,
+"remaining": 0
+},
+{
+"seq": 223,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48600,
+"remaining": 0
+},
+{
+"seq": 224,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48590,
+"remaining": 0
+},
+{
+"seq": 225,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48579,
+"remaining": 0
+},
+{
+"seq": 226,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48569,
+"remaining": 0
+},
+{
+"seq": 227,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48560,
+"remaining": 0
+},
+{
+"seq": 228,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48550,
+"remaining": 0
+},
+{
+"seq": 229,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48540,
+"remaining": 0
+},
+{
+"seq": 230,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48529,
+"remaining": 0
+},
+{
+"seq": 231,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48520,
+"remaining": 0
+},
+{
+"seq": 232,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 48509,
+"remaining": 0
+},
+{
+"seq": 233,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 46874,
+"remaining": 0
+},
+{
+"seq": 234,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 46690,
+"remaining": 0
+},
+{
+"seq": 235,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 44110,
+"remaining": 0
+},
+{
+"seq": 236,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 43657,
+"remaining": 0
+},
+{
+"seq": 237,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 43447,
+"remaining": 0
+},
+{
+"seq": 238,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 42067,
+"remaining": 0
+},
+{
+"seq": 239,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 39636,
+"remaining": 0
+},
+{
+"seq": 240,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 39629,
+"remaining": 0
+},
+{
+"seq": 241,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 39317,
+"remaining": 0
+},
+{
+"seq": 242,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 37844,
+"remaining": 0
+},
+{
+"seq": 243,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 37426,
+"remaining": 0
+},
+{
+"seq": 244,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 37149,
+"remaining": 0
+},
+{
+"seq": 245,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 37141,
+"remaining": 0
+},
+{
+"seq": 246,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 37100,
+"remaining": 0
+},
+{
+"seq": 247,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 36135,
+"remaining": 0
+},
+{
+"seq": 248,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 32010,
+"remaining": 0
+},
+{
+"seq": 249,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 25512,
+"remaining": 0
+},
+{
+"seq": 250,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 24811,
+"remaining": 0
+},
+{
+"seq": 251,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 24788,
+"remaining": 0
+},
+{
+"seq": 252,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 24399,
+"remaining": 0
+},
+{
+"seq": 253,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 22850,
+"remaining": 0
+},
+{
+"seq": 254,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 21066,
+"remaining": 0
+},
+{
+"seq": 255,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 20046,
+"remaining": 0
+},
+{
+"seq": 256,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 19785,
+"remaining": 0
+},
+{
+"seq": 257,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 19037,
+"remaining": 0
+},
+{
+"seq": 258,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 18387,
+"remaining": 0
+},
+{
+"seq": 259,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 17402,
+"remaining": 0
+},
+{
+"seq": 260,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 17097,
+"remaining": 0
+},
+{
+"seq": 261,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 14165,
+"remaining": 0
+},
+{
+"seq": 262,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 11917,
+"remaining": 0
+},
+{
+"seq": 263,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 11741,
+"remaining": 0
+},
+{
+"seq": 264,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 11397,
+"remaining": 0
+},
+{
+"seq": 265,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 9332,
+"remaining": 0
+},
+{
+"seq": 266,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 9006,
+"remaining": 0
+},
+{
+"seq": 267,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 6126,
+"remaining": 0
+},
+{
+"seq": 268,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 5401,
+"remaining": 0
+},
+{
+"seq": 269,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 4210,
+"remaining": 0
+},
+{
+"seq": 270,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2991,
+"remaining": 0
+},
+{
+"seq": 271,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2749,
+"remaining": 0
+},
+{
+"seq": 272,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2414,
+"remaining": 0
+},
+{
+"seq": 273,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2120,
+"remaining": 0
+},
+{
+"seq": 274,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 970,
+"remaining": 0
+},
+{
+"seq": 275,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 276,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 277,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 278,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 279,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 95
+},
+{
+"seq": 280,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 94
+},
+{
+"seq": 281,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 93
+},
+{
+"seq": 282,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 92
+},
+{
+"seq": 283,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 91
+},
+{
+"seq": 284,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 90
+},
+{
+"seq": 285,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 89
+},
+{
+"seq": 286,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 88
+},
+{
+"seq": 287,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 87
+},
+{
+"seq": 288,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 86
+},
+{
+"seq": 289,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 85
+},
+{
+"seq": 290,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 84
+},
+{
+"seq": 291,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 83
+},
+{
+"seq": 292,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 82
+},
+{
+"seq": 293,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 81
+},
+{
+"seq": 294,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 80
+},
+{
+"seq": 295,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 79
+},
+{
+"seq": 296,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 297,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 298,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 76
+},
+{
+"seq": 299,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 75
+},
+{
+"seq": 300,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 74
+},
+{
+"seq": 301,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 73
+},
+{
+"seq": 302,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 303,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 71
+},
+{
+"seq": 304,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 70
+},
+{
+"seq": 305,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 69
+},
+{
+"seq": 306,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 68
+},
+{
+"seq": 307,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 67
+},
+{
+"seq": 308,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 66
+},
+{
+"seq": 309,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 65
+},
+{
+"seq": 310,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 64
+},
+{
+"seq": 311,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 63
+},
+{
+"seq": 312,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 62
+},
+{
+"seq": 313,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 61
+},
+{
+"seq": 314,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 315,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 59
+},
+{
+"seq": 316,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 58
+},
+{
+"seq": 317,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 57
+},
+{
+"seq": 318,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 56
+},
+{
+"seq": 319,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 320,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 54
+},
+{
+"seq": 321,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 53
+},
+{
+"seq": 322,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 52
+},
+{
+"seq": 323,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 51
+},
+{
+"seq": 324,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 325,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 49
+},
+{
+"seq": 326,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 48
+},
+{
+"seq": 327,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 47
+},
+{
+"seq": 328,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 46
+},
+{
+"seq": 329,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 330,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 44
+},
+{
+"seq": 331,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 43
+}
+],
+"luaVsPythonDiffer": 0,
+"allowed": 224
+},
+"sliding_log": {
+"decisions": [
+{
+"seq": 0,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 1,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 2,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 3,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 4,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 95
+},
+{
+"seq": 5,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 94
+},
+{
+"seq": 6,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 93
+},
+{
+"seq": 7,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 92
+},
+{
+"seq": 8,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 91
+},
+{
+"seq": 9,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 90
+},
+{
+"seq": 10,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 89
+},
+{
+"seq": 11,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 88
+},
+{
+"seq": 12,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 87
+},
+{
+"seq": 13,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 86
+},
+{
+"seq": 14,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 85
+},
+{
+"seq": 15,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 84
+},
+{
+"seq": 16,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 83
+},
+{
+"seq": 17,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 82
+},
+{
+"seq": 18,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 81
+},
+{
+"seq": 19,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 80
+},
+{
+"seq": 20,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 79
+},
+{
+"seq": 21,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 22,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 23,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 76
+},
+{
+"seq": 24,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 75
+},
+{
+"seq": 25,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 74
+},
+{
+"seq": 26,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 73
+},
+{
+"seq": 27,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 28,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 71
+},
+{
+"seq": 29,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 70
+},
+{
+"seq": 30,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 69
+},
+{
+"seq": 31,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 68
+},
+{
+"seq": 32,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 67
+},
+{
+"seq": 33,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 66
+},
+{
+"seq": 34,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 65
+},
+{
+"seq": 35,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 64
+},
+{
+"seq": 36,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 63
+},
+{
+"seq": 37,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 62
+},
+{
+"seq": 38,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 61
+},
+{
+"seq": 39,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 40,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 59
+},
+{
+"seq": 41,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 58
+},
+{
+"seq": 42,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 57
+},
+{
+"seq": 43,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 56
+},
+{
+"seq": 44,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 45,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 54
+},
+{
+"seq": 46,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 53
+},
+{
+"seq": 47,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 52
+},
+{
+"seq": 48,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 51
+},
+{
+"seq": 49,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 50,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 49
+},
+{
+"seq": 51,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 48
+},
+{
+"seq": 52,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 47
+},
+{
+"seq": 53,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 46
+},
+{
+"seq": 54,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 55,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 44
+},
+{
+"seq": 56,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 43
+},
+{
+"seq": 57,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 42
+},
+{
+"seq": 58,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 59,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 60,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 61,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 62,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 63,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 36
+},
+{
+"seq": 64,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 35
+},
+{
+"seq": 65,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 34
+},
+{
+"seq": 66,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 33
+},
+{
+"seq": 67,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 32
+},
+{
+"seq": 68,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 31
+},
+{
+"seq": 69,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 31
+},
+{
+"seq": 70,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 71,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 72,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 73,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 74,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 75,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 31
+},
+{
+"seq": 76,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 77,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 78,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 28
+},
+{
+"seq": 79,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 28
+},
+{
+"seq": 80,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 27
+},
+{
+"seq": 81,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 82,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 83,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 84,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 28
+},
+{
+"seq": 85,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 27
+},
+{
+"seq": 86,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 26
+},
+{
+"seq": 87,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 25
+},
+{
+"seq": 88,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 89,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 23
+},
+{
+"seq": 90,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 22
+},
+{
+"seq": 91,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 21
+},
+{
+"seq": 92,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 20
+},
+{
+"seq": 93,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 19
+},
+{
+"seq": 94,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 18
+},
+{
+"seq": 95,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 17
+},
+{
+"seq": 96,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 16
+},
+{
+"seq": 97,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 15
+},
+{
+"seq": 98,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 14
+},
+{
+"seq": 99,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 14
+},
+{
+"seq": 100,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 13
+},
+{
+"seq": 101,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 102,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 103,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 10
+},
+{
+"seq": 104,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 105,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 106,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 7
+},
+{
+"seq": 107,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 6
+},
+{
+"seq": 108,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 5
+},
+{
+"seq": 109,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 4
+},
+{
+"seq": 110,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 3
+},
+{
+"seq": 111,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 112,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 113,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 114,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 26,
+"remaining": 0
+},
+{
+"seq": 115,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 17,
+"remaining": 0
+},
+{
+"seq": 116,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 6,
+"remaining": 0
+},
+{
+"seq": 117,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 118,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2350,
+"remaining": 0
+},
+{
+"seq": 119,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2341,
+"remaining": 0
+},
+{
+"seq": 120,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2332,
+"remaining": 0
+},
+{
+"seq": 121,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2320,
+"remaining": 0
+},
+{
+"seq": 122,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2311,
+"remaining": 0
+},
+{
+"seq": 123,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2300,
+"remaining": 0
+},
+{
+"seq": 124,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2292,
+"remaining": 0
+},
+{
+"seq": 125,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2281,
+"remaining": 0
+},
+{
+"seq": 126,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2271,
+"remaining": 0
+},
+{
+"seq": 127,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2260,
+"remaining": 0
+},
+{
+"seq": 128,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2252,
+"remaining": 0
+},
+{
+"seq": 129,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2240,
+"remaining": 0
+},
+{
+"seq": 130,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2231,
+"remaining": 0
+},
+{
+"seq": 131,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2220,
+"remaining": 0
+},
+{
+"seq": 132,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2211,
+"remaining": 0
+},
+{
+"seq": 133,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2200,
+"remaining": 0
+},
+{
+"seq": 134,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2191,
+"remaining": 0
+},
+{
+"seq": 135,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2182,
+"remaining": 0
+},
+{
+"seq": 136,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2171,
+"remaining": 0
+},
+{
+"seq": 137,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2161,
+"remaining": 0
+},
+{
+"seq": 138,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2150,
+"remaining": 0
+},
+{
+"seq": 139,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2141,
+"remaining": 0
+},
+{
+"seq": 140,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2130,
+"remaining": 0
+},
+{
+"seq": 141,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2105,
+"remaining": 0
+},
+{
+"seq": 142,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2105,
+"remaining": 0
+},
+{
+"seq": 143,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2102,
+"remaining": 0
+},
+{
+"seq": 144,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2091,
+"remaining": 0
+},
+{
+"seq": 145,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2080,
+"remaining": 0
+},
+{
+"seq": 146,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2071,
+"remaining": 0
+},
+{
+"seq": 147,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2060,
+"remaining": 0
+},
+{
+"seq": 148,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2051,
+"remaining": 0
+},
+{
+"seq": 149,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2040,
+"remaining": 0
+},
+{
+"seq": 150,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2031,
+"remaining": 0
+},
+{
+"seq": 151,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2020,
+"remaining": 0
+},
+{
+"seq": 152,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2011,
+"remaining": 0
+},
+{
+"seq": 153,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2000,
+"remaining": 0
+},
+{
+"seq": 154,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1992,
+"remaining": 0
+},
+{
+"seq": 155,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1980,
+"remaining": 0
+},
+{
+"seq": 156,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1971,
+"remaining": 0
+},
+{
+"seq": 157,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1960,
+"remaining": 0
+},
+{
+"seq": 158,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1951,
+"remaining": 0
+},
+{
+"seq": 159,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1940,
+"remaining": 0
+},
+{
+"seq": 160,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1931,
+"remaining": 0
+},
+{
+"seq": 161,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1919,
+"remaining": 0
+},
+{
+"seq": 162,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1911,
+"remaining": 0
+},
+{
+"seq": 163,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1901,
+"remaining": 0
+},
+{
+"seq": 164,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1890,
+"remaining": 0
+},
+{
+"seq": 165,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1881,
+"remaining": 0
+},
+{
+"seq": 166,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1870,
+"remaining": 0
+},
+{
+"seq": 167,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1861,
+"remaining": 0
+},
+{
+"seq": 168,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1851,
+"remaining": 0
+},
+{
+"seq": 169,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1840,
+"remaining": 0
+},
+{
+"seq": 170,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1831,
+"remaining": 0
+},
+{
+"seq": 171,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1820,
+"remaining": 0
+},
+{
+"seq": 172,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1811,
+"remaining": 0
+},
+{
+"seq": 173,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1801,
+"remaining": 0
+},
+{
+"seq": 174,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1790,
+"remaining": 0
+},
+{
+"seq": 175,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1780,
+"remaining": 0
+},
+{
+"seq": 176,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1771,
+"remaining": 0
+},
+{
+"seq": 177,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1760,
+"remaining": 0
+},
+{
+"seq": 178,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1751,
+"remaining": 0
+},
+{
+"seq": 179,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1740,
+"remaining": 0
+},
+{
+"seq": 180,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1731,
+"remaining": 0
+},
+{
+"seq": 181,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1721,
+"remaining": 0
+},
+{
+"seq": 182,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1710,
+"remaining": 0
+},
+{
+"seq": 183,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1702,
+"remaining": 0
+},
+{
+"seq": 184,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1691,
+"remaining": 0
+},
+{
+"seq": 185,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1682,
+"remaining": 0
+},
+{
+"seq": 186,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1671,
+"remaining": 0
+},
+{
+"seq": 187,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1661,
+"remaining": 0
+},
+{
+"seq": 188,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1652,
+"remaining": 0
+},
+{
+"seq": 189,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1641,
+"remaining": 0
+},
+{
+"seq": 190,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1632,
+"remaining": 0
+},
+{
+"seq": 191,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1621,
+"remaining": 0
+},
+{
+"seq": 192,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1610,
+"remaining": 0
+},
+{
+"seq": 193,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1601,
+"remaining": 0
+},
+{
+"seq": 194,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1591,
+"remaining": 0
+},
+{
+"seq": 195,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1582,
+"remaining": 0
+},
+{
+"seq": 196,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1572,
+"remaining": 0
+},
+{
+"seq": 197,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1561,
+"remaining": 0
+},
+{
+"seq": 198,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1551,
+"remaining": 0
+},
+{
+"seq": 199,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1543,
+"remaining": 0
+},
+{
+"seq": 200,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1532,
+"remaining": 0
+},
+{
+"seq": 201,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1521,
+"remaining": 0
+},
+{
+"seq": 202,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1511,
+"remaining": 0
+},
+{
+"seq": 203,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1502,
+"remaining": 0
+},
+{
+"seq": 204,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1492,
+"remaining": 0
+},
+{
+"seq": 205,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1482,
+"remaining": 0
+},
+{
+"seq": 206,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1471,
+"remaining": 0
+},
+{
+"seq": 207,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1462,
+"remaining": 0
+},
+{
+"seq": 208,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1452,
+"remaining": 0
+},
+{
+"seq": 209,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1442,
+"remaining": 0
+},
+{
+"seq": 210,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1431,
+"remaining": 0
+},
+{
+"seq": 211,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1423,
+"remaining": 0
+},
+{
+"seq": 212,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1412,
+"remaining": 0
+},
+{
+"seq": 213,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1402,
+"remaining": 0
+},
+{
+"seq": 214,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1391,
+"remaining": 0
+},
+{
+"seq": 215,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1383,
+"remaining": 0
+},
+{
+"seq": 216,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1372,
+"remaining": 0
+},
+{
+"seq": 217,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1361,
+"remaining": 0
+},
+{
+"seq": 218,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1350,
+"remaining": 0
+},
+{
+"seq": 219,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1343,
+"remaining": 0
+},
+{
+"seq": 220,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1332,
+"remaining": 0
+},
+{
+"seq": 221,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1321,
+"remaining": 0
+},
+{
+"seq": 222,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1311,
+"remaining": 0
+},
+{
+"seq": 223,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1302,
+"remaining": 0
+},
+{
+"seq": 224,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1292,
+"remaining": 0
+},
+{
+"seq": 225,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1281,
+"remaining": 0
+},
+{
+"seq": 226,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1271,
+"remaining": 0
+},
+{
+"seq": 227,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1262,
+"remaining": 0
+},
+{
+"seq": 228,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1252,
+"remaining": 0
+},
+{
+"seq": 229,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1242,
+"remaining": 0
+},
+{
+"seq": 230,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1231,
+"remaining": 0
+},
+{
+"seq": 231,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1222,
+"remaining": 0
+},
+{
+"seq": 232,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1211,
+"remaining": 0
+},
+{
+"seq": 233,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 234,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 235,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 236,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 237,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 238,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 239,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 3
+},
+{
+"seq": 240,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 241,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 242,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 3
+},
+{
+"seq": 243,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 244,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 245,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 246,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 3296,
+"remaining": 0
+},
+{
+"seq": 247,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 2331,
+"remaining": 0
+},
+{
+"seq": 248,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 249,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 250,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 10
+},
+{
+"seq": 251,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 252,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 253,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 254,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 255,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 256,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 10
+},
+{
+"seq": 257,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 258,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 259,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 260,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 7
+},
+{
+"seq": 261,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 6
+},
+{
+"seq": 262,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 263,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 264,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 7
+},
+{
+"seq": 265,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 266,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 267,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 268,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 269,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 270,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 271,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 272,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 273,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 274,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 275,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 276,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 277,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 15
+},
+{
+"seq": 278,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 15
+},
+{
+"seq": 279,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 15
+},
+{
+"seq": 280,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 14
+},
+{
+"seq": 281,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 19
+},
+{
+"seq": 282,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 18
+},
+{
+"seq": 283,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 18
+},
+{
+"seq": 284,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 285,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 51
+},
+{
+"seq": 286,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 53
+},
+{
+"seq": 287,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 52
+},
+{
+"seq": 288,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 52
+},
+{
+"seq": 289,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 53
+},
+{
+"seq": 290,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 53
+},
+{
+"seq": 291,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 56
+},
+{
+"seq": 292,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 293,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 54
+},
+{
+"seq": 294,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 53
+},
+{
+"seq": 295,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 52
+},
+{
+"seq": 296,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 51
+},
+{
+"seq": 297,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 298,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 299,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 49
+},
+{
+"seq": 300,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 48
+},
+{
+"seq": 301,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 51
+},
+{
+"seq": 302,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 303,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 304,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 49
+},
+{
+"seq": 305,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 48
+},
+{
+"seq": 306,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 48
+},
+{
+"seq": 307,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 47
+},
+{
+"seq": 308,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 309,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 51
+},
+{
+"seq": 310,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 311,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 49
+},
+{
+"seq": 312,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 48
+},
+{
+"seq": 313,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 48
+},
+{
+"seq": 314,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 47
+},
+{
+"seq": 315,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 46
+},
+{
+"seq": 316,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 46
+},
+{
+"seq": 317,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 47
+},
+{
+"seq": 318,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 46
+},
+{
+"seq": 319,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 320,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 44
+},
+{
+"seq": 321,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 43
+},
+{
+"seq": 322,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 43
+},
+{
+"seq": 323,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 43
+},
+{
+"seq": 324,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 42
+},
+{
+"seq": 325,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 42
+},
+{
+"seq": 326,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 327,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 328,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 44
+},
+{
+"seq": 329,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 44
+},
+{
+"seq": 330,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 43
+},
+{
+"seq": 331,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 43
+}
+],
+"luaVsPythonDiffer": 0,
+"allowed": 212
+},
+"sliding_window_counter": {
+"decisions": [
+{
+"seq": 0,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 1,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 2,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 3,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 4,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 95
+},
+{
+"seq": 5,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 94
+},
+{
+"seq": 6,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 93
+},
+{
+"seq": 7,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 92
+},
+{
+"seq": 8,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 91
+},
+{
+"seq": 9,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 90
+},
+{
+"seq": 10,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 89
+},
+{
+"seq": 11,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 88
+},
+{
+"seq": 12,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 87
+},
+{
+"seq": 13,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 86
+},
+{
+"seq": 14,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 85
+},
+{
+"seq": 15,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 84
+},
+{
+"seq": 16,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 83
+},
+{
+"seq": 17,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 82
+},
+{
+"seq": 18,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 81
+},
+{
+"seq": 19,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 80
+},
+{
+"seq": 20,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 79
+},
+{
+"seq": 21,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 22,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 23,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 76
+},
+{
+"seq": 24,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 75
+},
+{
+"seq": 25,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 74
+},
+{
+"seq": 26,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 73
+},
+{
+"seq": 27,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 28,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 71
+},
+{
+"seq": 29,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 70
+},
+{
+"seq": 30,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 69
+},
+{
+"seq": 31,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 68
+},
+{
+"seq": 32,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 67
+},
+{
+"seq": 33,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 66
+},
+{
+"seq": 34,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 65
+},
+{
+"seq": 35,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 64
+},
+{
+"seq": 36,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 63
+},
+{
+"seq": 37,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 62
+},
+{
+"seq": 38,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 61
+},
+{
+"seq": 39,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 40,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 59
+},
+{
+"seq": 41,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 58
+},
+{
+"seq": 42,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 57
+},
+{
+"seq": 43,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 56
+},
+{
+"seq": 44,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 45,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 54
+},
+{
+"seq": 46,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 53
+},
+{
+"seq": 47,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 52
+},
+{
+"seq": 48,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 51
+},
+{
+"seq": 49,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 50,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 49
+},
+{
+"seq": 51,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 48
+},
+{
+"seq": 52,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 47
+},
+{
+"seq": 53,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 46
+},
+{
+"seq": 54,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 55,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 44
+},
+{
+"seq": 56,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 43
+},
+{
+"seq": 57,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 42
+},
+{
+"seq": 58,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 59,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 60,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 61,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 62,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 63,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 36
+},
+{
+"seq": 64,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 35
+},
+{
+"seq": 65,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 34
+},
+{
+"seq": 66,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 33
+},
+{
+"seq": 67,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 32
+},
+{
+"seq": 68,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 31
+},
+{
+"seq": 69,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 31
+},
+{
+"seq": 70,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 71,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 72,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 73,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 74,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 28
+},
+{
+"seq": 75,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 28
+},
+{
+"seq": 76,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 27
+},
+{
+"seq": 77,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 27
+},
+{
+"seq": 78,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 26
+},
+{
+"seq": 79,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 26
+},
+{
+"seq": 80,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 25
+},
+{
+"seq": 81,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 28
+},
+{
+"seq": 82,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 28
+},
+{
+"seq": 83,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 27
+},
+{
+"seq": 84,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 26
+},
+{
+"seq": 85,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 25
+},
+{
+"seq": 86,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 87,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 23
+},
+{
+"seq": 88,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 22
+},
+{
+"seq": 89,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 21
+},
+{
+"seq": 90,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 20
+},
+{
+"seq": 91,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 19
+},
+{
+"seq": 92,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 18
+},
+{
+"seq": 93,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 17
+},
+{
+"seq": 94,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 16
+},
+{
+"seq": 95,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 15
+},
+{
+"seq": 96,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 14
+},
+{
+"seq": 97,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 13
+},
+{
+"seq": 98,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 99,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 100,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 10
+},
+{
+"seq": 101,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 102,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 103,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 7
+},
+{
+"seq": 104,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 6
+},
+{
+"seq": 105,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 5
+},
+{
+"seq": 106,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 4
+},
+{
+"seq": 107,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 3
+},
+{
+"seq": 108,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 109,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 110,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 111,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 464,
+"remaining": 0
+},
+{
+"seq": 112,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 455,
+"remaining": 0
+},
+{
+"seq": 113,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 444,
+"remaining": 0
+},
+{
+"seq": 114,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 435,
+"remaining": 0
+},
+{
+"seq": 115,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 426,
+"remaining": 0
+},
+{
+"seq": 116,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 415,
+"remaining": 0
+},
+{
+"seq": 117,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 405,
+"remaining": 0
+},
+{
+"seq": 118,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 394,
+"remaining": 0
+},
+{
+"seq": 119,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 385,
+"remaining": 0
+},
+{
+"seq": 120,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 376,
+"remaining": 0
+},
+{
+"seq": 121,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 364,
+"remaining": 0
+},
+{
+"seq": 122,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 355,
+"remaining": 0
+},
+{
+"seq": 123,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 344,
+"remaining": 0
+},
+{
+"seq": 124,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 336,
+"remaining": 0
+},
+{
+"seq": 125,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 325,
+"remaining": 0
+},
+{
+"seq": 126,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 315,
+"remaining": 0
+},
+{
+"seq": 127,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 304,
+"remaining": 0
+},
+{
+"seq": 128,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 296,
+"remaining": 0
+},
+{
+"seq": 129,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 284,
+"remaining": 0
+},
+{
+"seq": 130,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 275,
+"remaining": 0
+},
+{
+"seq": 131,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 264,
+"remaining": 0
+},
+{
+"seq": 132,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 255,
+"remaining": 0
+},
+{
+"seq": 133,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 244,
+"remaining": 0
+},
+{
+"seq": 134,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 235,
+"remaining": 0
+},
+{
+"seq": 135,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 226,
+"remaining": 0
+},
+{
+"seq": 136,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 215,
+"remaining": 0
+},
+{
+"seq": 137,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 205,
+"remaining": 0
+},
+{
+"seq": 138,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 194,
+"remaining": 0
+},
+{
+"seq": 139,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 185,
+"remaining": 0
+},
+{
+"seq": 140,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 174,
+"remaining": 0
+},
+{
+"seq": 141,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 149,
+"remaining": 0
+},
+{
+"seq": 142,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 149,
+"remaining": 0
+},
+{
+"seq": 143,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 146,
+"remaining": 0
+},
+{
+"seq": 144,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 135,
+"remaining": 0
+},
+{
+"seq": 145,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 124,
+"remaining": 0
+},
+{
+"seq": 146,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 115,
+"remaining": 0
+},
+{
+"seq": 147,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 104,
+"remaining": 0
+},
+{
+"seq": 148,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 95,
+"remaining": 0
+},
+{
+"seq": 149,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 84,
+"remaining": 0
+},
+{
+"seq": 150,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 75,
+"remaining": 0
+},
+{
+"seq": 151,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 64,
+"remaining": 0
+},
+{
+"seq": 152,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 55,
+"remaining": 0
+},
+{
+"seq": 153,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 44,
+"remaining": 0
+},
+{
+"seq": 154,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 36,
+"remaining": 0
+},
+{
+"seq": 155,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 24,
+"remaining": 0
+},
+{
+"seq": 156,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 15,
+"remaining": 0
+},
+{
+"seq": 157,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 4,
+"remaining": 0
+},
+{
+"seq": 158,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 159,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 880,
+"remaining": 0
+},
+{
+"seq": 160,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 871,
+"remaining": 0
+},
+{
+"seq": 161,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 859,
+"remaining": 0
+},
+{
+"seq": 162,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 851,
+"remaining": 0
+},
+{
+"seq": 163,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 841,
+"remaining": 0
+},
+{
+"seq": 164,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 830,
+"remaining": 0
+},
+{
+"seq": 165,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 821,
+"remaining": 0
+},
+{
+"seq": 166,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 810,
+"remaining": 0
+},
+{
+"seq": 167,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 801,
+"remaining": 0
+},
+{
+"seq": 168,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 791,
+"remaining": 0
+},
+{
+"seq": 169,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 780,
+"remaining": 0
+},
+{
+"seq": 170,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 771,
+"remaining": 0
+},
+{
+"seq": 171,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 760,
+"remaining": 0
+},
+{
+"seq": 172,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 751,
+"remaining": 0
+},
+{
+"seq": 173,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 741,
+"remaining": 0
+},
+{
+"seq": 174,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 730,
+"remaining": 0
+},
+{
+"seq": 175,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 720,
+"remaining": 0
+},
+{
+"seq": 176,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 711,
+"remaining": 0
+},
+{
+"seq": 177,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 700,
+"remaining": 0
+},
+{
+"seq": 178,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 691,
+"remaining": 0
+},
+{
+"seq": 179,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 680,
+"remaining": 0
+},
+{
+"seq": 180,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 671,
+"remaining": 0
+},
+{
+"seq": 181,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 661,
+"remaining": 0
+},
+{
+"seq": 182,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 650,
+"remaining": 0
+},
+{
+"seq": 183,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 642,
+"remaining": 0
+},
+{
+"seq": 184,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 631,
+"remaining": 0
+},
+{
+"seq": 185,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 622,
+"remaining": 0
+},
+{
+"seq": 186,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 611,
+"remaining": 0
+},
+{
+"seq": 187,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 601,
+"remaining": 0
+},
+{
+"seq": 188,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 592,
+"remaining": 0
+},
+{
+"seq": 189,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 581,
+"remaining": 0
+},
+{
+"seq": 190,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 572,
+"remaining": 0
+},
+{
+"seq": 191,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 561,
+"remaining": 0
+},
+{
+"seq": 192,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 550,
+"remaining": 0
+},
+{
+"seq": 193,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 541,
+"remaining": 0
+},
+{
+"seq": 194,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 531,
+"remaining": 0
+},
+{
+"seq": 195,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 522,
+"remaining": 0
+},
+{
+"seq": 196,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 512,
+"remaining": 0
+},
+{
+"seq": 197,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 501,
+"remaining": 0
+},
+{
+"seq": 198,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 491,
+"remaining": 0
+},
+{
+"seq": 199,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 483,
+"remaining": 0
+},
+{
+"seq": 200,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 472,
+"remaining": 0
+},
+{
+"seq": 201,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 461,
+"remaining": 0
+},
+{
+"seq": 202,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 451,
+"remaining": 0
+},
+{
+"seq": 203,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 442,
+"remaining": 0
+},
+{
+"seq": 204,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 432,
+"remaining": 0
+},
+{
+"seq": 205,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 422,
+"remaining": 0
+},
+{
+"seq": 206,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 411,
+"remaining": 0
+},
+{
+"seq": 207,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 402,
+"remaining": 0
+},
+{
+"seq": 208,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 392,
+"remaining": 0
+},
+{
+"seq": 209,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 382,
+"remaining": 0
+},
+{
+"seq": 210,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 371,
+"remaining": 0
+},
+{
+"seq": 211,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 363,
+"remaining": 0
+},
+{
+"seq": 212,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 352,
+"remaining": 0
+},
+{
+"seq": 213,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 342,
+"remaining": 0
+},
+{
+"seq": 214,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 331,
+"remaining": 0
+},
+{
+"seq": 215,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 323,
+"remaining": 0
+},
+{
+"seq": 216,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 312,
+"remaining": 0
+},
+{
+"seq": 217,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 301,
+"remaining": 0
+},
+{
+"seq": 218,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 290,
+"remaining": 0
+},
+{
+"seq": 219,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 283,
+"remaining": 0
+},
+{
+"seq": 220,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 272,
+"remaining": 0
+},
+{
+"seq": 221,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 261,
+"remaining": 0
+},
+{
+"seq": 222,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 251,
+"remaining": 0
+},
+{
+"seq": 223,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 242,
+"remaining": 0
+},
+{
+"seq": 224,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 232,
+"remaining": 0
+},
+{
+"seq": 225,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 221,
+"remaining": 0
+},
+{
+"seq": 226,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 211,
+"remaining": 0
+},
+{
+"seq": 227,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 202,
+"remaining": 0
+},
+{
+"seq": 228,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 192,
+"remaining": 0
+},
+{
+"seq": 229,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 182,
+"remaining": 0
+},
+{
+"seq": 230,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 171,
+"remaining": 0
+},
+{
+"seq": 231,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 162,
+"remaining": 0
+},
+{
+"seq": 232,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 151,
+"remaining": 0
+},
+{
+"seq": 233,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 234,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 235,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 236,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 237,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 238,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 239,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 3
+},
+{
+"seq": 240,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 241,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 242,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 243,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 244,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 245,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 246,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 384,
+"remaining": 0
+},
+{
+"seq": 247,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 248,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 4
+},
+{
+"seq": 249,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 10
+},
+{
+"seq": 250,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 10
+},
+{
+"seq": 251,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 252,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 253,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 254,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 10
+},
+{
+"seq": 255,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 10
+},
+{
+"seq": 256,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 257,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 258,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 259,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 260,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 261,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 262,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 263,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 264,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 265,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 266,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 267,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 14
+},
+{
+"seq": 268,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 13
+},
+{
+"seq": 269,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 14
+},
+{
+"seq": 270,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 14
+},
+{
+"seq": 271,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 13
+},
+{
+"seq": 272,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 13
+},
+{
+"seq": 273,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 274,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 275,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 13
+},
+{
+"seq": 276,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 277,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 14
+},
+{
+"seq": 278,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 14
+},
+{
+"seq": 279,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 13
+},
+{
+"seq": 280,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 13
+},
+{
+"seq": 281,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 18
+},
+{
+"seq": 282,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 18
+},
+{
+"seq": 283,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 18
+},
+{
+"seq": 284,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 21
+},
+{
+"seq": 285,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 25
+},
+{
+"seq": 286,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 26
+},
+{
+"seq": 287,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 25
+},
+{
+"seq": 288,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 26
+},
+{
+"seq": 289,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 28
+},
+{
+"seq": 290,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 291,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 292,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 293,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 294,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 295,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 296,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 297,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 298,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 32
+},
+{
+"seq": 299,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 33
+},
+{
+"seq": 300,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 36
+},
+{
+"seq": 301,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 302,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 303,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 304,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 305,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 306,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 307,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 308,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 309,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 310,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 311,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 312,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 313,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 314,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 315,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 316,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 317,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 318,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 319,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 320,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 321,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 322,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 323,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 324,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 325,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 326,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 44
+},
+{
+"seq": 327,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 43
+},
+{
+"seq": 328,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 42
+},
+{
+"seq": 329,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 42
+},
+{
+"seq": 330,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 42
+},
+{
+"seq": 331,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+}
+],
+"luaVsPythonDiffer": 0,
+"allowed": 210
+},
+"token_bucket": {
+"decisions": [
+{
+"seq": 0,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 1,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 2,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 3,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 4,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 5,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 6,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 7,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 8,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 9,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 10,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 11,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 12,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 13,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 14,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 15,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 16,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 17,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 18,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 19,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 20,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 21,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 22,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 23,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 24,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 25,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 26,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 27,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 28,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 29,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 30,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 31,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 32,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 33,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 34,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 35,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 36,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 37,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 38,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 39,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 40,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 41,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 42,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 43,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 44,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 45,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 46,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 47,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 48,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 49,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 50,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 51,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 52,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 53,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 54,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 55,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 56,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 57,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 58,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 59,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 60,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 61,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 62,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 63,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 64,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 65,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 66,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 67,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 68,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 69,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 70,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 71,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 72,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 73,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 74,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 75,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 76,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 77,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 78,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 79,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 95
+},
+{
+"seq": 80,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 95
+},
+{
+"seq": 81,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 82,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 83,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 84,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 85,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 86,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 95
+},
+{
+"seq": 87,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 94
+},
+{
+"seq": 88,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 93
+},
+{
+"seq": 89,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 92
+},
+{
+"seq": 90,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 91
+},
+{
+"seq": 91,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 90
+},
+{
+"seq": 92,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 89
+},
+{
+"seq": 93,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 88
+},
+{
+"seq": 94,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 87
+},
+{
+"seq": 95,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 86
+},
+{
+"seq": 96,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 85
+},
+{
+"seq": 97,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 84
+},
+{
+"seq": 98,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 83
+},
+{
+"seq": 99,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 82
+},
+{
+"seq": 100,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 81
+},
+{
+"seq": 101,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 80
+},
+{
+"seq": 102,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 79
+},
+{
+"seq": 103,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 104,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 105,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 76
+},
+{
+"seq": 106,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 75
+},
+{
+"seq": 107,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 74
+},
+{
+"seq": 108,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 73
+},
+{
+"seq": 109,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 110,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 71
+},
+{
+"seq": 111,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 70
+},
+{
+"seq": 112,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 69
+},
+{
+"seq": 113,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 68
+},
+{
+"seq": 114,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 67
+},
+{
+"seq": 115,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 66
+},
+{
+"seq": 116,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 65
+},
+{
+"seq": 117,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 64
+},
+{
+"seq": 118,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 63
+},
+{
+"seq": 119,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 62
+},
+{
+"seq": 120,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 61
+},
+{
+"seq": 121,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 122,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 59
+},
+{
+"seq": 123,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 58
+},
+{
+"seq": 124,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 57
+},
+{
+"seq": 125,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 56
+},
+{
+"seq": 126,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 127,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 54
+},
+{
+"seq": 128,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 53
+},
+{
+"seq": 129,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 52
+},
+{
+"seq": 130,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 51
+},
+{
+"seq": 131,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 132,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 49
+},
+{
+"seq": 133,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 48
+},
+{
+"seq": 134,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 47
+},
+{
+"seq": 135,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 46
+},
+{
+"seq": 136,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 137,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 44
+},
+{
+"seq": 138,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 43
+},
+{
+"seq": 139,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 42
+},
+{
+"seq": 140,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 141,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 142,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 143,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 144,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 145,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 146,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 36
+},
+{
+"seq": 147,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 35
+},
+{
+"seq": 148,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 34
+},
+{
+"seq": 149,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 33
+},
+{
+"seq": 150,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 32
+},
+{
+"seq": 151,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 31
+},
+{
+"seq": 152,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 153,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 154,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 28
+},
+{
+"seq": 155,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 27
+},
+{
+"seq": 156,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 26
+},
+{
+"seq": 157,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 25
+},
+{
+"seq": 158,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 159,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 23
+},
+{
+"seq": 160,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 22
+},
+{
+"seq": 161,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 21
+},
+{
+"seq": 162,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 20
+},
+{
+"seq": 163,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 19
+},
+{
+"seq": 164,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 18
+},
+{
+"seq": 165,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 17
+},
+{
+"seq": 166,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 16
+},
+{
+"seq": 167,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 15
+},
+{
+"seq": 168,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 14
+},
+{
+"seq": 169,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 13
+},
+{
+"seq": 170,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 171,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 172,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 10
+},
+{
+"seq": 173,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 174,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 175,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 7
+},
+{
+"seq": 176,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 6
+},
+{
+"seq": 177,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 5
+},
+{
+"seq": 178,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 4
+},
+{
+"seq": 179,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 3
+},
+{
+"seq": 180,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 181,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 182,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 183,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 201,
+"remaining": 0
+},
+{
+"seq": 184,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 190,
+"remaining": 0
+},
+{
+"seq": 185,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 181,
+"remaining": 0
+},
+{
+"seq": 186,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 170,
+"remaining": 0
+},
+{
+"seq": 187,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 160,
+"remaining": 0
+},
+{
+"seq": 188,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 151,
+"remaining": 0
+},
+{
+"seq": 189,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 140,
+"remaining": 0
+},
+{
+"seq": 190,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 131,
+"remaining": 0
+},
+{
+"seq": 191,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 120,
+"remaining": 0
+},
+{
+"seq": 192,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 109,
+"remaining": 0
+},
+{
+"seq": 193,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 100,
+"remaining": 0
+},
+{
+"seq": 194,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 90,
+"remaining": 0
+},
+{
+"seq": 195,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 81,
+"remaining": 0
+},
+{
+"seq": 196,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 71,
+"remaining": 0
+},
+{
+"seq": 197,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 60,
+"remaining": 0
+},
+{
+"seq": 198,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 50,
+"remaining": 0
+},
+{
+"seq": 199,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 42,
+"remaining": 0
+},
+{
+"seq": 200,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 31,
+"remaining": 0
+},
+{
+"seq": 201,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 20,
+"remaining": 0
+},
+{
+"seq": 202,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 10,
+"remaining": 0
+},
+{
+"seq": 203,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1,
+"remaining": 0
+},
+{
+"seq": 204,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 205,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 581,
+"remaining": 0
+},
+{
+"seq": 206,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 570,
+"remaining": 0
+},
+{
+"seq": 207,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 561,
+"remaining": 0
+},
+{
+"seq": 208,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 551,
+"remaining": 0
+},
+{
+"seq": 209,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 541,
+"remaining": 0
+},
+{
+"seq": 210,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 530,
+"remaining": 0
+},
+{
+"seq": 211,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 522,
+"remaining": 0
+},
+{
+"seq": 212,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 511,
+"remaining": 0
+},
+{
+"seq": 213,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 501,
+"remaining": 0
+},
+{
+"seq": 214,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 490,
+"remaining": 0
+},
+{
+"seq": 215,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 482,
+"remaining": 0
+},
+{
+"seq": 216,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 471,
+"remaining": 0
+},
+{
+"seq": 217,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 460,
+"remaining": 0
+},
+{
+"seq": 218,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 449,
+"remaining": 0
+},
+{
+"seq": 219,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 442,
+"remaining": 0
+},
+{
+"seq": 220,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 431,
+"remaining": 0
+},
+{
+"seq": 221,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 420,
+"remaining": 0
+},
+{
+"seq": 222,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 410,
+"remaining": 0
+},
+{
+"seq": 223,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 401,
+"remaining": 0
+},
+{
+"seq": 224,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 391,
+"remaining": 0
+},
+{
+"seq": 225,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 380,
+"remaining": 0
+},
+{
+"seq": 226,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 370,
+"remaining": 0
+},
+{
+"seq": 227,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 361,
+"remaining": 0
+},
+{
+"seq": 228,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 351,
+"remaining": 0
+},
+{
+"seq": 229,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 341,
+"remaining": 0
+},
+{
+"seq": 230,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 330,
+"remaining": 0
+},
+{
+"seq": 231,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 321,
+"remaining": 0
+},
+{
+"seq": 232,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 310,
+"remaining": 0
+},
+{
+"seq": 233,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 234,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 235,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 4
+},
+{
+"seq": 236,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 4
+},
+{
+"seq": 237,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 3
+},
+{
+"seq": 238,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 5
+},
+{
+"seq": 239,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 240,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 7
+},
+{
+"seq": 241,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 6
+},
+{
+"seq": 242,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 243,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 7
+},
+{
+"seq": 244,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 7
+},
+{
+"seq": 245,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 6
+},
+{
+"seq": 246,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 5
+},
+{
+"seq": 247,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 6
+},
+{
+"seq": 248,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 249,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 21
+},
+{
+"seq": 250,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 21
+},
+{
+"seq": 251,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 21
+},
+{
+"seq": 252,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 20
+},
+{
+"seq": 253,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 22
+},
+{
+"seq": 254,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 255,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 256,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 257,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 258,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 259,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 25
+},
+{
+"seq": 260,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 261,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 28
+},
+{
+"seq": 262,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 31
+},
+{
+"seq": 263,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 264,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 265,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 32
+},
+{
+"seq": 266,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 32
+},
+{
+"seq": 267,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 36
+},
+{
+"seq": 268,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 36
+},
+{
+"seq": 269,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 270,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 271,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 272,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 273,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 36
+},
+{
+"seq": 274,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 275,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 276,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 277,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 278,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 279,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 280,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 281,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 282,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 283,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 46
+},
+{
+"seq": 284,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 49
+},
+{
+"seq": 285,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 54
+},
+{
+"seq": 286,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 287,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 288,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 289,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 58
+},
+{
+"seq": 290,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 291,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 292,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 293,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 294,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 61
+},
+{
+"seq": 295,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 61
+},
+{
+"seq": 296,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 297,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 61
+},
+{
+"seq": 298,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 64
+},
+{
+"seq": 299,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 66
+},
+{
+"seq": 300,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 69
+},
+{
+"seq": 301,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 302,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 303,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 74
+},
+{
+"seq": 304,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 73
+},
+{
+"seq": 305,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 73
+},
+{
+"seq": 306,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 307,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 308,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 75
+},
+{
+"seq": 309,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 76
+},
+{
+"seq": 310,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 311,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 312,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 313,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 314,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 315,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 316,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 317,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 318,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 319,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 320,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 321,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 76
+},
+{
+"seq": 322,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 76
+},
+{
+"seq": 323,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 324,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 325,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 79
+},
+{
+"seq": 326,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 82
+},
+{
+"seq": 327,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 82
+},
+{
+"seq": 328,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 81
+},
+{
+"seq": 329,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 81
+},
+{
+"seq": 330,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 81
+},
+{
+"seq": 331,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 81
+}
+],
+"luaVsPythonDiffer": 0,
+"allowed": 283
+},
+"leaky_bucket": {
+"decisions": [
+{
+"seq": 0,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 1,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 2,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 3,
+"allowed": true,
+"delayMs": 448,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 4,
+"allowed": true,
+"delayMs": 1036,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 5,
+"allowed": true,
+"delayMs": 1167,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 6,
+"allowed": true,
+"delayMs": 1445,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 7,
+"allowed": true,
+"delayMs": 384,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 8,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 9,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 10,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 11,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 12,
+"allowed": true,
+"delayMs": 444,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 13,
+"allowed": true,
+"delayMs": 464,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 14,
+"allowed": true,
+"delayMs": 887,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 15,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 16,
+"allowed": true,
+"delayMs": 541,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 17,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 18,
+"allowed": true,
+"delayMs": 523,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 19,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 20,
+"allowed": true,
+"delayMs": 188,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 21,
+"allowed": true,
+"delayMs": 270,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 22,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 23,
+"allowed": true,
+"delayMs": 582,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 24,
+"allowed": true,
+"delayMs": 1120,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 25,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 26,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 27,
+"allowed": true,
+"delayMs": 506,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 28,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 29,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 30,
+"allowed": true,
+"delayMs": 484,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 31,
+"allowed": true,
+"delayMs": 534,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 32,
+"allowed": true,
+"delayMs": 988,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 33,
+"allowed": true,
+"delayMs": 1214,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 34,
+"allowed": true,
+"delayMs": 842,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 35,
+"allowed": true,
+"delayMs": 1264,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 36,
+"allowed": true,
+"delayMs": 670,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 37,
+"allowed": true,
+"delayMs": 1217,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 38,
+"allowed": true,
+"delayMs": 1630,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 39,
+"allowed": true,
+"delayMs": 539,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 40,
+"allowed": true,
+"delayMs": 627,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 41,
+"allowed": true,
+"delayMs": 684,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 42,
+"allowed": true,
+"delayMs": 378,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 43,
+"allowed": true,
+"delayMs": 330,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 44,
+"allowed": true,
+"delayMs": 445,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 45,
+"allowed": true,
+"delayMs": 1014,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 46,
+"allowed": true,
+"delayMs": 317,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 47,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 48,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 49,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 50,
+"allowed": true,
+"delayMs": 160,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 51,
+"allowed": true,
+"delayMs": 308,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 52,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 53,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 54,
+"allowed": true,
+"delayMs": 479,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 55,
+"allowed": true,
+"delayMs": 812,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 56,
+"allowed": true,
+"delayMs": 960,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 57,
+"allowed": true,
+"delayMs": 844,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 58,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 59,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 60,
+"allowed": true,
+"delayMs": 572,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 61,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 62,
+"allowed": true,
+"delayMs": 39,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 63,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 64,
+"allowed": true,
+"delayMs": 349,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 65,
+"allowed": true,
+"delayMs": 391,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 66,
+"allowed": true,
+"delayMs": 500,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 67,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 68,
+"allowed": true,
+"delayMs": 494,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 69,
+"allowed": true,
+"delayMs": 294,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 70,
+"allowed": true,
+"delayMs": 698,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 71,
+"allowed": true,
+"delayMs": 107,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 72,
+"allowed": true,
+"delayMs": 670,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 73,
+"allowed": true,
+"delayMs": 946,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 74,
+"allowed": true,
+"delayMs": 1123,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 75,
+"allowed": true,
+"delayMs": 711,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 76,
+"allowed": true,
+"delayMs": 1257,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 77,
+"allowed": true,
+"delayMs": 1242,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 78,
+"allowed": true,
+"delayMs": 1609,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 79,
+"allowed": true,
+"delayMs": 1875,
+"retryAfterMs": 0,
+"remaining": 95
+},
+{
+"seq": 80,
+"allowed": true,
+"delayMs": 1830,
+"retryAfterMs": 0,
+"remaining": 95
+},
+{
+"seq": 81,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 82,
+"allowed": true,
+"delayMs": 0,
+"retryAfterMs": 0,
+"remaining": 99
+},
+{
+"seq": 83,
+"allowed": true,
+"delayMs": 595,
+"retryAfterMs": 0,
+"remaining": 98
+},
+{
+"seq": 84,
+"allowed": true,
+"delayMs": 1190,
+"retryAfterMs": 0,
+"remaining": 97
+},
+{
+"seq": 85,
+"allowed": true,
+"delayMs": 1780,
+"retryAfterMs": 0,
+"remaining": 96
+},
+{
+"seq": 86,
+"allowed": true,
+"delayMs": 2369,
+"retryAfterMs": 0,
+"remaining": 95
+},
+{
+"seq": 87,
+"allowed": true,
+"delayMs": 2958,
+"retryAfterMs": 0,
+"remaining": 94
+},
+{
+"seq": 88,
+"allowed": true,
+"delayMs": 3549,
+"retryAfterMs": 0,
+"remaining": 93
+},
+{
+"seq": 89,
+"allowed": true,
+"delayMs": 4138,
+"retryAfterMs": 0,
+"remaining": 92
+},
+{
+"seq": 90,
+"allowed": true,
+"delayMs": 4730,
+"retryAfterMs": 0,
+"remaining": 91
+},
+{
+"seq": 91,
+"allowed": true,
+"delayMs": 5319,
+"retryAfterMs": 0,
+"remaining": 90
+},
+{
+"seq": 92,
+"allowed": true,
+"delayMs": 5910,
+"retryAfterMs": 0,
+"remaining": 89
+},
+{
+"seq": 93,
+"allowed": true,
+"delayMs": 6499,
+"retryAfterMs": 0,
+"remaining": 88
+},
+{
+"seq": 94,
+"allowed": true,
+"delayMs": 7090,
+"retryAfterMs": 0,
+"remaining": 87
+},
+{
+"seq": 95,
+"allowed": true,
+"delayMs": 7679,
+"retryAfterMs": 0,
+"remaining": 86
+},
+{
+"seq": 96,
+"allowed": true,
+"delayMs": 8270,
+"retryAfterMs": 0,
+"remaining": 85
+},
+{
+"seq": 97,
+"allowed": true,
+"delayMs": 8858,
+"retryAfterMs": 0,
+"remaining": 84
+},
+{
+"seq": 98,
+"allowed": true,
+"delayMs": 9449,
+"retryAfterMs": 0,
+"remaining": 83
+},
+{
+"seq": 99,
+"allowed": true,
+"delayMs": 10038,
+"retryAfterMs": 0,
+"remaining": 82
+},
+{
+"seq": 100,
+"allowed": true,
+"delayMs": 10629,
+"retryAfterMs": 0,
+"remaining": 81
+},
+{
+"seq": 101,
+"allowed": true,
+"delayMs": 11218,
+"retryAfterMs": 0,
+"remaining": 80
+},
+{
+"seq": 102,
+"allowed": true,
+"delayMs": 11809,
+"retryAfterMs": 0,
+"remaining": 79
+},
+{
+"seq": 103,
+"allowed": true,
+"delayMs": 12398,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 104,
+"allowed": true,
+"delayMs": 12989,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 105,
+"allowed": true,
+"delayMs": 13578,
+"retryAfterMs": 0,
+"remaining": 76
+},
+{
+"seq": 106,
+"allowed": true,
+"delayMs": 14170,
+"retryAfterMs": 0,
+"remaining": 75
+},
+{
+"seq": 107,
+"allowed": true,
+"delayMs": 14758,
+"retryAfterMs": 0,
+"remaining": 74
+},
+{
+"seq": 108,
+"allowed": true,
+"delayMs": 15349,
+"retryAfterMs": 0,
+"remaining": 73
+},
+{
+"seq": 109,
+"allowed": true,
+"delayMs": 15938,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 110,
+"allowed": true,
+"delayMs": 16529,
+"retryAfterMs": 0,
+"remaining": 71
+},
+{
+"seq": 111,
+"allowed": true,
+"delayMs": 17118,
+"retryAfterMs": 0,
+"remaining": 70
+},
+{
+"seq": 112,
+"allowed": true,
+"delayMs": 17709,
+"retryAfterMs": 0,
+"remaining": 69
+},
+{
+"seq": 113,
+"allowed": true,
+"delayMs": 18298,
+"retryAfterMs": 0,
+"remaining": 68
+},
+{
+"seq": 114,
+"allowed": true,
+"delayMs": 18889,
+"retryAfterMs": 0,
+"remaining": 67
+},
+{
+"seq": 115,
+"allowed": true,
+"delayMs": 19480,
+"retryAfterMs": 0,
+"remaining": 66
+},
+{
+"seq": 116,
+"allowed": true,
+"delayMs": 20069,
+"retryAfterMs": 0,
+"remaining": 65
+},
+{
+"seq": 117,
+"allowed": true,
+"delayMs": 20659,
+"retryAfterMs": 0,
+"remaining": 64
+},
+{
+"seq": 118,
+"allowed": true,
+"delayMs": 21248,
+"retryAfterMs": 0,
+"remaining": 63
+},
+{
+"seq": 119,
+"allowed": true,
+"delayMs": 21839,
+"retryAfterMs": 0,
+"remaining": 62
+},
+{
+"seq": 120,
+"allowed": true,
+"delayMs": 22430,
+"retryAfterMs": 0,
+"remaining": 61
+},
+{
+"seq": 121,
+"allowed": true,
+"delayMs": 23018,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 122,
+"allowed": true,
+"delayMs": 23609,
+"retryAfterMs": 0,
+"remaining": 59
+},
+{
+"seq": 123,
+"allowed": true,
+"delayMs": 24198,
+"retryAfterMs": 0,
+"remaining": 58
+},
+{
+"seq": 124,
+"allowed": true,
+"delayMs": 24790,
+"retryAfterMs": 0,
+"remaining": 57
+},
+{
+"seq": 125,
+"allowed": true,
+"delayMs": 25379,
+"retryAfterMs": 0,
+"remaining": 56
+},
+{
+"seq": 126,
+"allowed": true,
+"delayMs": 25969,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 127,
+"allowed": true,
+"delayMs": 26558,
+"retryAfterMs": 0,
+"remaining": 54
+},
+{
+"seq": 128,
+"allowed": true,
+"delayMs": 27150,
+"retryAfterMs": 0,
+"remaining": 53
+},
+{
+"seq": 129,
+"allowed": true,
+"delayMs": 27738,
+"retryAfterMs": 0,
+"remaining": 52
+},
+{
+"seq": 130,
+"allowed": true,
+"delayMs": 28329,
+"retryAfterMs": 0,
+"remaining": 51
+},
+{
+"seq": 131,
+"allowed": true,
+"delayMs": 28918,
+"retryAfterMs": 0,
+"remaining": 50
+},
+{
+"seq": 132,
+"allowed": true,
+"delayMs": 29509,
+"retryAfterMs": 0,
+"remaining": 49
+},
+{
+"seq": 133,
+"allowed": true,
+"delayMs": 30098,
+"retryAfterMs": 0,
+"remaining": 48
+},
+{
+"seq": 134,
+"allowed": true,
+"delayMs": 30689,
+"retryAfterMs": 0,
+"remaining": 47
+},
+{
+"seq": 135,
+"allowed": true,
+"delayMs": 31280,
+"retryAfterMs": 0,
+"remaining": 46
+},
+{
+"seq": 136,
+"allowed": true,
+"delayMs": 31869,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 137,
+"allowed": true,
+"delayMs": 32459,
+"retryAfterMs": 0,
+"remaining": 44
+},
+{
+"seq": 138,
+"allowed": true,
+"delayMs": 33048,
+"retryAfterMs": 0,
+"remaining": 43
+},
+{
+"seq": 139,
+"allowed": true,
+"delayMs": 33639,
+"retryAfterMs": 0,
+"remaining": 42
+},
+{
+"seq": 140,
+"allowed": true,
+"delayMs": 34228,
+"retryAfterMs": 0,
+"remaining": 41
+},
+{
+"seq": 141,
+"allowed": true,
+"delayMs": 34803,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 142,
+"allowed": true,
+"delayMs": 35403,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 143,
+"allowed": true,
+"delayMs": 36000,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 144,
+"allowed": true,
+"delayMs": 36589,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 145,
+"allowed": true,
+"delayMs": 37178,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 146,
+"allowed": true,
+"delayMs": 37769,
+"retryAfterMs": 0,
+"remaining": 36
+},
+{
+"seq": 147,
+"allowed": true,
+"delayMs": 38358,
+"retryAfterMs": 0,
+"remaining": 35
+},
+{
+"seq": 148,
+"allowed": true,
+"delayMs": 38949,
+"retryAfterMs": 0,
+"remaining": 34
+},
+{
+"seq": 149,
+"allowed": true,
+"delayMs": 39538,
+"retryAfterMs": 0,
+"remaining": 33
+},
+{
+"seq": 150,
+"allowed": true,
+"delayMs": 40129,
+"retryAfterMs": 0,
+"remaining": 32
+},
+{
+"seq": 151,
+"allowed": true,
+"delayMs": 40719,
+"retryAfterMs": 0,
+"remaining": 31
+},
+{
+"seq": 152,
+"allowed": true,
+"delayMs": 41309,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 153,
+"allowed": true,
+"delayMs": 41899,
+"retryAfterMs": 0,
+"remaining": 29
+},
+{
+"seq": 154,
+"allowed": true,
+"delayMs": 42490,
+"retryAfterMs": 0,
+"remaining": 28
+},
+{
+"seq": 155,
+"allowed": true,
+"delayMs": 43079,
+"retryAfterMs": 0,
+"remaining": 27
+},
+{
+"seq": 156,
+"allowed": true,
+"delayMs": 43670,
+"retryAfterMs": 0,
+"remaining": 26
+},
+{
+"seq": 157,
+"allowed": true,
+"delayMs": 44259,
+"retryAfterMs": 0,
+"remaining": 25
+},
+{
+"seq": 158,
+"allowed": true,
+"delayMs": 44850,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 159,
+"allowed": true,
+"delayMs": 45439,
+"retryAfterMs": 0,
+"remaining": 23
+},
+{
+"seq": 160,
+"allowed": true,
+"delayMs": 46030,
+"retryAfterMs": 0,
+"remaining": 22
+},
+{
+"seq": 161,
+"allowed": true,
+"delayMs": 46618,
+"retryAfterMs": 0,
+"remaining": 21
+},
+{
+"seq": 162,
+"allowed": true,
+"delayMs": 47210,
+"retryAfterMs": 0,
+"remaining": 20
+},
+{
+"seq": 163,
+"allowed": true,
+"delayMs": 47800,
+"retryAfterMs": 0,
+"remaining": 19
+},
+{
+"seq": 164,
+"allowed": true,
+"delayMs": 48389,
+"retryAfterMs": 0,
+"remaining": 18
+},
+{
+"seq": 165,
+"allowed": true,
+"delayMs": 48980,
+"retryAfterMs": 0,
+"remaining": 17
+},
+{
+"seq": 166,
+"allowed": true,
+"delayMs": 49569,
+"retryAfterMs": 0,
+"remaining": 16
+},
+{
+"seq": 167,
+"allowed": true,
+"delayMs": 50160,
+"retryAfterMs": 0,
+"remaining": 15
+},
+{
+"seq": 168,
+"allowed": true,
+"delayMs": 50750,
+"retryAfterMs": 0,
+"remaining": 14
+},
+{
+"seq": 169,
+"allowed": true,
+"delayMs": 51339,
+"retryAfterMs": 0,
+"remaining": 13
+},
+{
+"seq": 170,
+"allowed": true,
+"delayMs": 51930,
+"retryAfterMs": 0,
+"remaining": 12
+},
+{
+"seq": 171,
+"allowed": true,
+"delayMs": 52519,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 172,
+"allowed": true,
+"delayMs": 53110,
+"retryAfterMs": 0,
+"remaining": 10
+},
+{
+"seq": 173,
+"allowed": true,
+"delayMs": 53700,
+"retryAfterMs": 0,
+"remaining": 9
+},
+{
+"seq": 174,
+"allowed": true,
+"delayMs": 54289,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 175,
+"allowed": true,
+"delayMs": 54879,
+"retryAfterMs": 0,
+"remaining": 7
+},
+{
+"seq": 176,
+"allowed": true,
+"delayMs": 55470,
+"retryAfterMs": 0,
+"remaining": 6
+},
+{
+"seq": 177,
+"allowed": true,
+"delayMs": 56059,
+"retryAfterMs": 0,
+"remaining": 5
+},
+{
+"seq": 178,
+"allowed": true,
+"delayMs": 56650,
+"retryAfterMs": 0,
+"remaining": 4
+},
+{
+"seq": 179,
+"allowed": true,
+"delayMs": 57239,
+"retryAfterMs": 0,
+"remaining": 3
+},
+{
+"seq": 180,
+"allowed": true,
+"delayMs": 57830,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 181,
+"allowed": true,
+"delayMs": 58420,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 182,
+"allowed": true,
+"delayMs": 59009,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 183,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 201,
+"remaining": 0
+},
+{
+"seq": 184,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 190,
+"remaining": 0
+},
+{
+"seq": 185,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 181,
+"remaining": 0
+},
+{
+"seq": 186,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 170,
+"remaining": 0
+},
+{
+"seq": 187,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 160,
+"remaining": 0
+},
+{
+"seq": 188,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 151,
+"remaining": 0
+},
+{
+"seq": 189,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 140,
+"remaining": 0
+},
+{
+"seq": 190,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 131,
+"remaining": 0
+},
+{
+"seq": 191,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 120,
+"remaining": 0
+},
+{
+"seq": 192,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 109,
+"remaining": 0
+},
+{
+"seq": 193,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 100,
+"remaining": 0
+},
+{
+"seq": 194,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 90,
+"remaining": 0
+},
+{
+"seq": 195,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 81,
+"remaining": 0
+},
+{
+"seq": 196,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 71,
+"remaining": 0
+},
+{
+"seq": 197,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 60,
+"remaining": 0
+},
+{
+"seq": 198,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 50,
+"remaining": 0
+},
+{
+"seq": 199,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 42,
+"remaining": 0
+},
+{
+"seq": 200,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 31,
+"remaining": 0
+},
+{
+"seq": 201,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 20,
+"remaining": 0
+},
+{
+"seq": 202,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 10,
+"remaining": 0
+},
+{
+"seq": 203,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 1,
+"remaining": 0
+},
+{
+"seq": 204,
+"allowed": true,
+"delayMs": 59391,
+"retryAfterMs": 0,
+"remaining": 0
+},
+{
+"seq": 205,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 581,
+"remaining": 0
+},
+{
+"seq": 206,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 570,
+"remaining": 0
+},
+{
+"seq": 207,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 561,
+"remaining": 0
+},
+{
+"seq": 208,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 551,
+"remaining": 0
+},
+{
+"seq": 209,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 541,
+"remaining": 0
+},
+{
+"seq": 210,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 530,
+"remaining": 0
+},
+{
+"seq": 211,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 522,
+"remaining": 0
+},
+{
+"seq": 212,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 511,
+"remaining": 0
+},
+{
+"seq": 213,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 501,
+"remaining": 0
+},
+{
+"seq": 214,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 490,
+"remaining": 0
+},
+{
+"seq": 215,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 482,
+"remaining": 0
+},
+{
+"seq": 216,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 471,
+"remaining": 0
+},
+{
+"seq": 217,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 460,
+"remaining": 0
+},
+{
+"seq": 218,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 449,
+"remaining": 0
+},
+{
+"seq": 219,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 442,
+"remaining": 0
+},
+{
+"seq": 220,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 431,
+"remaining": 0
+},
+{
+"seq": 221,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 420,
+"remaining": 0
+},
+{
+"seq": 222,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 410,
+"remaining": 0
+},
+{
+"seq": 223,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 401,
+"remaining": 0
+},
+{
+"seq": 224,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 391,
+"remaining": 0
+},
+{
+"seq": 225,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 380,
+"remaining": 0
+},
+{
+"seq": 226,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 370,
+"remaining": 0
+},
+{
+"seq": 227,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 361,
+"remaining": 0
+},
+{
+"seq": 228,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 351,
+"remaining": 0
+},
+{
+"seq": 229,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 341,
+"remaining": 0
+},
+{
+"seq": 230,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 330,
+"remaining": 0
+},
+{
+"seq": 231,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 321,
+"remaining": 0
+},
+{
+"seq": 232,
+"allowed": false,
+"delayMs": 0,
+"retryAfterMs": 310,
+"remaining": 0
+},
+{
+"seq": 233,
+"allowed": true,
+"delayMs": 58075,
+"retryAfterMs": 0,
+"remaining": 2
+},
+{
+"seq": 234,
+"allowed": true,
+"delayMs": 58491,
+"retryAfterMs": 0,
+"remaining": 1
+},
+{
+"seq": 235,
+"allowed": true,
+"delayMs": 56511,
+"retryAfterMs": 0,
+"remaining": 4
+},
+{
+"seq": 236,
+"allowed": true,
+"delayMs": 56658,
+"retryAfterMs": 0,
+"remaining": 4
+},
+{
+"seq": 237,
+"allowed": true,
+"delayMs": 57048,
+"retryAfterMs": 0,
+"remaining": 3
+},
+{
+"seq": 238,
+"allowed": true,
+"delayMs": 56268,
+"retryAfterMs": 0,
+"remaining": 5
+},
+{
+"seq": 239,
+"allowed": true,
+"delayMs": 54437,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 240,
+"allowed": true,
+"delayMs": 55030,
+"retryAfterMs": 0,
+"remaining": 7
+},
+{
+"seq": 241,
+"allowed": true,
+"delayMs": 55318,
+"retryAfterMs": 0,
+"remaining": 6
+},
+{
+"seq": 242,
+"allowed": true,
+"delayMs": 54445,
+"retryAfterMs": 0,
+"remaining": 8
+},
+{
+"seq": 243,
+"allowed": true,
+"delayMs": 54627,
+"retryAfterMs": 0,
+"remaining": 7
+},
+{
+"seq": 244,
+"allowed": true,
+"delayMs": 54950,
+"retryAfterMs": 0,
+"remaining": 7
+},
+{
+"seq": 245,
+"allowed": true,
+"delayMs": 55542,
+"retryAfterMs": 0,
+"remaining": 6
+},
+{
+"seq": 246,
+"allowed": true,
+"delayMs": 56101,
+"retryAfterMs": 0,
+"remaining": 5
+},
+{
+"seq": 247,
+"allowed": true,
+"delayMs": 55736,
+"retryAfterMs": 0,
+"remaining": 6
+},
+{
+"seq": 248,
+"allowed": true,
+"delayMs": 52211,
+"retryAfterMs": 0,
+"remaining": 11
+},
+{
+"seq": 249,
+"allowed": true,
+"delayMs": 46313,
+"retryAfterMs": 0,
+"remaining": 21
+},
+{
+"seq": 250,
+"allowed": true,
+"delayMs": 46212,
+"retryAfterMs": 0,
+"remaining": 21
+},
+{
+"seq": 251,
+"allowed": true,
+"delayMs": 46789,
+"retryAfterMs": 0,
+"remaining": 21
+},
+{
+"seq": 252,
+"allowed": true,
+"delayMs": 47000,
+"retryAfterMs": 0,
+"remaining": 20
+},
+{
+"seq": 253,
+"allowed": true,
+"delayMs": 46051,
+"retryAfterMs": 0,
+"remaining": 22
+},
+{
+"seq": 254,
+"allowed": true,
+"delayMs": 44867,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 255,
+"allowed": true,
+"delayMs": 44447,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 256,
+"allowed": true,
+"delayMs": 44786,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 257,
+"allowed": true,
+"delayMs": 44638,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 258,
+"allowed": true,
+"delayMs": 44588,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 259,
+"allowed": true,
+"delayMs": 44203,
+"retryAfterMs": 0,
+"remaining": 25
+},
+{
+"seq": 260,
+"allowed": true,
+"delayMs": 44498,
+"retryAfterMs": 0,
+"remaining": 24
+},
+{
+"seq": 261,
+"allowed": true,
+"delayMs": 42166,
+"retryAfterMs": 0,
+"remaining": 28
+},
+{
+"seq": 262,
+"allowed": true,
+"delayMs": 40518,
+"retryAfterMs": 0,
+"remaining": 31
+},
+{
+"seq": 263,
+"allowed": true,
+"delayMs": 40942,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 264,
+"allowed": true,
+"delayMs": 41198,
+"retryAfterMs": 0,
+"remaining": 30
+},
+{
+"seq": 265,
+"allowed": true,
+"delayMs": 39733,
+"retryAfterMs": 0,
+"remaining": 32
+},
+{
+"seq": 266,
+"allowed": true,
+"delayMs": 40007,
+"retryAfterMs": 0,
+"remaining": 32
+},
+{
+"seq": 267,
+"allowed": true,
+"delayMs": 37727,
+"retryAfterMs": 0,
+"remaining": 36
+},
+{
+"seq": 268,
+"allowed": true,
+"delayMs": 37602,
+"retryAfterMs": 0,
+"remaining": 36
+},
+{
+"seq": 269,
+"allowed": true,
+"delayMs": 37011,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 270,
+"allowed": true,
+"delayMs": 36392,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 271,
+"allowed": true,
+"delayMs": 36750,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 272,
+"allowed": true,
+"delayMs": 37015,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 273,
+"allowed": true,
+"delayMs": 37321,
+"retryAfterMs": 0,
+"remaining": 36
+},
+{
+"seq": 274,
+"allowed": true,
+"delayMs": 36771,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 275,
+"allowed": true,
+"delayMs": 36186,
+"retryAfterMs": 0,
+"remaining": 38
+},
+{
+"seq": 276,
+"allowed": true,
+"delayMs": 36646,
+"retryAfterMs": 0,
+"remaining": 37
+},
+{
+"seq": 277,
+"allowed": true,
+"delayMs": 35070,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 278,
+"allowed": true,
+"delayMs": 35125,
+"retryAfterMs": 0,
+"remaining": 40
+},
+{
+"seq": 279,
+"allowed": true,
+"delayMs": 35449,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 280,
+"allowed": true,
+"delayMs": 35477,
+"retryAfterMs": 0,
+"remaining": 39
+},
+{
+"seq": 281,
+"allowed": true,
+"delayMs": 32191,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 282,
+"allowed": true,
+"delayMs": 31970,
+"retryAfterMs": 0,
+"remaining": 45
+},
+{
+"seq": 283,
+"allowed": true,
+"delayMs": 31590,
+"retryAfterMs": 0,
+"remaining": 46
+},
+{
+"seq": 284,
+"allowed": true,
+"delayMs": 29665,
+"retryAfterMs": 0,
+"remaining": 49
+},
+{
+"seq": 285,
+"allowed": true,
+"delayMs": 26994,
+"retryAfterMs": 0,
+"remaining": 54
+},
+{
+"seq": 286,
+"allowed": true,
+"delayMs": 26166,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 287,
+"allowed": true,
+"delayMs": 26225,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 288,
+"allowed": true,
+"delayMs": 25938,
+"retryAfterMs": 0,
+"remaining": 55
+},
+{
+"seq": 289,
+"allowed": true,
+"delayMs": 24226,
+"retryAfterMs": 0,
+"remaining": 58
+},
+{
+"seq": 290,
+"allowed": true,
+"delayMs": 23269,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 291,
+"allowed": true,
+"delayMs": 23001,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 292,
+"allowed": true,
+"delayMs": 23173,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 293,
+"allowed": true,
+"delayMs": 23314,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 294,
+"allowed": true,
+"delayMs": 22584,
+"retryAfterMs": 0,
+"remaining": 61
+},
+{
+"seq": 295,
+"allowed": true,
+"delayMs": 22355,
+"retryAfterMs": 0,
+"remaining": 61
+},
+{
+"seq": 296,
+"allowed": true,
+"delayMs": 22937,
+"retryAfterMs": 0,
+"remaining": 60
+},
+{
+"seq": 297,
+"allowed": true,
+"delayMs": 22298,
+"retryAfterMs": 0,
+"remaining": 61
+},
+{
+"seq": 298,
+"allowed": true,
+"delayMs": 20558,
+"retryAfterMs": 0,
+"remaining": 64
+},
+{
+"seq": 299,
+"allowed": true,
+"delayMs": 19559,
+"retryAfterMs": 0,
+"remaining": 66
+},
+{
+"seq": 300,
+"allowed": true,
+"delayMs": 17882,
+"retryAfterMs": 0,
+"remaining": 69
+},
+{
+"seq": 301,
+"allowed": true,
+"delayMs": 16068,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 302,
+"allowed": true,
+"delayMs": 15902,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 303,
+"allowed": true,
+"delayMs": 14946,
+"retryAfterMs": 0,
+"remaining": 74
+},
+{
+"seq": 304,
+"allowed": true,
+"delayMs": 15069,
+"retryAfterMs": 0,
+"remaining": 73
+},
+{
+"seq": 305,
+"allowed": true,
+"delayMs": 15564,
+"retryAfterMs": 0,
+"remaining": 73
+},
+{
+"seq": 306,
+"allowed": true,
+"delayMs": 15729,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 307,
+"allowed": true,
+"delayMs": 15956,
+"retryAfterMs": 0,
+"remaining": 72
+},
+{
+"seq": 308,
+"allowed": true,
+"delayMs": 13837,
+"retryAfterMs": 0,
+"remaining": 75
+},
+{
+"seq": 309,
+"allowed": true,
+"delayMs": 13268,
+"retryAfterMs": 0,
+"remaining": 76
+},
+{
+"seq": 310,
+"allowed": true,
+"delayMs": 13089,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 311,
+"allowed": true,
+"delayMs": 12716,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 312,
+"allowed": true,
+"delayMs": 13183,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 313,
+"allowed": true,
+"delayMs": 13018,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 314,
+"allowed": true,
+"delayMs": 12413,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 315,
+"allowed": true,
+"delayMs": 12511,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 316,
+"allowed": true,
+"delayMs": 12829,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 317,
+"allowed": true,
+"delayMs": 12906,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 318,
+"allowed": true,
+"delayMs": 13116,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 319,
+"allowed": true,
+"delayMs": 12559,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 320,
+"allowed": true,
+"delayMs": 13007,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 321,
+"allowed": true,
+"delayMs": 13512,
+"retryAfterMs": 0,
+"remaining": 76
+},
+{
+"seq": 322,
+"allowed": true,
+"delayMs": 13738,
+"retryAfterMs": 0,
+"remaining": 76
+},
+{
+"seq": 323,
+"allowed": true,
+"delayMs": 13147,
+"retryAfterMs": 0,
+"remaining": 77
+},
+{
+"seq": 324,
+"allowed": true,
+"delayMs": 12322,
+"retryAfterMs": 0,
+"remaining": 78
+},
+{
+"seq": 325,
+"allowed": true,
+"delayMs": 11844,
+"retryAfterMs": 0,
+"remaining": 79
+},
+{
+"seq": 326,
+"allowed": true,
+"delayMs": 9716,
+"retryAfterMs": 0,
+"remaining": 82
+},
+{
+"seq": 327,
+"allowed": true,
+"delayMs": 9860,
+"retryAfterMs": 0,
+"remaining": 82
+},
+{
+"seq": 328,
+"allowed": true,
+"delayMs": 10431,
+"retryAfterMs": 0,
+"remaining": 81
+},
+{
+"seq": 329,
+"allowed": true,
+"delayMs": 10361,
+"retryAfterMs": 0,
+"remaining": 81
+},
+{
+"seq": 330,
+"allowed": true,
+"delayMs": 10375,
+"retryAfterMs": 0,
+"remaining": 81
+},
+{
+"seq": 331,
+"allowed": true,
+"delayMs": 10777,
+"retryAfterMs": 0,
+"remaining": 81
+}
+],
+"luaVsPythonDiffer": 0,
+"allowed": 283
+}
+}
+}

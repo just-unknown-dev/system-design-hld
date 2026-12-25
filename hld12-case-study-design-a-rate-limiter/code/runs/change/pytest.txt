@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /usr/local/bin/python
+rootdir: /app/hld12
+collecting ... collected 7 items
+
+test_plans.py::test_a_free_key_gets_100_a_minute PASSED                  [ 14%]
+test_plans.py::test_a_pro_key_gets_1000_a_minute PASSED                  [ 28%]
+test_plans.py::test_unknown_keys_are_on_the_free_plan PASSED             [ 42%]
+test_plans.py::test_the_policy_header_comes_from_the_config PASSED       [ 57%]
+test_plans.py::test_a_429_says_when_to_come_back PASSED                  [ 71%]
+test_plans.py::test_every_key_has_its_own_count PASSED                   [ 85%]
+test_plans.py::test_no_key_no_entry PASSED                               [100%]
+
+============================== 7 passed in 1.84s ===============================

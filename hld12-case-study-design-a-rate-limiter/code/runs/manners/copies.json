@@ -1,0 +1,29 @@
+{
+ "app1": {
+  "copy": "app1",
+  "limiter": "redis",
+  "fail": "open",
+  "requests": 32598,
+  "source:redis": 32598,
+  "allowed": 136,
+  "rejected": 32462
+ },
+ "app2": {
+  "copy": "app2",
+  "limiter": "redis",
+  "fail": "open",
+  "requests": 32600,
+  "source:redis": 32600,
+  "allowed": 133,
+  "rejected": 32467
+ },
+ "app3": {
+  "copy": "app3",
+  "limiter": "redis",
+  "fail": "open",
+  "requests": 32599,
+  "source:redis": 32599,
+  "allowed": 131,
+  "rejected": 32468
+ }
+}

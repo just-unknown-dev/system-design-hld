@@ -1,0 +1,103 @@
+# HLD12: a rate limiter. Three copies of a small Python API behind nginx, sharing their counts in Redis.
+#   docker compose up -d --wait gateway                          the API on http://localhost:4720 (X-Api-Key header)
+#   docker compose run --rm tools python client.py burst /runs/x.json --key me     1,000 requests at once
+#   docker compose run --rm tools pytest -v test_limiters.py      the five algorithms, tested
+# The copies' switches: LIMITER=redis|racy|local|none, FAIL=open|closed|local, PLANS=plans.json|plans_v2.json
+# (see app/service.py). Every image is pinned to the exact build used for the video. Keep the episode folders side
+# by side: our image (hld03-app: Python 3.14 + redis-py 8.2.0 + pytest) is HLD03's, which builds on HLD01's.
+name: hld12
+
+x-copy: &copy
+  image: hld03-app
+  volumes:
+    - ./app:/app/hld12:ro
+  working_dir: /app/hld12
+  command: ["python", "service.py"]
+  cpus: 1
+  mem_limit: 256m
+  environment:
+    REDIS_URL: redis://redis:6379/0
+    PYTHONPATH: /app/hld12
+    LIMITER: ${LIMITER:-redis}
+    FAIL: ${FAIL:-open}
+    PLANS: ${PLANS:-plans.json}
+  healthcheck:
+    test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+    interval: 1s
+    retries: 30
+  depends_on:
+    redis:
+      condition: service_started
+
+services:
+  base01:
+    # HLD01's image (hld01-app: Python 3.14.10, psycopg 3.3.8, pytest 9.2.0): docker compose build base01
+    build: ../../hld01-what-is-high-level-design/code/app
+    image: hld01-app
+    profiles: ["build"]
+  base03:
+    # HLD03's image (hld03-app: hld01-app + redis-py 8.2.0): docker compose build base03 (after base01)
+    build: ../../hld03-scaling-101-vertical-horizontal-and-stateless/code/app
+    image: hld03-app
+    profiles: ["build"]
+
+  redis:
+    # Redis 8.12.2: the shared counts. In memory only (nothing saved to disk), so a restart starts from zero.
+    image: redis:alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "256mb"]
+    cpus: 1
+    mem_limit: 384m
+
+  app1:
+    <<: *copy
+    hostname: app1
+  app2:
+    <<: *copy
+    hostname: app2
+  app3:
+    <<: *copy
+    hostname: app3
+
+  gateway:
+    # nginx 1.31.8: round robin to the copies (/api/), or its own leaky-bucket limiter first (/gw/)
+    image: nginx:alpine@sha256:785835ea65db4bba6f021acc0f3be91b0fef76a53fe41f8588c6698d2aed0606
+    volumes:
+      - ./gateway/nginx.conf:/etc/nginx/nginx.conf:ro
+    cpus: 1
+    mem_limit: 128m
+    ports:
+      - "4720:80"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/health"]
+      interval: 1s
+      retries: 30
+    depends_on:
+      app1:
+        condition: service_healthy
+      app2:
+        condition: service_healthy
+      app3:
+        condition: service_healthy
+
+  tools:
+    # the clients, the replay, the tests (docker compose run --rm tools …)
+    image: hld03-app
+    profiles: ["tools"]
+    volumes:
+      - ./app:/app/hld12:ro
+      - ./runs:/runs
+    working_dir: /app/hld12
+    cpus: 2
+    mem_limit: 512m
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      PYTHONPATH: /app/hld12
+      API: http://gateway
+      API_HOST: gateway
+
+  bench:
+    # redis-benchmark (it ships with Redis): how many limiter checks one Redis answers a second
+    image: redis:alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
+    profiles: ["tools"]
+    cpus: 2
+    mem_limit: 256m

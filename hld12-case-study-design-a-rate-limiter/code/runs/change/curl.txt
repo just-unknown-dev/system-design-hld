@@ -1,0 +1,25 @@
+## free-first
+$ curl -i -H 'X-Api-Key: free-shop' http://localhost:4720/api/hello   # request 1
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 12
+Connection: keep-alive
+X-Limit-Source: redis
+RateLimit-Policy: "free";q=100;w=60
+RateLimit: "free";a=99;w=49
+X-Copy: app2
+
+{"ok": true}
+
+## pro-first
+$ curl -i -H 'X-Api-Key: acme-pro' http://localhost:4720/api/hello   # request 1
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 12
+Connection: keep-alive
+X-Limit-Source: redis
+RateLimit-Policy: "pro";q=1000;w=60
+RateLimit: "pro";a=999;w=49
+X-Copy: app3
+
+{"ok": true}

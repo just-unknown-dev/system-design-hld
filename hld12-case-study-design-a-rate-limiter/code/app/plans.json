@@ -1,0 +1,18 @@
+{
+  "default_plan": "standard",
+  "plans": {
+    "standard":               {"algorithm": "sliding_window_counter", "limit": 100, "window_s": 60},
+    "fixed_window":           {"algorithm": "fixed_window",           "limit": 100, "window_s": 60},
+    "sliding_log":            {"algorithm": "sliding_log",            "limit": 100, "window_s": 60},
+    "sliding_window_counter": {"algorithm": "sliding_window_counter", "limit": 100, "window_s": 60},
+    "token_bucket":           {"algorithm": "token_bucket",           "limit": 100, "window_s": 60},
+    "leaky_bucket":           {"algorithm": "leaky_bucket",           "limit": 100, "window_s": 60}
+  },
+  "keys": {
+    "demo-fixed_window": "fixed_window",
+    "demo-sliding_log": "sliding_log",
+    "demo-sliding_window_counter": "sliding_window_counter",
+    "demo-token_bucket": "token_bucket",
+    "demo-leaky_bucket": "leaky_bucket"
+  }
+}

@@ -1,0 +1,7 @@
+{
+ "fixed_window": "db2b876de18a38998423b2443250fc8f8214188b",
+ "sliding_log": "67d1eb4c37489f2ba0cfe983f1cc98586da37283",
+ "sliding_window_counter": "18855593c92d79316d9891795cc719b444c0c98e",
+ "token_bucket": "2bc0bef9851eb5577ad40676ed8f9c8f8fd80948",
+ "leaky_bucket": "2800d942709e6587c0483b4b6c0696651a36a2e0"
+}

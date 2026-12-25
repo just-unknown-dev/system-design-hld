@@ -1,0 +1,2 @@
+"test","rps","avg_latency_ms","min_latency_ms","p50_latency_ms","p95_latency_ms","p99_latency_ms","max_latency_ms"
+"EVALSHA 2bc0bef9851eb5577ad40676ed8f9c8f8fd80948 1 rl:token_bucket:user-__rand_int__ 100 60000  m-__rand_int__","81201.78","0.561","0.120","0.543","0.823","1.135","4.295"

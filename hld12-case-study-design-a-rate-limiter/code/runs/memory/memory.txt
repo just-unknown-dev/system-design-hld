@@ -1,0 +1,6 @@
+{'algorithm': 'fixed_window', 'limit': 100, 'keys': 2000, 'usedBefore': 1630776, 'usedAfter': 1947800, 'bytesPerKey': 158.5, 'memoryUsage': 82, 'type': 'hash', 'encoding': 'listpack', 'elements': 2}
+{'algorithm': 'sliding_log', 'limit': 100, 'keys': 2000, 'usedBefore': 1819960, 'usedAfter': 12299976, 'bytesPerKey': 5240.0, 'memoryUsage': 4761, 'type': 'zset', 'encoding': 'listpack', 'elements': 100}
+{'algorithm': 'sliding_window_counter', 'limit': 100, 'keys': 2000, 'usedBefore': 1899080, 'usedAfter': 2193128, 'bytesPerKey': 147.0, 'memoryUsage': 101, 'type': 'hash', 'encoding': 'listpack', 'elements': 3}
+{'algorithm': 'token_bucket', 'limit': 100, 'keys': 2000, 'usedBefore': 1902720, 'usedAfter': 2151376, 'bytesPerKey': 124.3, 'memoryUsage': 90, 'type': 'hash', 'encoding': 'listpack', 'elements': 2}
+{'algorithm': 'leaky_bucket', 'limit': 100, 'keys': 2000, 'usedBefore': 1907848, 'usedAfter': 2154648, 'bytesPerKey': 123.4, 'memoryUsage': 89, 'type': 'hash', 'encoding': 'listpack', 'elements': 2}
+{'algorithm': 'sliding_log', 'limit': 1000, 'keys': 200, 'usedBefore': 1906072, 'usedAfter': 12800288, 'bytesPerKey': 54471.1, 'memoryUsage': 54438, 'type': 'zset', 'encoding': 'btree', 'elements': 1000}

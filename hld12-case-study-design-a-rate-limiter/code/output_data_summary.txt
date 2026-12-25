@@ -1,0 +1,68 @@
+HLD12 · Case Study: Design a Rate Limiter · the numbers (from runs/, via make_hld12_data.py)
+Every rule: 100 requests a minute. Timed runs: 3 rounds, interleaved, the fastest by p99 shown. Counts exact.
+
+TRACE (332 requests: 182 steady at 1.0/s for 180 s + a burst of 150 in 1.5 s at 70.0 s; arrivals as nginx recorded them)
+  fixed_window             allowed 224 rejected 108; burst 84 of 150; steady rejected 42 (after the burst 42, last at 119.0 s); most in 60 s 152, in 1 s 85; Lua vs Python differ 0
+  sliding_log              allowed 212 rejected 120; burst 32 of 150; steady rejected 2 (after the burst 2, last at 83.9 s); most in 60 s 100, in 1 s 34; Lua vs Python differ 0
+  sliding_window_counter   allowed 210 rejected 122; burst 29 of 150; steady rejected 1 (after the burst 1, last at 82.9 s); most in 60 s 98, in 1 s 30; Lua vs Python differ 0
+  token_bucket             allowed 283 rejected 49; burst 101 of 150; steady rejected 0 (after the burst 0, last at 0.0 s); most in 60 s 171, in 1 s 101; Lua vs Python differ 0
+  leaky_bucket             allowed 283 rejected 49; burst 101 of 150; steady rejected 0 (after the burst 0, last at 0.0 s); most in 60 s 171, in 1 s 101; Lua vs Python differ 0, max delay 59391 ms, delayed 256, served most 60 s 100 / 1 s 2
+  swc vs its own exact count: {'onlySwc': [158, 247], 'onlyLog': [111, 112, 113, 117], 'disagree': 6, 'disagreeKinds': {'steady': 1, 'burst': 5}, 'vsLogAllowed': -2}; token vs leaky same decisions: True (differ 0)
+  nginx limit_req live: allowed 283, rejected 49, {'DELAYED': 256, 'PASSED': 27, 'REJECTED': 49}, max held 59415 ms; same as our leaky bucket on 330 of 332 (differ: [204, 208]); held vs our delay max diff 117 ms; copies reached 283
+  client late: {'med': 1.41, 'max': 17.99}; arrival vs plan: {'med': 1.14}
+
+EDGE (live, 100 in the last 500 ms of a minute + 100 in the first 500 ms; 3 boundaries)
+  fixed_window             allowed [200, 200, 200]; r1: 100+100 span 932.0 ms (first -436.0, last 496.0), checked before 100, other 0, late max 62.5; r2: 100+100 span 993.0 ms (first -497.0, last 496.0), checked before 100, other 0, late max 2.6; r3: 100+100 span 993.0 ms (first -498.0, last 495.0), checked before 100, other 0, late max 1.6
+  sliding_log              allowed [100, 100, 100]; r1: 100+0 span 431.0 ms (first -435.0, last -4.0), checked before 100, other 0, late max 62.3; r2: 100+0 span 493.0 ms (first -497.0, last -4.0), checked before 100, other 0, late max 2.3; r3: 100+0 span 494.0 ms (first -498.0, last -4.0), checked before 100, other 0, late max 1.7
+  sliding_window_counter   allowed [100, 100, 100]; r1: 100+0 span 433.0 ms (first -437.0, last -4.0), checked before 100, other 0, late max 62.4; r2: 100+0 span 493.0 ms (first -497.0, last -4.0), checked before 100, other 0, late max 2.6; r3: 100+0 span 495.0 ms (first -499.0, last -4.0), checked before 100, other 0, late max 1.8
+  token_bucket             allowed [101, 101, 101]; r1: 100+1 span 601.0 ms (first -435.0, last 166.0), checked before 100, other 0, late max 62.4; r2: 100+1 span 603.0 ms (first -497.0, last 106.0), checked before 100, other 0, late max 2.5; r3: 100+1 span 604.0 ms (first -498.0, last 106.0), checked before 100, other 0, late max 1.8
+  leaky_bucket             allowed [101, 101, 101]; r1: 100+1 span 602.0 ms (first -436.0, last 166.0), checked before 100, other 0, late max 62.4; r2: 100+1 span 603.0 ms (first -497.0, last 106.0), checked before 100, other 0, late max 2.7; r3: 100+1 span 604.0 ms (first -498.0, last 106.0), checked before 100, other 0, late max 1.7
+
+MEMORY
+  fixed_window@100             158.5 B per key (MEMORY USAGE 82 B, hash listpack, 2 elements, 2000 keys)
+  sliding_log@100              5240.0 B per key (MEMORY USAGE 4761 B, zset listpack, 100 elements, 2000 keys)
+  sliding_window_counter@100   147.0 B per key (MEMORY USAGE 101 B, hash listpack, 3 elements, 2000 keys)
+  token_bucket@100             124.3 B per key (MEMORY USAGE 90 B, hash listpack, 2 elements, 2000 keys)
+  leaky_bucket@100             123.4 B per key (MEMORY USAGE 89 B, hash listpack, 2 elements, 2000 keys)
+  sliding_log@1000             54471.1 B per key (MEMORY USAGE 54438 B, zset btree, 1000 elements, 200 keys)
+  computed: {'logOverSwc': 35.6}
+BENCH (redis-benchmark, best of 3)
+  fixed_window             85,179 checks/s (p50 0.519 p99 1.055 ms); rounds [83542.19, 85178.88, 81300.81]
+  sliding_log              83,542 checks/s (p50 0.527 p99 1.087 ms); rounds [79617.83, 83542.19, 82712.98]
+  sliding_window_counter   80,160 checks/s (p50 0.551 p99 1.199 ms); rounds [77399.38, 79365.08, 80160.33]
+  token_bucket             81,202 checks/s (p50 0.543 p99 1.135 ms); rounds [81201.78, 80906.16, 78957.76]
+  leaky_bucket             78,278 checks/s (p50 0.559 p99 1.431 ms); rounds [78277.88, 77911.96, 77639.75]
+
+DISTRIBUTED (one key, 1,000 requests at once, three copies)
+  local  allowed [300, 300, 300] by copy [{'app1': 100, 'app2': 100, 'app3': 100}, {'app1': 100, 'app2': 100, 'app3': 100}, {'app1': 100, 'app2': 100, 'app3': 100}] span [77.1, 68.5, 65.5] ms other [0, 0, 0] sources [{'local': 1000}, {'local': 1000}, {'local': 1000}]
+  racy   allowed [1000, 1000, 1000] by copy [{'app1': 333, 'app2': 334, 'app3': 333}, {'app1': 333, 'app2': 333, 'app3': 334}, {'app1': 334, 'app2': 333, 'app3': 333}] span [409.1, 353.3, 396.5] ms other [0, 0, 0] sources [{'redis': 1000}, {'redis': 1000}, {'redis': 1000}]
+  redis  allowed [100, 100, 100] by copy [{'app1': 34, 'app2': 32, 'app3': 34}, {'app1': 34, 'app2': 31, 'app3': 35}, {'app1': 34, 'app2': 33, 'app3': 33}] span [179.3, 169.5, 151.4] ms other [0, 0, 0] sources [{'redis': 1000}, {'redis': 1000}, {'redis': 1000}]
+  racecount: {'allowed': 1000, 'storedCurr': 61, 'storedCount': {'win': '29968427', 'curr': '61', 'prev': '0'}, 'spanMs': 365.8}
+LATENCY (300/s, 20 s, 1,000 keys; fastest round by p99)
+  none   round 3: med 0.541 p99 0.884 ms; check med 2.0 p99 3 us; every [{'round': 1, 'medMs': 0.54, 'p99Ms': 0.888, 'checkMedUs': 1.0, 'checkP99Us': 3}, {'round': 2, 'medMs': 0.542, 'p99Ms': 0.903, 'checkMedUs': 2.0, 'checkP99Us': 3}, {'round': 3, 'medMs': 0.541, 'p99Ms': 0.884, 'checkMedUs': 2.0, 'checkP99Us': 3}]
+  local  round 1: med 0.561 p99 0.904 ms; check med 16.0 p99 32 us; every [{'round': 1, 'medMs': 0.561, 'p99Ms': 0.904, 'checkMedUs': 16.0, 'checkP99Us': 32}, {'round': 2, 'medMs': 0.575, 'p99Ms': 0.934, 'checkMedUs': 17.0, 'checkP99Us': 32}, {'round': 3, 'medMs': 0.562, 'p99Ms': 0.909, 'checkMedUs': 17.0, 'checkP99Us': 31}]
+  redis  round 3: med 0.851 p99 1.314 ms; check med 317.0 p99 545 us; every [{'round': 1, 'medMs': 0.868, 'p99Ms': 1.378, 'checkMedUs': 325.5, 'checkP99Us': 559}, {'round': 2, 'medMs': 0.839, 'p99Ms': 1.329, 'checkMedUs': 313.0, 'checkP99Us': 533}, {'round': 3, 'medMs': 0.851, 'p99Ms': 1.314, 'checkMedUs': 317.0, 'checkP99Us': 545}]
+  computed: {'redisCheckMedMs': 0.317, 'redisCheckP99Ms': 0.545, 'addedMedMs': 0.31, 'addedP99Ms': 0.43}
+
+FAILURE (Redis killed, then started)
+  open   down 10.18 s, up 25.13 s; before {'normal': {'sent': 11, 'ok': 11, 'limited': 0, 'unavailable': 0, 'failed': 0, 'maxMs': 1.3}, 'abusive': {'sent': 306, 'ok': 108, 'limited': 198, 'unavailable': 0, 'failed': 0, 'maxMs': 3968.4}}; during {'normal': {'sent': 15, 'ok': 15, 'limited': 0, 'unavailable': 0, 'failed': 0, 'maxMs': 1.1}, 'abusive': {'sent': 448, 'ok': 448, 'limited': 0, 'unavailable': 0, 'failed': 0, 'maxMs': 3.0}}; after {'normal': {'sent': 14, 'ok': 14, 'limited': 0, 'unavailable': 0, 'failed': 0, 'maxMs': 2.5}, 'abusive': {'sent': 446, 'ok': 183, 'limited': 263, 'unavailable': 0, 'failed': 0, 'maxMs': 3.3}}; sources {'fallback-open': 557, 'redis': 683}
+  closed down 10.19 s, up 25.14 s; before {'normal': {'sent': 11, 'ok': 10, 'limited': 0, 'unavailable': 1, 'failed': 0, 'maxMs': 251.6}, 'abusive': {'sent': 306, 'ok': 100, 'limited': 198, 'unavailable': 8, 'failed': 0, 'maxMs': 3978.9}}; during {'normal': {'sent': 15, 'ok': 0, 'limited': 0, 'unavailable': 15, 'failed': 0, 'maxMs': 1.2}, 'abusive': {'sent': 449, 'ok': 0, 'limited': 0, 'unavailable': 449, 'failed': 0, 'maxMs': 3985.6}}; after {'normal': {'sent': 14, 'ok': 11, 'limited': 0, 'unavailable': 3, 'failed': 0, 'maxMs': 2.2}, 'abusive': {'sent': 445, 'ok': 100, 'limited': 264, 'unavailable': 81, 'failed': 0, 'maxMs': 4.1}}; sources {'fallback-closed': 557, 'redis': 683}
+  local  down 10.21 s, up 25.16 s; before {'normal': {'sent': 11, 'ok': 11, 'limited': 0, 'unavailable': 0, 'failed': 0, 'maxMs': 1.6}, 'abusive': {'sent': 307, 'ok': 107, 'limited': 200, 'unavailable': 0, 'failed': 0, 'maxMs': 3991.5}}; during {'normal': {'sent': 15, 'ok': 15, 'limited': 0, 'unavailable': 0, 'failed': 0, 'maxMs': 1.1}, 'abusive': {'sent': 448, 'ok': 293, 'limited': 155, 'unavailable': 0, 'failed': 0, 'maxMs': 1.9}}; after {'normal': {'sent': 14, 'ok': 14, 'limited': 0, 'unavailable': 0, 'failed': 0, 'maxMs': 1.3}, 'abusive': {'sent': 445, 'ok': 100, 'limited': 345, 'unavailable': 0, 'failed': 0, 'maxMs': 3.8}}; sources {'fallback-local': 554, 'redis': 686}
+
+MANNERS: polite {'want': 150, 'ok': 150, 'sent': 181, 'rejected': 31, 'seconds': 55.13, 'waits': [25, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]} | hammer {'want': 150, 'ok': 150, 'sent': 97515, 'rejected': 97365, 'seconds': 54.27, 'waits': []} | computed {'hammerSentPerPolite': 538.8, 'hammerSecondsSooner': 0.86}
+CHANGE: 7 passed in 1.84s; counts {'free': {'sent': 1500, 'allowed': 100, 'rejected': 1400}, 'pro': {'sent': 1500, 'allowed': 1000, 'rejected': 500}}
+UNIT: 17 passed in 1.08s
+
+ESTIMATE
+  TRAFFIC
+  API keys                 10,000,000 (assume)
+  active in the peak minute 1,000,000 (assume)
+  peak requests            50,000 / s (assume)
+  limiter checks           50,000 / s (one per request)
+  MEMORY (active keys x bytes per key, measured)
+  two counters             1,000,000 x 147 B = 147 MB
+  a log of 100 times       1,000,000 x 5,240 B = 5.2 GB
+  REDIS
+  one Redis (1 CPU)        80,160 checks / s (measured)
+  keep each under 50 % busy (assume)
+  Redis primaries          50,000 / (80,160 x 0.5) = 1.25 -> 2

@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /usr/local/bin/python
+rootdir: /app/hld12
+collecting ... collected 17 items
+
+test_limiters.py::test_fixed_window_lets_200_through_across_a_boundary[memory] PASSED [  5%]
+test_limiters.py::test_fixed_window_lets_200_through_across_a_boundary[redis] PASSED [ 11%]
+test_limiters.py::test_sliding_windows_hold_the_edge_to_100[sliding_log-memory] PASSED [ 17%]
+test_limiters.py::test_sliding_windows_hold_the_edge_to_100[sliding_log-redis] PASSED [ 23%]
+test_limiters.py::test_sliding_windows_hold_the_edge_to_100[sliding_window_counter-memory] PASSED [ 29%]
+test_limiters.py::test_sliding_windows_hold_the_edge_to_100[sliding_window_counter-redis] PASSED [ 35%]
+test_limiters.py::test_sliding_log_never_lets_more_than_100_into_any_minute[memory] PASSED [ 41%]
+test_limiters.py::test_sliding_log_never_lets_more_than_100_into_any_minute[redis] PASSED [ 47%]
+test_limiters.py::test_token_bucket_takes_a_burst_then_refills_one_every_600_ms[memory] PASSED [ 52%]
+test_limiters.py::test_token_bucket_takes_a_burst_then_refills_one_every_600_ms[redis] PASSED [ 58%]
+test_limiters.py::test_leaky_bucket_accepts_like_the_token_bucket_but_makes_them_wait[memory] PASSED [ 64%]
+test_limiters.py::test_leaky_bucket_accepts_like_the_token_bucket_but_makes_them_wait[redis] PASSED [ 70%]
+test_limiters.py::test_lua_and_python_agree[fixed_window] PASSED         [ 76%]
+test_limiters.py::test_lua_and_python_agree[sliding_log] PASSED          [ 82%]
+test_limiters.py::test_lua_and_python_agree[sliding_window_counter] PASSED [ 88%]
+test_limiters.py::test_lua_and_python_agree[token_bucket] PASSED         [ 94%]
+test_limiters.py::test_lua_and_python_agree[leaky_bucket] PASSED         [100%]
+
+============================== 17 passed in 1.08s ==============================

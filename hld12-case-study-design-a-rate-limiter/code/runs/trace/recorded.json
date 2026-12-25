@@ -1,0 +1,3325 @@
+{
+ "t0Ms": 1798095960962.4817,
+ "requests": [
+  {
+   "seq": 0,
+   "arrivalMs": 659.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 1,
+   "arrivalMs": 1716.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 2,
+   "arrivalMs": 2814.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 3,
+   "arrivalMs": 2967.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 448
+   }
+  },
+  {
+   "seq": 4,
+   "arrivalMs": 2978.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1039
+   }
+  },
+  {
+   "seq": 5,
+   "arrivalMs": 3447.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1170
+   }
+  },
+  {
+   "seq": 6,
+   "arrivalMs": 3769.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1448
+   }
+  },
+  {
+   "seq": 7,
+   "arrivalMs": 5430.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 388
+   }
+  },
+  {
+   "seq": 8,
+   "arrivalMs": 6604.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 1
+   }
+  },
+  {
+   "seq": 9,
+   "arrivalMs": 7525.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 10,
+   "arrivalMs": 8341.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 11,
+   "arrivalMs": 9424.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 12,
+   "arrivalMs": 9580.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 444
+   }
+  },
+  {
+   "seq": 13,
+   "arrivalMs": 10160.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 466
+   }
+  },
+  {
+   "seq": 14,
+   "arrivalMs": 10337.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 888
+   }
+  },
+  {
+   "seq": 15,
+   "arrivalMs": 12702.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 16,
+   "arrivalMs": 12761.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 542
+   }
+  },
+  {
+   "seq": 17,
+   "arrivalMs": 14470.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 1
+   }
+  },
+  {
+   "seq": 18,
+   "arrivalMs": 14547.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 524
+   }
+  },
+  {
+   "seq": 19,
+   "arrivalMs": 15709.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 20,
+   "arrivalMs": 16121.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 188
+   }
+  },
+  {
+   "seq": 21,
+   "arrivalMs": 16639.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 272
+   }
+  },
+  {
+   "seq": 22,
+   "arrivalMs": 18487.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 23,
+   "arrivalMs": 18505.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 582
+   }
+  },
+  {
+   "seq": 24,
+   "arrivalMs": 18567.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1122
+   }
+  },
+  {
+   "seq": 25,
+   "arrivalMs": 21034.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 26,
+   "arrivalMs": 21744.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 1
+   }
+  },
+  {
+   "seq": 27,
+   "arrivalMs": 21839.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 507
+   }
+  },
+  {
+   "seq": 28,
+   "arrivalMs": 26196.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 1
+   }
+  },
+  {
+   "seq": 29,
+   "arrivalMs": 29128.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 30,
+   "arrivalMs": 29244.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 484
+   }
+  },
+  {
+   "seq": 31,
+   "arrivalMs": 29794.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 536
+   }
+  },
+  {
+   "seq": 32,
+   "arrivalMs": 29940.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 990
+   }
+  },
+  {
+   "seq": 33,
+   "arrivalMs": 30314.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1216
+   }
+  },
+  {
+   "seq": 34,
+   "arrivalMs": 31286.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 845
+   }
+  },
+  {
+   "seq": 35,
+   "arrivalMs": 31464.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1266
+   }
+  },
+  {
+   "seq": 36,
+   "arrivalMs": 32658.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 673
+   }
+  },
+  {
+   "seq": 37,
+   "arrivalMs": 32711.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1220
+   }
+  },
+  {
+   "seq": 38,
+   "arrivalMs": 32898.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1635
+   }
+  },
+  {
+   "seq": 39,
+   "arrivalMs": 34589.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 544
+   }
+  },
+  {
+   "seq": 40,
+   "arrivalMs": 35101.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 632
+   }
+  },
+  {
+   "seq": 41,
+   "arrivalMs": 35644.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 690
+   }
+  },
+  {
+   "seq": 42,
+   "arrivalMs": 36550.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 383
+   }
+  },
+  {
+   "seq": 43,
+   "arrivalMs": 37198.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 337
+   }
+  },
+  {
+   "seq": 44,
+   "arrivalMs": 37683.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 452
+   }
+  },
+  {
+   "seq": 45,
+   "arrivalMs": 37714.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1022
+   }
+  },
+  {
+   "seq": 46,
+   "arrivalMs": 39011.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 326
+   }
+  },
+  {
+   "seq": 47,
+   "arrivalMs": 42436.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 1
+   }
+  },
+  {
+   "seq": 48,
+   "arrivalMs": 46180.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 1
+   }
+  },
+  {
+   "seq": 49,
+   "arrivalMs": 47268.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 1
+   }
+  },
+  {
+   "seq": 50,
+   "arrivalMs": 47708.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 162
+   }
+  },
+  {
+   "seq": 51,
+   "arrivalMs": 48160.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 310
+   }
+  },
+  {
+   "seq": 52,
+   "arrivalMs": 49331.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 1
+   }
+  },
+  {
+   "seq": 53,
+   "arrivalMs": 50451.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 1
+   }
+  },
+  {
+   "seq": 54,
+   "arrivalMs": 50572.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 480
+   }
+  },
+  {
+   "seq": 55,
+   "arrivalMs": 50839.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 814
+   }
+  },
+  {
+   "seq": 56,
+   "arrivalMs": 51291.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 962
+   }
+  },
+  {
+   "seq": 57,
+   "arrivalMs": 52007.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 848
+   }
+  },
+  {
+   "seq": 58,
+   "arrivalMs": 53669.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 1
+   }
+  },
+  {
+   "seq": 59,
+   "arrivalMs": 54362.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 60,
+   "arrivalMs": 54390.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 572
+   }
+  },
+  {
+   "seq": 61,
+   "arrivalMs": 56120.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 62,
+   "arrivalMs": 56681.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 40
+   }
+  },
+  {
+   "seq": 63,
+   "arrivalMs": 57414.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 64,
+   "arrivalMs": 57665.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 349
+   }
+  },
+  {
+   "seq": 65,
+   "arrivalMs": 58223.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 393
+   }
+  },
+  {
+   "seq": 66,
+   "arrivalMs": 58714.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 502
+   }
+  },
+  {
+   "seq": 67,
+   "arrivalMs": 60192.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 68,
+   "arrivalMs": 60299.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 494
+   }
+  },
+  {
+   "seq": 69,
+   "arrivalMs": 61098.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 295
+   }
+  },
+  {
+   "seq": 70,
+   "arrivalMs": 61294.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 701
+   }
+  },
+  {
+   "seq": 71,
+   "arrivalMs": 62485.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 109
+   }
+  },
+  {
+   "seq": 72,
+   "arrivalMs": 62522.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 674
+   }
+  },
+  {
+   "seq": 73,
+   "arrivalMs": 62846.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 949
+   }
+  },
+  {
+   "seq": 74,
+   "arrivalMs": 63269.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1127
+   }
+  },
+  {
+   "seq": 75,
+   "arrivalMs": 64281.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 715
+   }
+  },
+  {
+   "seq": 76,
+   "arrivalMs": 64335.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1262
+   }
+  },
+  {
+   "seq": 77,
+   "arrivalMs": 64950.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1247
+   }
+  },
+  {
+   "seq": 78,
+   "arrivalMs": 65183.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1615
+   }
+  },
+  {
+   "seq": 79,
+   "arrivalMs": 65517.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1883
+   }
+  },
+  {
+   "seq": 80,
+   "arrivalMs": 66162.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1837
+   }
+  },
+  {
+   "seq": 81,
+   "arrivalMs": 69350.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 1
+   }
+  },
+  {
+   "seq": 82,
+   "arrivalMs": 70000.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "PASSED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 83,
+   "arrivalMs": 70005.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 595
+   }
+  },
+  {
+   "seq": 84,
+   "arrivalMs": 70010.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1190
+   }
+  },
+  {
+   "seq": 85,
+   "arrivalMs": 70020.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 1781
+   }
+  },
+  {
+   "seq": 86,
+   "arrivalMs": 70031.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 2371
+   }
+  },
+  {
+   "seq": 87,
+   "arrivalMs": 70042.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 2960
+   }
+  },
+  {
+   "seq": 88,
+   "arrivalMs": 70051.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 3553
+   }
+  },
+  {
+   "seq": 89,
+   "arrivalMs": 70062.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 4142
+   }
+  },
+  {
+   "seq": 90,
+   "arrivalMs": 70070.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 4734
+   }
+  },
+  {
+   "seq": 91,
+   "arrivalMs": 70081.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 5324
+   }
+  },
+  {
+   "seq": 92,
+   "arrivalMs": 70090.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 5916
+   }
+  },
+  {
+   "seq": 93,
+   "arrivalMs": 70101.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 6511
+   }
+  },
+  {
+   "seq": 94,
+   "arrivalMs": 70110.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 7098
+   }
+  },
+  {
+   "seq": 95,
+   "arrivalMs": 70121.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 7687
+   }
+  },
+  {
+   "seq": 96,
+   "arrivalMs": 70130.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 8279
+   }
+  },
+  {
+   "seq": 97,
+   "arrivalMs": 70142.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 8866
+   }
+  },
+  {
+   "seq": 98,
+   "arrivalMs": 70151.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 9459
+   }
+  },
+  {
+   "seq": 99,
+   "arrivalMs": 70162.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 10049
+   }
+  },
+  {
+   "seq": 100,
+   "arrivalMs": 70171.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 10640
+   }
+  },
+  {
+   "seq": 101,
+   "arrivalMs": 70182.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 11230
+   }
+  },
+  {
+   "seq": 102,
+   "arrivalMs": 70191.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 11821
+   }
+  },
+  {
+   "seq": 103,
+   "arrivalMs": 70202.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 12410
+   }
+  },
+  {
+   "seq": 104,
+   "arrivalMs": 70211.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 13003
+   }
+  },
+  {
+   "seq": 105,
+   "arrivalMs": 70222.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 13592
+   }
+  },
+  {
+   "seq": 106,
+   "arrivalMs": 70230.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 14185
+   }
+  },
+  {
+   "seq": 107,
+   "arrivalMs": 70242.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 14773
+   }
+  },
+  {
+   "seq": 108,
+   "arrivalMs": 70251.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 15364
+   }
+  },
+  {
+   "seq": 109,
+   "arrivalMs": 70262.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 15964
+   }
+  },
+  {
+   "seq": 110,
+   "arrivalMs": 70271.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 16546
+   }
+  },
+  {
+   "seq": 111,
+   "arrivalMs": 70282.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 17136
+   }
+  },
+  {
+   "seq": 112,
+   "arrivalMs": 70291.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 17728
+   }
+  },
+  {
+   "seq": 113,
+   "arrivalMs": 70302.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 18317
+   }
+  },
+  {
+   "seq": 114,
+   "arrivalMs": 70311.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 18909
+   }
+  },
+  {
+   "seq": 115,
+   "arrivalMs": 70320.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 19502
+   }
+  },
+  {
+   "seq": 116,
+   "arrivalMs": 70331.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 20090
+   }
+  },
+  {
+   "seq": 117,
+   "arrivalMs": 70341.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 20681
+   }
+  },
+  {
+   "seq": 118,
+   "arrivalMs": 70352.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 21270
+   }
+  },
+  {
+   "seq": 119,
+   "arrivalMs": 70361.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 21863
+   }
+  },
+  {
+   "seq": 120,
+   "arrivalMs": 70370.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 22455
+   }
+  },
+  {
+   "seq": 121,
+   "arrivalMs": 70382.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 23042
+   }
+  },
+  {
+   "seq": 122,
+   "arrivalMs": 70391.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 23635
+   }
+  },
+  {
+   "seq": 123,
+   "arrivalMs": 70402.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 24224
+   }
+  },
+  {
+   "seq": 124,
+   "arrivalMs": 70410.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 24816
+   }
+  },
+  {
+   "seq": 125,
+   "arrivalMs": 70421.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 25410
+   }
+  },
+  {
+   "seq": 126,
+   "arrivalMs": 70431.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 25997
+   }
+  },
+  {
+   "seq": 127,
+   "arrivalMs": 70442.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 26587
+   }
+  },
+  {
+   "seq": 128,
+   "arrivalMs": 70450.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 27179
+   }
+  },
+  {
+   "seq": 129,
+   "arrivalMs": 70462.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 27768
+   }
+  },
+  {
+   "seq": 130,
+   "arrivalMs": 70471.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 28360
+   }
+  },
+  {
+   "seq": 131,
+   "arrivalMs": 70482.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 28949
+   }
+  },
+  {
+   "seq": 132,
+   "arrivalMs": 70491.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 29540
+   }
+  },
+  {
+   "seq": 133,
+   "arrivalMs": 70502.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 30131
+   }
+  },
+  {
+   "seq": 134,
+   "arrivalMs": 70511.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 30722
+   }
+  },
+  {
+   "seq": 135,
+   "arrivalMs": 70520.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 31314
+   }
+  },
+  {
+   "seq": 136,
+   "arrivalMs": 70531.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 31904
+   }
+  },
+  {
+   "seq": 137,
+   "arrivalMs": 70541.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 32494
+   }
+  },
+  {
+   "seq": 138,
+   "arrivalMs": 70552.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 33084
+   }
+  },
+  {
+   "seq": 139,
+   "arrivalMs": 70561.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 33676
+   }
+  },
+  {
+   "seq": 140,
+   "arrivalMs": 70572.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 34265
+   }
+  },
+  {
+   "seq": 141,
+   "arrivalMs": 70597.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 34841
+   }
+  },
+  {
+   "seq": 142,
+   "arrivalMs": 70597.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 35440
+   }
+  },
+  {
+   "seq": 143,
+   "arrivalMs": 70600.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 36038
+   }
+  },
+  {
+   "seq": 144,
+   "arrivalMs": 70611.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 36628
+   }
+  },
+  {
+   "seq": 145,
+   "arrivalMs": 70622.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 37217
+   }
+  },
+  {
+   "seq": 146,
+   "arrivalMs": 70631.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 37809
+   }
+  },
+  {
+   "seq": 147,
+   "arrivalMs": 70642.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 38399
+   }
+  },
+  {
+   "seq": 148,
+   "arrivalMs": 70651.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 38990
+   }
+  },
+  {
+   "seq": 149,
+   "arrivalMs": 70662.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 39579
+   }
+  },
+  {
+   "seq": 150,
+   "arrivalMs": 70671.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 40172
+   }
+  },
+  {
+   "seq": 151,
+   "arrivalMs": 70682.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 40762
+   }
+  },
+  {
+   "seq": 152,
+   "arrivalMs": 70691.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 41353
+   }
+  },
+  {
+   "seq": 153,
+   "arrivalMs": 70702.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 41943
+   }
+  },
+  {
+   "seq": 154,
+   "arrivalMs": 70710.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 42536
+   }
+  },
+  {
+   "seq": 155,
+   "arrivalMs": 70722.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 43123
+   }
+  },
+  {
+   "seq": 156,
+   "arrivalMs": 70731.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 43716
+   }
+  },
+  {
+   "seq": 157,
+   "arrivalMs": 70742.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 44306
+   }
+  },
+  {
+   "seq": 158,
+   "arrivalMs": 70751.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 44897
+   }
+  },
+  {
+   "seq": 159,
+   "arrivalMs": 70762.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 45487
+   }
+  },
+  {
+   "seq": 160,
+   "arrivalMs": 70771.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 46078
+   }
+  },
+  {
+   "seq": 161,
+   "arrivalMs": 70783.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 46666
+   }
+  },
+  {
+   "seq": 162,
+   "arrivalMs": 70791.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 47259
+   }
+  },
+  {
+   "seq": 163,
+   "arrivalMs": 70801.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 47850
+   }
+  },
+  {
+   "seq": 164,
+   "arrivalMs": 70812.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 48441
+   }
+  },
+  {
+   "seq": 165,
+   "arrivalMs": 70821.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 49032
+   }
+  },
+  {
+   "seq": 166,
+   "arrivalMs": 70832.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 49621
+   }
+  },
+  {
+   "seq": 167,
+   "arrivalMs": 70841.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 50212
+   }
+  },
+  {
+   "seq": 168,
+   "arrivalMs": 70851.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 50804
+   }
+  },
+  {
+   "seq": 169,
+   "arrivalMs": 70862.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 51394
+   }
+  },
+  {
+   "seq": 170,
+   "arrivalMs": 70871.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 51985
+   }
+  },
+  {
+   "seq": 171,
+   "arrivalMs": 70882.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 52575
+   }
+  },
+  {
+   "seq": 172,
+   "arrivalMs": 70891.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 53167
+   }
+  },
+  {
+   "seq": 173,
+   "arrivalMs": 70901.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 53767
+   }
+  },
+  {
+   "seq": 174,
+   "arrivalMs": 70912.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 54347
+   }
+  },
+  {
+   "seq": 175,
+   "arrivalMs": 70922.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 54937
+   }
+  },
+  {
+   "seq": 176,
+   "arrivalMs": 70931.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 55528
+   }
+  },
+  {
+   "seq": 177,
+   "arrivalMs": 70942.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 56119
+   }
+  },
+  {
+   "seq": 178,
+   "arrivalMs": 70951.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 56710
+   }
+  },
+  {
+   "seq": 179,
+   "arrivalMs": 70962.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 57299
+   }
+  },
+  {
+   "seq": 180,
+   "arrivalMs": 70971.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 57892
+   }
+  },
+  {
+   "seq": 181,
+   "arrivalMs": 70981.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 58483
+   }
+  },
+  {
+   "seq": 182,
+   "arrivalMs": 70992.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 59073
+   }
+  },
+  {
+   "seq": 183,
+   "arrivalMs": 71000.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 184,
+   "arrivalMs": 71011.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 185,
+   "arrivalMs": 71020.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 186,
+   "arrivalMs": 71031.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 187,
+   "arrivalMs": 71041.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 188,
+   "arrivalMs": 71050.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 189,
+   "arrivalMs": 71061.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 190,
+   "arrivalMs": 71070.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 191,
+   "arrivalMs": 71081.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 192,
+   "arrivalMs": 71092.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 193,
+   "arrivalMs": 71101.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 194,
+   "arrivalMs": 71111.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 195,
+   "arrivalMs": 71120.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 196,
+   "arrivalMs": 71130.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 197,
+   "arrivalMs": 71141.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 198,
+   "arrivalMs": 71151.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 199,
+   "arrivalMs": 71159.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 200,
+   "arrivalMs": 71170.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 201,
+   "arrivalMs": 71181.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 202,
+   "arrivalMs": 71191.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 203,
+   "arrivalMs": 71200.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 204,
+   "arrivalMs": 71210.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 205,
+   "arrivalMs": 71220.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 206,
+   "arrivalMs": 71231.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 207,
+   "arrivalMs": 71240.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 208,
+   "arrivalMs": 71250.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 59415
+   }
+  },
+  {
+   "seq": 209,
+   "arrivalMs": 71260.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 210,
+   "arrivalMs": 71271.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 211,
+   "arrivalMs": 71279.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 212,
+   "arrivalMs": 71290.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 213,
+   "arrivalMs": 71300.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 214,
+   "arrivalMs": 71311.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 215,
+   "arrivalMs": 71319.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 216,
+   "arrivalMs": 71330.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 217,
+   "arrivalMs": 71341.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 218,
+   "arrivalMs": 71352.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 219,
+   "arrivalMs": 71359.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 220,
+   "arrivalMs": 71370.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 221,
+   "arrivalMs": 71381.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 222,
+   "arrivalMs": 71391.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 223,
+   "arrivalMs": 71400.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 224,
+   "arrivalMs": 71410.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 225,
+   "arrivalMs": 71421.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 226,
+   "arrivalMs": 71431.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 227,
+   "arrivalMs": 71440.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 228,
+   "arrivalMs": 71450.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 229,
+   "arrivalMs": 71460.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 230,
+   "arrivalMs": 71471.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 231,
+   "arrivalMs": 71480.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 232,
+   "arrivalMs": 71491.518,
+   "kind": "burst",
+   "nginx": {
+    "status": 429,
+    "limitReq": "REJECTED",
+    "heldMs": 0
+   }
+  },
+  {
+   "seq": 233,
+   "arrivalMs": 73126.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 58139
+   }
+  },
+  {
+   "seq": 234,
+   "arrivalMs": 73310.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 58557
+   }
+  },
+  {
+   "seq": 235,
+   "arrivalMs": 75890.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 56577
+   }
+  },
+  {
+   "seq": 236,
+   "arrivalMs": 76343.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 56725
+   }
+  },
+  {
+   "seq": 237,
+   "arrivalMs": 76553.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 57114
+   }
+  },
+  {
+   "seq": 238,
+   "arrivalMs": 77933.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 56339
+   }
+  },
+  {
+   "seq": 239,
+   "arrivalMs": 80364.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 54504
+   }
+  },
+  {
+   "seq": 240,
+   "arrivalMs": 80371.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 55097
+   }
+  },
+  {
+   "seq": 241,
+   "arrivalMs": 80683.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 55387
+   }
+  },
+  {
+   "seq": 242,
+   "arrivalMs": 82156.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 54515
+   }
+  },
+  {
+   "seq": 243,
+   "arrivalMs": 82574.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 54697
+   }
+  },
+  {
+   "seq": 244,
+   "arrivalMs": 82851.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 55021
+   }
+  },
+  {
+   "seq": 245,
+   "arrivalMs": 82859.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 55612
+   }
+  },
+  {
+   "seq": 246,
+   "arrivalMs": 82900.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 56173
+   }
+  },
+  {
+   "seq": 247,
+   "arrivalMs": 83865.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 55807
+   }
+  },
+  {
+   "seq": 248,
+   "arrivalMs": 87990.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 52284
+   }
+  },
+  {
+   "seq": 249,
+   "arrivalMs": 94488.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 46385
+   }
+  },
+  {
+   "seq": 250,
+   "arrivalMs": 95189.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 46285
+   }
+  },
+  {
+   "seq": 251,
+   "arrivalMs": 95212.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 46864
+   }
+  },
+  {
+   "seq": 252,
+   "arrivalMs": 95601.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 47075
+   }
+  },
+  {
+   "seq": 253,
+   "arrivalMs": 97150.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 46127
+   }
+  },
+  {
+   "seq": 254,
+   "arrivalMs": 98934.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 44942
+   }
+  },
+  {
+   "seq": 255,
+   "arrivalMs": 99954.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 44523
+   }
+  },
+  {
+   "seq": 256,
+   "arrivalMs": 100215.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 44864
+   }
+  },
+  {
+   "seq": 257,
+   "arrivalMs": 100963.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 44716
+   }
+  },
+  {
+   "seq": 258,
+   "arrivalMs": 101613.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 44667
+   }
+  },
+  {
+   "seq": 259,
+   "arrivalMs": 102598.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 44281
+   }
+  },
+  {
+   "seq": 260,
+   "arrivalMs": 102903.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 44577
+   }
+  },
+  {
+   "seq": 261,
+   "arrivalMs": 105835.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 42247
+   }
+  },
+  {
+   "seq": 262,
+   "arrivalMs": 108083.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 40599
+   }
+  },
+  {
+   "seq": 263,
+   "arrivalMs": 108259.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 41023
+   }
+  },
+  {
+   "seq": 264,
+   "arrivalMs": 108603.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 41279
+   }
+  },
+  {
+   "seq": 265,
+   "arrivalMs": 110668.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 39816
+   }
+  },
+  {
+   "seq": 266,
+   "arrivalMs": 110994.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 40090
+   }
+  },
+  {
+   "seq": 267,
+   "arrivalMs": 113874.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 37811
+   }
+  },
+  {
+   "seq": 268,
+   "arrivalMs": 114599.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 37686
+   }
+  },
+  {
+   "seq": 269,
+   "arrivalMs": 115790.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 37094
+   }
+  },
+  {
+   "seq": 270,
+   "arrivalMs": 117009.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 36477
+   }
+  },
+  {
+   "seq": 271,
+   "arrivalMs": 117251.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 36834
+   }
+  },
+  {
+   "seq": 272,
+   "arrivalMs": 117586.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 37101
+   }
+  },
+  {
+   "seq": 273,
+   "arrivalMs": 117880.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 37406
+   }
+  },
+  {
+   "seq": 274,
+   "arrivalMs": 119030.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 36857
+   }
+  },
+  {
+   "seq": 275,
+   "arrivalMs": 120215.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 36273
+   }
+  },
+  {
+   "seq": 276,
+   "arrivalMs": 120355.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 36733
+   }
+  },
+  {
+   "seq": 277,
+   "arrivalMs": 122531.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 35157
+   }
+  },
+  {
+   "seq": 278,
+   "arrivalMs": 123076.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 35213
+   }
+  },
+  {
+   "seq": 279,
+   "arrivalMs": 123352.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 35539
+   }
+  },
+  {
+   "seq": 280,
+   "arrivalMs": 123924.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 35567
+   }
+  },
+  {
+   "seq": 281,
+   "arrivalMs": 127810.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 32281
+   }
+  },
+  {
+   "seq": 282,
+   "arrivalMs": 128631.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 32061
+   }
+  },
+  {
+   "seq": 283,
+   "arrivalMs": 129611.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 31681
+   }
+  },
+  {
+   "seq": 284,
+   "arrivalMs": 132136.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 29756
+   }
+  },
+  {
+   "seq": 285,
+   "arrivalMs": 135407.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 27088
+   }
+  },
+  {
+   "seq": 286,
+   "arrivalMs": 136835.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 26259
+   }
+  },
+  {
+   "seq": 287,
+   "arrivalMs": 137376.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 26318
+   }
+  },
+  {
+   "seq": 288,
+   "arrivalMs": 138263.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 26032
+   }
+  },
+  {
+   "seq": 289,
+   "arrivalMs": 140575.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 24320
+   }
+  },
+  {
+   "seq": 290,
+   "arrivalMs": 142132.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 23364
+   }
+  },
+  {
+   "seq": 291,
+   "arrivalMs": 143000.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 23096
+   }
+  },
+  {
+   "seq": 292,
+   "arrivalMs": 143428.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 23270
+   }
+  },
+  {
+   "seq": 293,
+   "arrivalMs": 143887.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 23410
+   }
+  },
+  {
+   "seq": 294,
+   "arrivalMs": 145217.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 22681
+   }
+  },
+  {
+   "seq": 295,
+   "arrivalMs": 146046.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 22452
+   }
+  },
+  {
+   "seq": 296,
+   "arrivalMs": 146064.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 23035
+   }
+  },
+  {
+   "seq": 297,
+   "arrivalMs": 147303.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 22396
+   }
+  },
+  {
+   "seq": 298,
+   "arrivalMs": 149643.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 20655
+   }
+  },
+  {
+   "seq": 299,
+   "arrivalMs": 151242.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 19658
+   }
+  },
+  {
+   "seq": 300,
+   "arrivalMs": 153519.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 17981
+   }
+  },
+  {
+   "seq": 301,
+   "arrivalMs": 155933.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 16167
+   }
+  },
+  {
+   "seq": 302,
+   "arrivalMs": 156699.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 16001
+   }
+  },
+  {
+   "seq": 303,
+   "arrivalMs": 158255.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 15046
+   }
+  },
+  {
+   "seq": 304,
+   "arrivalMs": 158732.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 15171
+   }
+  },
+  {
+   "seq": 305,
+   "arrivalMs": 158837.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 15666
+   }
+  },
+  {
+   "seq": 306,
+   "arrivalMs": 159272.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 15831
+   }
+  },
+  {
+   "seq": 307,
+   "arrivalMs": 159645.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 16059
+   }
+  },
+  {
+   "seq": 308,
+   "arrivalMs": 162364.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 13940
+   }
+  },
+  {
+   "seq": 309,
+   "arrivalMs": 163533.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 13371
+   }
+  },
+  {
+   "seq": 310,
+   "arrivalMs": 164312.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 13194
+   }
+  },
+  {
+   "seq": 311,
+   "arrivalMs": 165285.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 12820
+   }
+  },
+  {
+   "seq": 312,
+   "arrivalMs": 165418.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 13289
+   }
+  },
+  {
+   "seq": 313,
+   "arrivalMs": 166183.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 13126
+   }
+  },
+  {
+   "seq": 314,
+   "arrivalMs": 167388.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 12519
+   }
+  },
+  {
+   "seq": 315,
+   "arrivalMs": 167890.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 12618
+   }
+  },
+  {
+   "seq": 316,
+   "arrivalMs": 168172.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 12937
+   }
+  },
+  {
+   "seq": 317,
+   "arrivalMs": 168695.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 13015
+   }
+  },
+  {
+   "seq": 318,
+   "arrivalMs": 169085.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 13225
+   }
+  },
+  {
+   "seq": 319,
+   "arrivalMs": 170242.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 12668
+   }
+  },
+  {
+   "seq": 320,
+   "arrivalMs": 170394.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 13118
+   }
+  },
+  {
+   "seq": 321,
+   "arrivalMs": 170489.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 13624
+   }
+  },
+  {
+   "seq": 322,
+   "arrivalMs": 170863.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 13850
+   }
+  },
+  {
+   "seq": 323,
+   "arrivalMs": 172054.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 13260
+   }
+  },
+  {
+   "seq": 324,
+   "arrivalMs": 173479.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 12435
+   }
+  },
+  {
+   "seq": 325,
+   "arrivalMs": 174557.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 11958
+   }
+  },
+  {
+   "seq": 326,
+   "arrivalMs": 177285.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 9830
+   }
+  },
+  {
+   "seq": 327,
+   "arrivalMs": 177741.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 9975
+   }
+  },
+  {
+   "seq": 328,
+   "arrivalMs": 177770.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 10546
+   }
+  },
+  {
+   "seq": 329,
+   "arrivalMs": 178440.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 10477
+   }
+  },
+  {
+   "seq": 330,
+   "arrivalMs": 179026.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 10492
+   }
+  },
+  {
+   "seq": 331,
+   "arrivalMs": 179224.518,
+   "kind": "steady",
+   "nginx": {
+    "status": 200,
+    "limitReq": "DELAYED",
+    "heldMs": 10894
+   }
+  }
+ ]
+}

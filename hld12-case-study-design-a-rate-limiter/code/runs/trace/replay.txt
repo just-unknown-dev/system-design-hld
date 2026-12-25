@@ -1,0 +1,5 @@
+fixed_window             allowed  224 of 332; Lua vs Python: 0 decisions differ
+sliding_log              allowed  212 of 332; Lua vs Python: 0 decisions differ
+sliding_window_counter   allowed  210 of 332; Lua vs Python: 0 decisions differ
+token_bucket             allowed  283 of 332; Lua vs Python: 0 decisions differ
+leaky_bucket             allowed  283 of 332; Lua vs Python: 0 decisions differ
