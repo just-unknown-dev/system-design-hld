@@ -1,0 +1,27 @@
+moves
+  add mod: moved 799,777
+  add ring-1: moved 80,791
+  add ring-10: moved 267,283
+  add ring-100: moved 211,363
+  add ring-1000: moved 205,064
+  remove mod: moved 749,847
+  remove ring-1: moved 349,838
+  remove ring-10: moved 152,354
+  remove ring-100: moved 255,018
+  remove ring-1000: moved 260,650
+spread
+  spread 1: busiest/fair median 1.912
+  spread 2: busiest/fair median 1.654
+  spread 4: busiest/fair median 1.520
+  spread 8: busiest/fair median 1.343
+  spread 10: busiest/fair median 1.310
+  spread 16: busiest/fair median 1.229
+  spread 32: busiest/fair median 1.180
+  spread 64: busiest/fair median 1.121
+  spread 100: busiest/fair median 1.099
+  spread 128: busiest/fair median 1.078
+  spread 160: busiest/fair median 1.079
+  spread 256: busiest/fair median 1.059
+  spread 512: busiest/fair median 1.041
+  spread 1000: busiest/fair median 1.036
+done in 22.5 s

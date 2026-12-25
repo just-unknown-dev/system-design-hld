@@ -1,0 +1,24 @@
+ Container hld16-k6-run-252f682dfce4 Creating 
+ Container hld16-k6-run-252f682dfce4 Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=1.02ms   min=359.05µs med=813.17µs p(90)=1.06ms p(95)=1.17ms p(99)=1.59ms p(99.9)=31.75ms max=252.06ms
+      { expected_response:true }...: avg=1.02ms   min=359.05µs med=813.17µs p(90)=1.06ms p(95)=1.17ms p(99)=1.59ms p(99.9)=31.75ms max=252.06ms
+    http_req_failed................: 0.00%  0 out of 11001
+    http_reqs......................: 11001  98.430372/s
+
+    EXECUTION
+    iteration_duration.............: avg=498.73ms min=1.4ms    med=346.73ms p(90)=1.15s  p(95)=1.52s  p(99)=2.26s  p(99.9)=3.45s   max=4.29s   
+    iterations.....................: 11001  98.430372/s
+    vus............................: 7      min=7          max=62 
+    vus_max........................: 400    min=400        max=400
+
+    NETWORK
+    data_received..................: 86 MB  772 kB/s
+    data_sent......................: 1.0 MB 9.1 kB/s
+
+
+

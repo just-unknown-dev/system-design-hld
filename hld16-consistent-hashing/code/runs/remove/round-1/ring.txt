@@ -1,0 +1,24 @@
+ Container hld16-k6-run-19a421e80b1a Creating 
+ Container hld16-k6-run-19a421e80b1a Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=1.63ms   min=353.91µs med=821.8µs  p(90)=1.17ms p(95)=11.6ms p(99)=17.37ms p(99.9)=23.61ms max=45.02ms
+      { expected_response:true }...: avg=1.63ms   min=353.91µs med=821.8µs  p(90)=1.17ms p(95)=11.6ms p(99)=17.37ms p(99.9)=23.61ms max=45.02ms
+    http_req_failed................: 0.00%  0 out of 11001
+    http_reqs......................: 11001  98.058402/s
+
+    EXECUTION
+    iteration_duration.............: avg=505.86ms min=1.84ms   med=352.27ms p(90)=1.19s  p(95)=1.5s   p(99)=2.29s   p(99.9)=3.33s   max=3.83s  
+    iterations.....................: 11001  98.058402/s
+    vus............................: 1      min=1          max=61 
+    vus_max........................: 400    min=400        max=400
+
+    NETWORK
+    data_received..................: 86 MB  769 kB/s
+    data_sent......................: 1.0 MB 9.0 kB/s
+
+
+

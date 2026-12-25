@@ -1,0 +1,24 @@
+ Container hld16-k6-run-1c5cf2b1c29c Creating 
+ Container hld16-k6-run-1c5cf2b1c29c Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=995.1µs  min=346.25µs med=815.76µs p(90)=1.04ms p(95)=1.15ms p(99)=1.55ms p(99.9)=13.63ms max=252.3ms
+      { expected_response:true }...: avg=995.1µs  min=346.25µs med=815.76µs p(90)=1.04ms p(95)=1.15ms p(99)=1.55ms p(99.9)=13.63ms max=252.3ms
+    http_req_failed................: 0.00%  0 out of 11000
+    http_reqs......................: 11000  97.245514/s
+
+    EXECUTION
+    iteration_duration.............: avg=508.57ms min=888.01µs med=358.35ms p(90)=1.15s  p(95)=1.48s  p(99)=2.23s  p(99.9)=3.55s   max=5.02s  
+    iterations.....................: 11000  97.245514/s
+    vus............................: 1      min=1          max=66 
+    vus_max........................: 400    min=400        max=400
+
+    NETWORK
+    data_received..................: 86 MB  763 kB/s
+    data_sent......................: 1.0 MB 9.0 kB/s
+
+
+

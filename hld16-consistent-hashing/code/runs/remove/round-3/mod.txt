@@ -1,0 +1,24 @@
+ Container hld16-k6-run-f6b86480aacd Creating 
+ Container hld16-k6-run-f6b86480aacd Created 
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=50.34ms  min=337.92µs med=844.7µs  p(90)=16.59ms p(95)=456.98ms p(99)=926.09ms p(99.9)=1.03s max=1.67s
+      { expected_response:true }...: avg=50.34ms  min=337.92µs med=844.7µs  p(90)=16.59ms p(95)=456.98ms p(99)=926.09ms p(99.9)=1.03s max=1.67s
+    http_req_failed................: 0.00%  0 out of 11001
+    http_reqs......................: 11001  97.169553/s
+
+    EXECUTION
+    iteration_duration.............: avg=548.96ms min=670.32µs med=386.59ms p(90)=1.23s   p(95)=1.59s    p(99)=2.36s    p(99.9)=3.71s max=4.98s
+    iterations.....................: 11001  97.169553/s
+    vus............................: 1      min=1          max=110
+    vus_max........................: 400    min=400        max=400
+
+    NETWORK
+    data_received..................: 86 MB  762 kB/s
+    data_sent......................: 1.0 MB 8.9 kB/s
+
+
+

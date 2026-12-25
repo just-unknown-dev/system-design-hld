@@ -1,0 +1,12 @@
+{
+ "warm": {
+  "keys": 2400,
+  "computeS": 39.353,
+  "bytes": 18471582
+ },
+ "db": {
+  "calls": 2400,
+  "totalMs": 329251.63
+ },
+ "perSecond": 60.99
+}

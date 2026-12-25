@@ -1,0 +1,121 @@
+# HLD16: consistent hashing. The booking service's day view (HLD04's query) cached on a tier of Redis nodes, with the
+# app choosing the node for each answer itself. The service's settings (see app/service.py):
+#   ROUTING=mod|ring   hash % N, or a consistent-hash ring       VNODES=100   points per node on the ring
+#   REPLICAS=1|3       copies of each answer                     NODES=cache-1,cache-2,cache-3,cache-4   the tier
+#   Example: ROUTING=mod docker compose up -d --wait db cache-1 cache-2 cache-3 cache-4 cache-5 app
+#   docker compose run --rm k6 run reads.js                  the load (load/reads.js)
+#   docker compose run --rm driver python keys.py            a million keys, counted (load/keys.py)
+# Every image is pinned to the exact build used for the video. Keep the episode folders side by side: the schema comes
+# from HLD01's folder, the busy office from HLD04's, and the app image from HLD03's (Python 3.14 + psycopg + redis-py).
+name: hld16
+
+x-cache: &cache
+  # Redis 8.12.2, one cache node (in memory only: nothing saved to disk)
+  image: redis:alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
+  command: ["redis-server", "--save", "", "--appendonly", "no"]
+  cpus: 0.5
+  mem_limit: 128m
+  healthcheck:
+    test: ["CMD", "redis-cli", "ping"]
+    interval: 1s
+    retries: 30
+
+services:
+  base01:
+    # HLD01's booking service image (hld01-app), which HLD03's builds on: docker compose build base01
+    build: ../../hld01-what-is-high-level-design/code/app
+    image: hld01-app
+    profiles: ["build"]
+
+  base03:
+    # HLD03's image (hld03-app = hld01-app + the Redis client), which ours runs on: docker compose build base03
+    build: ../../hld03-scaling-101-vertical-horizontal-and-stateless/code/app
+    image: hld03-app
+    profiles: ["build"]
+
+  db:
+    # PostgreSQL 16.8: HLD01's schema and HLD04's busy office; pg_stat_statements counts every query it runs
+    image: postgres:16.8-alpine@sha256:3b057e1c2c6dfee60a30950096f3fab33be141dbb0fdd7af3d477083de94166c
+    command: ["postgres", "-c", "shared_preload_libraries=pg_stat_statements"]
+    cpus: 1
+    mem_limit: 1g
+    environment:
+      POSTGRES_PASSWORD: hld16-local-only
+      POSTGRES_DB: booking
+    volumes:
+      - ../../hld01-what-is-high-level-design/code/db/schema.sql:/docker-entrypoint-initdb.d/1-schema.sql:ro
+      - ../../hld04-latency-throughput-and-availability/code/db/seed.sql:/docker-entrypoint-initdb.d/2-seed.sql:ro
+      - ./db/stats.sql:/docker-entrypoint-initdb.d/3-stats.sql:ro
+    tmpfs:
+      - /var/lib/postgresql/data   # a fresh, empty database every time it starts
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "booking"]  # over TCP: ready once seeded
+      interval: 1s
+      retries: 30
+
+  # The cache tier: four nodes, and a fifth that starts empty and joins when told to (POST /nodes)
+  cache-1: *cache
+  cache-2: *cache
+  cache-3: *cache
+  cache-4: *cache
+  cache-5: *cache
+
+  app:
+    # Our service (app/service.py + app/ring.py) on HLD03's image, one copy
+    image: hld03-app
+    hostname: app
+    cpus: 2
+    mem_limit: 512m
+    volumes:
+      - ./app:/app/hld16:ro
+      - snap:/snap
+    working_dir: /app/hld16
+    command: ["python", "service.py"]
+    environment:
+      DATABASE_URL: postgresql://postgres:hld16-local-only@db/booking
+      PYTHONPATH: /app/hld16:/app/lld01:/app
+      ROUTING: ${ROUTING:-ring}
+      VNODES: ${VNODES:-100}
+      REPLICAS: ${REPLICAS:-1}
+      NODES: ${NODES:-cache-1,cache-2,cache-3,cache-4}
+      DB_POOL: ${DB_POOL:-10}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 1s
+      retries: 30
+    depends_on:
+      db:
+        condition: service_healthy
+      cache-1:
+        condition: service_healthy
+      cache-2:
+        condition: service_healthy
+      cache-3:
+        condition: service_healthy
+      cache-4:
+        condition: service_healthy
+
+  driver:
+    # Python 3.14 for the key counts (load/keys.py imports app/ring.py, the service's own routing code)
+    image: python:3.14-slim@sha256:930e1abba7c4e8f96ed93e8012c35d174d7732752731bbd5e8e757d7ec6f3966
+    profiles: ["load"]
+    cpus: 2
+    mem_limit: 1g
+    volumes:
+      - ./load:/load:ro
+      - ./app:/app:ro
+      - ./runs:/runs
+    working_dir: /load
+
+  k6:
+    # k6 2.3.0, the load generator (only runs when asked: docker compose run --rm k6 ...)
+    image: grafana/k6@sha256:3e4186aea62e11a45560bfc51e19eeafe82fc07ce069c78aff44b7ff893d9a5e
+    profiles: ["load"]
+    mem_limit: 1g
+    volumes:
+      - ./load:/load:ro
+      - ./runs:/runs
+    working_dir: /load
+
+volumes:
+  snap:   # the 2,400 answers, computed once per stack (POST /warm), reused to fill the cache for every run
