@@ -1,0 +1,76 @@
+{
+ "model": "ours (lsm_model.py): counts only, not a database's numbers",
+ "n": 1000000,
+ "memtable": 10000,
+ "fanout": 4,
+ "bloomBits": 10,
+ "bloomHashes": 7,
+ "flushes": 100,
+ "merges": 32,
+ "entriesWritten": 3600000,
+ "writeAmplification": 3.6,
+ "runs": [
+  {
+   "tier": 3,
+   "entries": 640000
+  },
+  {
+   "tier": 2,
+   "entries": 160000
+  },
+  {
+   "tier": 2,
+   "entries": 160000
+  },
+  {
+   "tier": 1,
+   "entries": 40000
+  }
+ ],
+ "memtableLeft": 0,
+ "reads": {
+  "present": {
+   "reads": 100000,
+   "runsSearchedTotal": 339990,
+   "runsSearchedMean": 3.4,
+   "runsSearchedMax": 4,
+   "histogram": {
+    "1": 3939,
+    "2": 16223,
+    "3": 15747,
+    "4": 64091
+   }
+  },
+  "present-bloom": {
+   "reads": 100000,
+   "runsSearchedTotal": 101916,
+   "runsSearchedMean": 1.019,
+   "runsSearchedMax": 3,
+   "histogram": {
+    "1": 98097,
+    "2": 1890,
+    "3": 13
+   }
+  },
+  "missing": {
+   "reads": 100000,
+   "runsSearchedTotal": 400000,
+   "runsSearchedMean": 4.0,
+   "runsSearchedMax": 4,
+   "histogram": {
+    "4": 100000
+   }
+  },
+  "missing-bloom": {
+   "reads": 100000,
+   "runsSearchedTotal": 3195,
+   "runsSearchedMean": 0.032,
+   "runsSearchedMax": 2,
+   "histogram": {
+    "0": 96858,
+    "1": 3089,
+    "2": 53
+   }
+  }
+ }
+}

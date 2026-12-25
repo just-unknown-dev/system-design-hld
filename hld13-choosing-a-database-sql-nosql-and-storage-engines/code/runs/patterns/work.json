@@ -1,0 +1,218 @@
+{
+ "postgres": {
+  "by_id": "Index Scan using bookings_pkey on bookings (actual time=0.074..0.075 rows=1 loops=1)\n  Index Cond: (id = 597249)\n  Buffers: shared read=4\nPlanning Time: 0.048 ms\nExecution Time: 0.095 ms",
+  "user": "Limit (actual time=0.026..0.084 rows=20 loops=1)\n  Buffers: shared hit=72 read=11\n  ->  Nested Loop (actual time=0.026..0.082 rows=20 loops=1)\n        Buffers: shared hit=72 read=11\n        ->  Index Scan Backward using bookings_user_start on bookings b (actual time=0.017..0.052 rows=20 loops=1)\n              Index Cond: ((user_id = '8707'::smallint) AND (lower(during) < '2026-11-09 00:00:00'::timestamp without time zone))\n              Buffers: shared hit=12 read=11\n        ->  Index Scan using rooms_pkey on rooms r (actual time=0.001..0.001 rows=1 loops=20)\n              Index Cond: (id = b.room_id)\n              Buffers: shared hit=60\nPlanning:\n  Buffers: shared hit=6\nPlanning Time: 0.177 ms\nExecution Time: 0.114 ms",
+  "free": "Merge Anti Join (actual time=7.998..8.277 rows=339 loops=1)\n  Merge Cond: (r.id = b.room_id)\n  Buffers: shared hit=1063\n  ->  Index Scan using rooms_pkey on rooms r (actual time=0.007..0.104 rows=1000 loops=1)\n        Buffers: shared hit=11\n  ->  Sort (actual time=7.979..8.007 rows=724 loops=1)\n        Sort Key: b.room_id\n        Sort Method: quicksort  Memory: 25kB\n        Buffers: shared hit=1052\n        ->  Index Only Scan using no_overlap on bookings b (actual time=0.159..7.907 rows=724 loops=1)\n              Index Cond: (during && '[\"2026-11-10 10:00:00\",\"2026-11-10 11:00:00\")'::tsrange)\n              Heap Fetches: 0\n              Buffers: shared hit=1052\nPlanning:\n  Buffers: shared hit=6\nPlanning Time: 0.134 ms\nExecution Time: 8.325 ms"
+ },
+ "mongo": {
+  "by_id": {
+   "nReturned": 1,
+   "totalKeysExamined": 1,
+   "totalDocsExamined": 1,
+   "executionTimeMillis": 0,
+   "winningPlan": [
+    "EXPRESS_IXSCAN"
+   ]
+  },
+  "user": {
+   "nReturned": 20,
+   "totalKeysExamined": 20,
+   "totalDocsExamined": 20,
+   "executionTimeMillis": 0,
+   "winningPlan": [
+    "LIMIT",
+    "FETCH",
+    "IXSCAN"
+   ]
+  },
+  "free": {
+   "nReturned": 724,
+   "totalKeysExamined": 727,
+   "totalDocsExamined": 724,
+   "executionTimeMillis": 0,
+   "winningPlan": [
+    "FETCH",
+    "IXSCAN"
+   ]
+  },
+  "free-naive": {
+   "nReturned": 724,
+   "totalKeysExamined": 4741,
+   "totalDocsExamined": 724,
+   "executionTimeMillis": 4,
+   "winningPlan": [
+    "FETCH",
+    "IXSCAN"
+   ]
+  },
+  "user-lookup": {
+   "explainKeys": [
+    "$clusterTime",
+    "command",
+    "executionStats",
+    "explainVersion",
+    "ok",
+    "operationTime",
+    "queryPlanner",
+    "queryShapeHash",
+    "serverInfo",
+    "serverParameters"
+   ],
+   "nReturned": 20,
+   "totalKeysExamined": 40,
+   "totalDocsExamined": 40,
+   "executionTimeMillis": 0,
+   "executionStages": [
+    {
+     "stage": "project",
+     "nReturned": 20
+    },
+    {
+     "stage": "nlj",
+     "nReturned": 20,
+     "totalDocsExamined": 40,
+     "totalKeysExamined": 40
+    },
+    {
+     "stage": "project",
+     "nReturned": 20
+    },
+    {
+     "stage": "limit",
+     "nReturned": 20
+    },
+    {
+     "stage": "project",
+     "nReturned": 20
+    },
+    {
+     "stage": "fetch",
+     "nReturned": 20
+    },
+    {
+     "stage": "ixseek",
+     "indexName": "user_start",
+     "nReturned": 20
+    },
+    {
+     "stage": "limit",
+     "nReturned": 20
+    },
+    {
+     "stage": "union",
+     "nReturned": 20
+    },
+    {
+     "stage": "project",
+     "nReturned": 20
+    },
+    {
+     "stage": "group",
+     "nReturned": 20
+    },
+    {
+     "stage": "filter",
+     "nReturned": 20
+    },
+    {
+     "stage": "fetch",
+     "nReturned": 20
+    },
+    {
+     "stage": "nlj",
+     "nReturned": 20,
+     "totalDocsExamined": 0,
+     "totalKeysExamined": 20
+    },
+    {
+     "stage": "project",
+     "nReturned": 20
+    },
+    {
+     "stage": "unwind",
+     "nReturned": 20
+    },
+    {
+     "stage": "project",
+     "nReturned": 20
+    },
+    {
+     "stage": "limit",
+     "nReturned": 20
+    },
+    {
+     "stage": "coscan",
+     "nReturned": 20
+    },
+    {
+     "stage": "ixseek",
+     "indexName": "_id_",
+     "nReturned": 20
+    },
+    {
+     "stage": "project",
+     "nReturned": 0
+    },
+    {
+     "stage": "limit",
+     "nReturned": 0
+    },
+    {
+     "stage": "coscan",
+     "nReturned": 0
+    }
+   ],
+   "winningPlan": [
+    {
+     "stage": "EQ_LOOKUP",
+     "strategy": "IndexedLoopJoin",
+     "indexName": "_id_",
+     "foreignCollection": "booking.rooms"
+    },
+    {
+     "stage": "LIMIT"
+    },
+    {
+     "stage": "PROJECTION_SIMPLE"
+    },
+    {
+     "stage": "FETCH"
+    },
+    {
+     "stage": "IXSCAN",
+     "indexName": "user_start"
+    }
+   ]
+  }
+ },
+ "redis": {
+  "by_id": {
+   "roundTrips": 1,
+   "commands": {
+    "hgetall": 1
+   },
+   "commandCount": 1
+  },
+  "user": {
+   "roundTrips": 3,
+   "commands": {
+    "zrevrangebyscore": 1,
+    "hgetall": 20,
+    "hmget": 20
+   },
+   "commandCount": 41
+  },
+  "free": {
+   "roundTrips": 2,
+   "commands": {
+    "sdiff": 1,
+    "hmget": 1
+   },
+   "commandCount": 2
+  }
+ },
+ "answers": {
+  "freeTomorrow": 339,
+  "userRows": 20
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "calls": 40,
+ "variants": {
+  "titles": "FT.SEARCH bookings_title @title:offsite LIMIT 0 10000 RETURN 1 title",
+  "keys": "FT.SEARCH bookings_title @title:offsite NOCONTENT LIMIT 0 10000",
+  "count": "FT.SEARCH bookings_title @title:offsite LIMIT 0 0"
+ },
+ "protocol": null,
+ "setup": {
+  "buildMs": 57366.2,
+  "command": "FT.CREATE bookings_title ON HASH PREFIX 1 booking: SCHEMA title TEXT",
+  "info": {
+   "num_docs": 1017941,
+   "num_terms": 211,
+   "num_records": 3926391,
+   "inverted_sz_mb": 25.966793060302734,
+   "doc_table_size_mb": 85.20336151123047,
+   "offset_vectors_sz_mb": 3.900136947631836,
+   "key_table_size_mb": 0.0,
+   "total_index_memory_sz_mb": 115.08013153076172,
+   "hash_indexing_failures": 0
+  },
+  "usedMemoryBytes": 572522896
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "variant": "titles",
+   "clientMedMs": 10.578,
+   "clientMinMs": 8.858,
+   "serverMsPerCall": 2.682
+  },
+  {
+   "round": 1,
+   "variant": "keys",
+   "clientMedMs": 4.491,
+   "clientMinMs": 4.119,
+   "serverMsPerCall": 0.752
+  },
+  {
+   "round": 1,
+   "variant": "count",
+   "clientMedMs": 0.318,
+   "clientMinMs": 0.274,
+   "serverMsPerCall": 0.185
+  },
+  {
+   "round": 2,
+   "variant": "keys",
+   "clientMedMs": 5.339,
+   "clientMinMs": 4.136,
+   "serverMsPerCall": 1.155
+  },
+  {
+   "round": 2,
+   "variant": "count",
+   "clientMedMs": 0.545,
+   "clientMinMs": 0.438,
+   "serverMsPerCall": 0.314
+  },
+  {
+   "round": 2,
+   "variant": "titles",
+   "clientMedMs": 10.605,
+   "clientMinMs": 8.549,
+   "serverMsPerCall": 2.639
+  },
+  {
+   "round": 3,
+   "variant": "count",
+   "clientMedMs": 0.303,
+   "clientMinMs": 0.275,
+   "serverMsPerCall": 0.184
+  },
+  {
+   "round": 3,
+   "variant": "titles",
+   "clientMedMs": 8.409,
+   "clientMinMs": 7.761,
+   "serverMsPerCall": 2.031
+  },
+  {
+   "round": 3,
+   "variant": "keys",
+   "clientMedMs": 4.252,
+   "clientMinMs": 3.855,
+   "serverMsPerCall": 0.748
+  }
+ ]
+}

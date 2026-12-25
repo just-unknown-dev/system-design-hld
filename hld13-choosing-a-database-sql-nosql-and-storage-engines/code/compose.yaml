@@ -1,0 +1,93 @@
+# HLD13: the same million bookings in three databases: Postgres (tables), MongoDB (documents), Redis (keys).
+# Each store gets the same CPUs and memory; a Python driver (our code in app/) asks them the same questions.
+#   docker compose build base01 && docker compose build base03 && docker compose build driver   (once)
+#   docker compose up -d --wait postgres mongo redis
+#   docker compose run --rm driver python load.py               loads the same data into all three (2-3 minutes)
+#   docker compose run --rm driver python patterns.py --rounds 1 the three questions, timed in each store
+#   docker compose down -v                                       when you're done (deletes the data)
+# Every image is pinned to the exact build used for the video. Keep the episode folders side by side: the driver's
+# image builds on HLD03's (Python 3.14 + psycopg + redis-py), which builds on HLD01's.
+name: hld13
+
+services:
+  base01:
+    # HLD01's booking service image (hld01-app), which HLD03's builds on: docker compose build base01
+    build: ../../hld01-what-is-high-level-design/code/app
+    image: hld01-app
+    profiles: ["build"]
+
+  base03:
+    # HLD03's image (hld03-app = hld01-app + the Redis client), which ours builds on: docker compose build base03
+    build: ../../hld03-scaling-101-vertical-horizontal-and-stateless/code/app
+    image: hld03-app
+    profiles: ["build"]
+
+  postgres:
+    # PostgreSQL 16.8: tables, joins, constraints. Data on a volume (a disk), deleted by `down -v`
+    image: postgres:16.8-alpine@sha256:3b057e1c2c6dfee60a30950096f3fab33be141dbb0fdd7af3d477083de94166c
+    cpus: 2
+    mem_limit: 1g
+    shm_size: 256m
+    environment:
+      POSTGRES_PASSWORD: hld13-local-only
+      POSTGRES_DB: booking
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "booking"]
+      interval: 1s
+      retries: 60
+
+  mongo:
+    # MongoDB 8.3.18: documents. A one-member replica set, because MongoDB's multi-document transactions need one;
+    # its cache (WiredTiger) capped at 0.25 GB to fit the laptop. The health check starts the replica set once.
+    image: mongo:8.3.18@sha256:34be06c7f5c32c92e765027e9a06b6dd7765906e724a809e3e988155695bf236
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--wiredTigerCacheSizeGB", "0.25", "--quiet"]
+    cpus: 2
+    mem_limit: 1g
+    volumes:
+      - mongodata:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval",
+             "try { rs.status().ok } catch (e) { rs.initiate({_id: 'rs0', members: [{_id: 0, host: 'mongo:27017'}]}).ok }"]
+      interval: 2s
+      retries: 60
+
+  redis:
+    # Redis 8.12.2: keys in memory (nothing saved to disk here)
+    image: redis:alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    cpus: 2
+    mem_limit: 1g
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 1s
+      retries: 30
+
+  driver:
+    # Our code (app/*.py) on HLD03's image + PyMongo: loads the data and asks the questions, one at a time
+    build: ./app
+    image: hld13-app
+    profiles: ["run"]
+    cpus: 2
+    mem_limit: 1g
+    volumes:
+      - ./app:/app/hld13:ro
+      - ./db:/db:ro
+      - ./runs:/runs
+    working_dir: /app/hld13
+    environment:
+      DATABASE_URL: postgresql://postgres:hld13-local-only@postgres/booking
+      MONGO_URL: mongodb://mongo:27017/?replicaSet=rs0
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mongo:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  mongodata:

@@ -1,0 +1,75 @@
+{
+ "postgres": {
+  "rowsS": 34.7,
+  "indexesS": 23.7
+ },
+ "mongo": {
+  "rowsS": 7.2,
+  "indexesS": 2.8
+ },
+ "redis": {
+  "rowsS": 39.8
+ },
+ "sizes": {
+  "postgres": {
+   "tables": {
+    "rooms": {
+     "rows": 1000,
+     "tableBytes": 98304,
+     "indexBytes": 90112
+    },
+    "users": {
+     "rows": 20000,
+     "tableBytes": 1130496,
+     "indexBytes": 466944
+    },
+    "bookings": {
+     "rows": 1017941,
+     "tableBytes": 93511680,
+     "indexBytes": 152264704
+    }
+   },
+   "totalBytes": 247562240,
+   "databaseBytes": 255963619
+  },
+  "mongo": {
+   "collections": {
+    "rooms": {
+     "count": 1000,
+     "dataBytes": 60900,
+     "storageBytes": 36864,
+     "indexBytes": 40960
+    },
+    "users": {
+     "count": 20000,
+     "dataBytes": 1056637,
+     "storageBytes": 462848,
+     "indexBytes": 528384
+    },
+    "bookings": {
+     "count": 1017941,
+     "dataBytes": 147158640,
+     "storageBytes": 45572096,
+     "indexBytes": 64462848
+    }
+   },
+   "dataBytes": 148276177.0,
+   "storageBytes": 46075904.0,
+   "indexBytes": 65036288.0
+  },
+  "redis": {
+   "keys": 1063641,
+   "usedMemoryBytes": 237403656,
+   "datasetBytes": 176646328,
+   "keysByKind": {
+    "booking:*": 1017941,
+    "user:*:bookings": 20000,
+    "user:*": 20000,
+    "busy:*": 4698,
+    "room:*": 1000,
+    "room:names": 1,
+    "rooms": 1
+   }
+  }
+ }
+}

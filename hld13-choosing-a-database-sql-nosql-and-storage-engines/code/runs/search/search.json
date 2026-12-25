@@ -1,0 +1,569 @@
+{
+ "bookings_10k": {
+  "rows": 10000,
+  "tableBytes": 958464,
+  "ginBytes": 98304,
+  "ginBuildMs": [
+   27.9,
+   26.7,
+   33.7
+  ]
+ },
+ "bookings_100k": {
+  "rows": 100000,
+  "tableBytes": 9478144,
+  "ginBytes": 786432,
+  "ginBuildMs": [
+   259.3,
+   259.4,
+   307.6
+  ]
+ },
+ "bookings": {
+  "rows": 1017941,
+  "tableBytes": 93093888,
+  "ginBytes": 6258688,
+  "ginBuildMs": [
+   2778.0,
+   2661.0,
+   2675.3
+  ]
+ },
+ "mongoTextIndex": {
+  "buildMs": 3742.4,
+  "bytes": 23851008
+ },
+ "redisSearch": {
+  "buildMs": 51248.2,
+  "command": "FT.CREATE bookings_title ON HASH PREFIX 1 booking: SCHEMA title TEXT",
+  "info": {
+   "num_docs": 1017941,
+   "num_terms": 211,
+   "num_records": 3926391,
+   "inverted_sz_mb": 25.960845947265625,
+   "doc_table_size_mb": 85.20336151123047,
+   "offset_vectors_sz_mb": 3.900136947631836,
+   "key_table_size_mb": 0.0,
+   "total_index_memory_sz_mb": 115.07418060302734,
+   "hash_indexing_failures": 0
+  },
+  "usedMemoryBytes": 572325144,
+  "usedMemoryBeforeBytes": 226773496
+ },
+ "same": {
+  "bookings_10k": {
+   "like": 6,
+   "fts": 6,
+   "identical": true
+  },
+  "bookings_100k": {
+   "like": 80,
+   "fts": 80,
+   "identical": true
+  },
+  "bookings": {
+   "like": 1001,
+   "fts": 1001,
+   "identical": true
+  },
+  "mongo": {
+   "regex": 1001,
+   "text": 1001,
+   "identical": true,
+   "sameAsPostgres": true
+  },
+  "redis": {
+   "total": 1001,
+   "returned": 1001,
+   "sameAsPostgres": true,
+   "shape": "dict"
+  }
+ },
+ "plans": {
+  "like:bookings_10k": {
+   "text": [
+    "Seq Scan on bookings_10k  (cost=0.00..237.00 rows=1 width=29) (actual time=0.024..0.690 rows=6 loops=1)",
+    "  Filter: (title ~~ '%offsite%'::text)",
+    "  Rows Removed by Filter: 9994",
+    "  Buffers: shared hit=112",
+    "Planning Time: 0.095 ms",
+    "Execution Time: 0.697 ms"
+   ],
+   "json": {
+    "Plan": {
+     "Node Type": "Seq Scan",
+     "Parallel Aware": false,
+     "Async Capable": false,
+     "Relation Name": "bookings_10k",
+     "Alias": "bookings_10k",
+     "Startup Cost": 0.0,
+     "Total Cost": 237.0,
+     "Plan Rows": 1,
+     "Plan Width": 29,
+     "Actual Startup Time": 0.022,
+     "Actual Total Time": 0.697,
+     "Actual Rows": 6,
+     "Actual Loops": 1,
+     "Filter": "(title ~~ '%offsite%'::text)",
+     "Rows Removed by Filter": 9994,
+     "Shared Hit Blocks": 112,
+     "Shared Read Blocks": 0,
+     "Shared Dirtied Blocks": 0,
+     "Shared Written Blocks": 0,
+     "Local Hit Blocks": 0,
+     "Local Read Blocks": 0,
+     "Local Dirtied Blocks": 0,
+     "Local Written Blocks": 0,
+     "Temp Read Blocks": 0,
+     "Temp Written Blocks": 0
+    },
+    "Planning": {
+     "Shared Hit Blocks": 0,
+     "Shared Read Blocks": 0,
+     "Shared Dirtied Blocks": 0,
+     "Shared Written Blocks": 0,
+     "Local Hit Blocks": 0,
+     "Local Read Blocks": 0,
+     "Local Dirtied Blocks": 0,
+     "Local Written Blocks": 0,
+     "Temp Read Blocks": 0,
+     "Temp Written Blocks": 0
+    },
+    "Planning Time": 0.071,
+    "Triggers": [],
+    "Execution Time": 0.701
+   }
+  },
+  "fts:bookings_10k": {
+   "text": [
+    "Bitmap Heap Scan on bookings_10k  (cost=8.57..29.98 rows=6 width=29) (actual time=0.011..0.015 rows=6 loops=1)",
+    "  Recheck Cond: (to_tsvector('english'::regconfig, title) @@ '''offsit'''::tsquery)",
+    "  Heap Blocks: exact=6",
+    "  Buffers: shared hit=9",
+    "  ->  Bitmap Index Scan on bookings_10k_title_fts  (cost=0.00..8.57 rows=6 width=0) (actual time=0.007..0.008 rows=6 loops=1)",
+    "        Index Cond: (to_tsvector('english'::regconfig, title) @@ '''offsit'''::tsquery)",
+    "        Buffers: shared hit=3",
+    "Planning:",
+    "  Buffers: shared hit=1",
+    "Planning Time: 0.068 ms",
+    "Execution Time: 0.022 ms"
+   ],
+   "json": {
+    "Plan": {
+     "Node Type": "Bitmap Heap Scan",
+     "Parallel Aware": false,
+     "Async Capable": false,
+     "Relation Name": "bookings_10k",
+     "Alias": "bookings_10k",
+     "Startup Cost": 8.57,
+     "Total Cost": 29.98,
+     "Plan Rows": 6,
+     "Plan Width": 29,
+     "Actual Startup Time": 0.006,
+     "Actual Total Time": 0.01,
+     "Actual Rows": 6,
+     "Actual Loops": 1,
+     "Recheck Cond": "(to_tsvector('english'::regconfig, title) @@ '''offsit'''::tsquery)",
+     "Rows Removed by Index Recheck": 0,
+     "Exact Heap Blocks": 6,
+     "Lossy Heap Blocks": 0,
+     "Shared Hit Blocks": 9,
+     "Shared Read Blocks": 0,
+     "Shared Dirtied Blocks": 0,
+     "Shared Written Blocks": 0,
+     "Local Hit Blocks": 0,
+     "Local Read Blocks": 0,
+     "Local Dirtied Blocks": 0,
+     "Local Written Blocks": 0,
+     "Temp Read Blocks": 0,
+     "Temp Written Blocks": 0,
+     "Plans": [
+      {
+       "Node Type": "Bitmap Index Scan",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": false,
+       "Async Capable": false,
+       "Index Name": "bookings_10k_title_fts",
+       "Startup Cost": 0.0,
+       "Total Cost": 8.57,
+       "Plan Rows": 6,
+       "Plan Width": 0,
+       "Actual Startup Time": 0.004,
+       "Actual Total Time": 0.004,
+       "Actual Rows": 6,
+       "Actual Loops": 1,
+       "Index Cond": "(to_tsvector('english'::regconfig, title) @@ '''offsit'''::tsquery)",
+       "Shared Hit Blocks": 3,
+       "Shared Read Blocks": 0,
+       "Shared Dirtied Blocks": 0,
+       "Shared Written Blocks": 0,
+       "Local Hit Blocks": 0,
+       "Local Read Blocks": 0,
+       "Local Dirtied Blocks": 0,
+       "Local Written Blocks": 0,
+       "Temp Read Blocks": 0,
+       "Temp Written Blocks": 0
+      }
+     ]
+    },
+    "Planning": {
+     "Shared Hit Blocks": 1,
+     "Shared Read Blocks": 0,
+     "Shared Dirtied Blocks": 0,
+     "Shared Written Blocks": 0,
+     "Local Hit Blocks": 0,
+     "Local Read Blocks": 0,
+     "Local Dirtied Blocks": 0,
+     "Local Written Blocks": 0,
+     "Temp Read Blocks": 0,
+     "Temp Written Blocks": 0
+    },
+    "Planning Time": 0.051,
+    "Triggers": [],
+    "Execution Time": 0.141
+   }
+  },
+  "like:bookings_100k": {
+   "text": [
+    "Seq Scan on bookings_100k  (cost=0.00..2402.00 rows=370 width=29) (actual time=0.023..7.446 rows=80 loops=1)",
+    "  Filter: (title ~~ '%offsite%'::text)",
+    "  Rows Removed by Filter: 99920",
+    "  Buffers: shared hit=1152",
+    "Planning Time: 0.078 ms",
+    "Execution Time: 7.459 ms"
+   ],
+   "json": {
+    "Plan": {
+     "Node Type": "Seq Scan",
+     "Parallel Aware": false,
+     "Async Capable": false,
+     "Relation Name": "bookings_100k",
+     "Alias": "bookings_100k",
+     "Startup Cost": 0.0,
+     "Total Cost": 2402.0,
+     "Plan Rows": 370,
+     "Plan Width": 29,
+     "Actual Startup Time": 0.025,
+     "Actual Total Time": 7.908,
+     "Actual Rows": 80,
+     "Actual Loops": 1,
+     "Filter": "(title ~~ '%offsite%'::text)",
+     "Rows Removed by Filter": 99920,
+     "Shared Hit Blocks": 1152,
+     "Shared Read Blocks": 0,
+     "Shared Dirtied Blocks": 0,
+     "Shared Written Blocks": 0,
+     "Local Hit Blocks": 0,
+     "Local Read Blocks": 0,
+     "Local Dirtied Blocks": 0,
+     "Local Written Blocks": 0,
+     "Temp Read Blocks": 0,
+     "Temp Written Blocks": 0
+    },
+    "Planning": {
+     "Shared Hit Blocks": 0,
+     "Shared Read Blocks": 0,
+     "Shared Dirtied Blocks": 0,
+     "Shared Written Blocks": 0,
+     "Local Hit Blocks": 0,
+     "Local Read Blocks": 0,
+     "Local Dirtied Blocks": 0,
+     "Local Written Blocks": 0,
+     "Temp Read Blocks": 0,
+     "Temp Written Blocks": 0
+    },
+    "Planning Time": 0.145,
+    "Triggers": [],
+    "Execution Time": 7.923
+   }
+  },
+  "fts:bookings_100k": {
+   "text": [
+    "Bitmap Heap Scan on bookings_100k  (cost=13.23..294.58 rows=83 width=29) (actual time=0.028..0.086 rows=80 loops=1)",
+    "  Recheck Cond: (to_tsvector('english'::regconfig, title) @@ '''offsit'''::tsquery)",
+    "  Heap Blocks: exact=78",
+    "  Buffers: shared hit=81",
+    "  ->  Bitmap Index Scan on bookings_100k_title_fts  (cost=0.00..13.21 rows=83 width=0) (actual time=0.018..0.018 rows=80 loops=1)",
+    "        Index Cond: (to_tsvector('english'::regconfig, title) @@ '''offsit'''::tsquery)",
+    "        Buffers: shared hit=3",
+    "Planning:",
+    "  Buffers: shared hit=1",
+    "Planning Time: 0.104 ms",
+    "Execution Time: 0.106 ms"
+   ],
+   "json": {
+    "Plan": {
+     "Node Type": "Bitmap Heap Scan",
+     "Parallel Aware": false,
+     "Async Capable": false,
+     "Relation Name": "bookings_100k",
+     "Alias": "bookings_100k",
+     "Startup Cost": 13.23,
+     "Total Cost": 294.58,
+     "Plan Rows": 83,
+     "Plan Width": 29,
+     "Actual Startup Time": 0.02,
+     "Actual Total Time": 0.062,
+     "Actual Rows": 80,
+     "Actual Loops": 1,
+     "Recheck Cond": "(to_tsvector('english'::regconfig, title) @@ '''offsit'''::tsquery)",
+     "Rows Removed by Index Recheck": 0,
+     "Exact Heap Blocks": 78,
+     "Lossy Heap Blocks": 0,
+     "Shared Hit Blocks": 81,
+     "Shared Read Blocks": 0,
+     "Shared Dirtied Blocks": 0,
+     "Shared Written Blocks": 0,
+     "Local Hit Blocks": 0,
+     "Local Read Blocks": 0,
+     "Local Dirtied Blocks": 0,
+     "Local Written Blocks": 0,
+     "Temp Read Blocks": 0,
+     "Temp Written Blocks": 0,
+     "Plans": [
+      {
+       "Node Type": "Bitmap Index Scan",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": false,
+       "Async Capable": false,
+       "Index Name": "bookings_100k_title_fts",
+       "Startup Cost": 0.0,
+       "Total Cost": 13.21,
+       "Plan Rows": 83,
+       "Plan Width": 0,
+       "Actual Startup Time": 0.014,
+       "Actual Total Time": 0.014,
+       "Actual Rows": 80,
+       "Actual Loops": 1,
+       "Index Cond": "(to_tsvector('english'::regconfig, title) @@ '''offsit'''::tsquery)",
+       "Shared Hit Blocks": 3,
+       "Shared Read Blocks": 0,
+       "Shared Dirtied Blocks": 0,
+       "Shared Written Blocks": 0,
+       "Local Hit Blocks": 0,
+       "Local Read Blocks": 0,
+       "Local Dirtied Blocks": 0,
+       "Local Written Blocks": 0,
+       "Temp Read Blocks": 0,
+       "Temp Written Blocks": 0
+      }
+     ]
+    },
+    "Planning": {
+     "Shared Hit Blocks": 1,
+     "Shared Read Blocks": 0,
+     "Shared Dirtied Blocks": 0,
+     "Shared Written Blocks": 0,
+     "Local Hit Blocks": 0,
+     "Local Read Blocks": 0,
+     "Local Dirtied Blocks": 0,
+     "Local Written Blocks": 0,
+     "Temp Read Blocks": 0,
+     "Temp Written Blocks": 0
+    },
+    "Planning Time": 0.067,
+    "Triggers": [],
+    "Execution Time": 0.071
+   }
+  },
+  "like:bookings": {
+   "text": [
+    "Gather  (cost=1000.00..18425.08 rows=7663 width=29) (actual time=0.180..32.559 rows=1001 loops=1)",
+    "  Workers Planned: 2",
+    "  Workers Launched: 2",
+    "  Buffers: shared hit=5403 read=5954",
+    "  ->  Parallel Seq Scan on bookings  (cost=0.00..16658.78 rows=3193 width=29) (actual time=0.046..28.025 rows=334 loops=3)",
+    "        Filter: (title ~~ '%offsite%'::text)",
+    "        Rows Removed by Filter: 338980",
+    "        Buffers: shared hit=5403 read=5954",
+    "Planning Time: 0.078 ms",
+    "Execution Time: 32.607 ms"
+   ],
+   "json": {
+    "Plan": {
+     "Node Type": "Gather",
+     "Parallel Aware": false,
+     "Async Capable": false,
+     "Startup Cost": 1000.0,
+     "Total Cost": 18425.08,
+     "Plan Rows": 7663,
+     "Plan Width": 29,
+     "Actual Startup Time": 0.176,
+     "Actual Total Time": 49.629,
+     "Actual Rows": 1001,
+     "Actual Loops": 1,
+     "Workers Planned": 2,
+     "Workers Launched": 2,
+     "Single Copy": false,
+     "Shared Hit Blocks": 5499,
+     "Shared Read Blocks": 5858,
+     "Shared Dirtied Blocks": 0,
+     "Shared Written Blocks": 0,
+     "Local Hit Blocks": 0,
+     "Local Read Blocks": 0,
+     "Local Dirtied Blocks": 0,
+     "Local Written Blocks": 0,
+     "Temp Read Blocks": 0,
+     "Temp Written Blocks": 0,
+     "Plans": [
+      {
+       "Node Type": "Seq Scan",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": true,
+       "Async Capable": false,
+       "Relation Name": "bookings",
+       "Alias": "bookings",
+       "Startup Cost": 0.0,
+       "Total Cost": 16658.78,
+       "Plan Rows": 3193,
+       "Plan Width": 29,
+       "Actual Startup Time": 0.14,
+       "Actual Total Time": 34.302,
+       "Actual Rows": 334,
+       "Actual Loops": 3,
+       "Filter": "(title ~~ '%offsite%'::text)",
+       "Rows Removed by Filter": 338980,
+       "Shared Hit Blocks": 5499,
+       "Shared Read Blocks": 5858,
+       "Shared Dirtied Blocks": 0,
+       "Shared Written Blocks": 0,
+       "Local Hit Blocks": 0,
+       "Local Read Blocks": 0,
+       "Local Dirtied Blocks": 0,
+       "Local Written Blocks": 0,
+       "Temp Read Blocks": 0,
+       "Temp Written Blocks": 0,
+       "Workers": []
+      }
+     ]
+    },
+    "Planning": {
+     "Shared Hit Blocks": 0,
+     "Shared Read Blocks": 0,
+     "Shared Dirtied Blocks": 0,
+     "Shared Written Blocks": 0,
+     "Local Hit Blocks": 0,
+     "Local Read Blocks": 0,
+     "Local Dirtied Blocks": 0,
+     "Local Written Blocks": 0,
+     "Temp Read Blocks": 0,
+     "Temp Written Blocks": 0
+    },
+    "Planning Time": 0.105,
+    "Triggers": [],
+    "Execution Time": 49.68
+   }
+  },
+  "fts:bookings": {
+   "text": [
+    "Bitmap Heap Scan on bookings  (cost=29.67..2963.58 rows=882 width=29) (actual time=0.216..0.965 rows=1001 loops=1)",
+    "  Recheck Cond: (to_tsvector('english'::regconfig, title) @@ '''offsit'''::tsquery)",
+    "  Heap Blocks: exact=965",
+    "  Buffers: shared hit=967",
+    "  ->  Bitmap Index Scan on bookings_title_fts  (cost=0.00..29.45 rows=882 width=0) (actual time=0.140..0.141 rows=1001 loops=1)",
+    "        Index Cond: (to_tsvector('english'::regconfig, title) @@ '''offsit'''::tsquery)",
+    "        Buffers: shared hit=2",
+    "Planning:",
+    "  Buffers: shared hit=1",
+    "Planning Time: 0.117 ms",
+    "Execution Time: 1.024 ms"
+   ],
+   "json": {
+    "Plan": {
+     "Node Type": "Bitmap Heap Scan",
+     "Parallel Aware": false,
+     "Async Capable": false,
+     "Relation Name": "bookings",
+     "Alias": "bookings",
+     "Startup Cost": 29.67,
+     "Total Cost": 2963.58,
+     "Plan Rows": 882,
+     "Plan Width": 29,
+     "Actual Startup Time": 0.21,
+     "Actual Total Time": 0.913,
+     "Actual Rows": 1001,
+     "Actual Loops": 1,
+     "Recheck Cond": "(to_tsvector('english'::regconfig, title) @@ '''offsit'''::tsquery)",
+     "Rows Removed by Index Recheck": 0,
+     "Exact Heap Blocks": 965,
+     "Lossy Heap Blocks": 0,
+     "Shared Hit Blocks": 967,
+     "Shared Read Blocks": 0,
+     "Shared Dirtied Blocks": 0,
+     "Shared Written Blocks": 0,
+     "Local Hit Blocks": 0,
+     "Local Read Blocks": 0,
+     "Local Dirtied Blocks": 0,
+     "Local Written Blocks": 0,
+     "Temp Read Blocks": 0,
+     "Temp Written Blocks": 0,
+     "Plans": [
+      {
+       "Node Type": "Bitmap Index Scan",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": false,
+       "Async Capable": false,
+       "Index Name": "bookings_title_fts",
+       "Startup Cost": 0.0,
+       "Total Cost": 29.45,
+       "Plan Rows": 882,
+       "Plan Width": 0,
+       "Actual Startup Time": 0.143,
+       "Actual Total Time": 0.143,
+       "Actual Rows": 1001,
+       "Actual Loops": 1,
+       "Index Cond": "(to_tsvector('english'::regconfig, title) @@ '''offsit'''::tsquery)",
+       "Shared Hit Blocks": 2,
+       "Shared Read Blocks": 0,
+       "Shared Dirtied Blocks": 0,
+       "Shared Written Blocks": 0,
+       "Local Hit Blocks": 0,
+       "Local Read Blocks": 0,
+       "Local Dirtied Blocks": 0,
+       "Local Written Blocks": 0,
+       "Temp Read Blocks": 0,
+       "Temp Written Blocks": 0
+      }
+     ]
+    },
+    "Planning": {
+     "Shared Hit Blocks": 1,
+     "Shared Read Blocks": 0,
+     "Shared Dirtied Blocks": 0,
+     "Shared Written Blocks": 0,
+     "Local Hit Blocks": 0,
+     "Local Read Blocks": 0,
+     "Local Dirtied Blocks": 0,
+     "Local Written Blocks": 0,
+     "Temp Read Blocks": 0,
+     "Temp Written Blocks": 0
+    },
+    "Planning Time": 0.088,
+    "Triggers": [],
+    "Execution Time": 0.962
+   }
+  },
+  "mongo-regex": {
+   "nReturned": 1001,
+   "totalKeysExamined": 0,
+   "totalDocsExamined": 1017941,
+   "executionTimeMillis": 272,
+   "stages": [
+    "PROJECTION_SIMPLE",
+    "COLLSCAN"
+   ]
+  },
+  "mongo-text": {
+   "nReturned": 1001,
+   "totalKeysExamined": 1001,
+   "totalDocsExamined": 1001,
+   "executionTimeMillis": 3,
+   "stages": [
+    "PROJECTION_SIMPLE",
+    "TEXT_MATCH",
+    "FETCH",
+    "IXSCAN"
+   ]
+  }
+ }
+}

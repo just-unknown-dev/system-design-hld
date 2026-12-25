@@ -1,0 +1,9 @@
+{'round': 1, 'store': 'postgres', 'ms': 1.141, 'changed': 1}
+{'round': 1, 'store': 'mongo', 'ms': 19.116, 'changed': 1025}
+{'round': 1, 'store': 'redis', 'ms': 2.939, 'changed': 2}
+{'round': 2, 'store': 'mongo', 'ms': 12.836, 'changed': 1025}
+{'round': 2, 'store': 'redis', 'ms': 0.376, 'changed': 2}
+{'round': 2, 'store': 'postgres', 'ms': 0.776, 'changed': 1}
+{'round': 3, 'store': 'redis', 'ms': 0.254, 'changed': 2}
+{'round': 3, 'store': 'postgres', 'ms': 0.579, 'changed': 1}
+{'round': 3, 'store': 'mongo', 'ms': 12.698, 'changed': 1025}

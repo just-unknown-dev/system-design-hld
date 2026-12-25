@@ -1,0 +1,22 @@
+{
+ "by_id": {
+  "asked": 200,
+  "answersCompared": 600,
+  "mismatches": 0
+ },
+ "user": {
+  "asked": 200,
+  "answersCompared": 800,
+  "mismatches": 0
+ },
+ "free": {
+  "asked": 50,
+  "answersCompared": 150,
+  "mismatches": 0
+ },
+ "free-naive": {
+  "asked": 10,
+  "answersCompared": 10,
+  "mismatches": 0
+ }
+}

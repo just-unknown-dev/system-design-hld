@@ -1,0 +1,9 @@
+round 1 titles : client median  10.578 ms, Redis itself   2.682 ms a call
+round 1 keys   : client median   4.491 ms, Redis itself   0.752 ms a call
+round 1 count  : client median   0.318 ms, Redis itself   0.185 ms a call
+round 2 keys   : client median   5.339 ms, Redis itself   1.155 ms a call
+round 2 count  : client median   0.545 ms, Redis itself   0.314 ms a call
+round 2 titles : client median  10.605 ms, Redis itself   2.639 ms a call
+round 3 count  : client median   0.303 ms, Redis itself   0.184 ms a call
+round 3 titles : client median   8.409 ms, Redis itself   2.031 ms a call
+round 3 keys   : client median   4.252 ms, Redis itself   0.748 ms a call

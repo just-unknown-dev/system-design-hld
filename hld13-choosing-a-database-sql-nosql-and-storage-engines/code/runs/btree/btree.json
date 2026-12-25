@@ -1,0 +1,338 @@
+{
+ "rows": 100000,
+ "batch": 1000,
+ "indexes": {
+  "0": [],
+  "1": [
+   "(user_id, starts_at)"
+  ],
+  "3": [
+   "(user_id, starts_at)",
+   "(room_id, starts_at)",
+   "(starts_at)"
+  ],
+  "5": [
+   "(user_id, starts_at)",
+   "(room_id, starts_at)",
+   "(starts_at)",
+   "(ends_at)",
+   "(title)"
+  ],
+  "gin": [
+   "USING gin (to_tsvector('english', title))"
+  ]
+ },
+ "reads": {
+  "bookings_pkey": {
+   "level": 2,
+   "levels": 3,
+   "pages": 2794
+  },
+  "bookings_user_start": {
+   "level": 2,
+   "levels": 3,
+   "pages": 3923
+  },
+  "lookup": {
+   "bookingId": 424242,
+   "plan": [
+    "Index Scan using bookings_pkey on bookings (actual time=0.009..0.010 rows=1 loops=1)",
+    "  Index Cond: (id = 424242)",
+    "  Buffers: shared hit=4",
+    "Planning Time: 0.022 ms",
+    "Execution Time: 0.023 ms"
+   ],
+   "pages": 4,
+   "rows": 1017941,
+   "tablePages": 11408
+  },
+  "blockSize": 8192
+ },
+ "runs": [
+  {
+   "round": 1,
+   "setup": "0",
+   "seconds": 1.055,
+   "rowsPerSecond": 94825.5,
+   "walBytes": 17792864,
+   "walBytesStat": 17475760,
+   "walRecords": 200374,
+   "walFpi": 0,
+   "tableBytes": 8617984,
+   "indexBytes": 2260992,
+   "inside": {
+    "seconds": 0.179,
+    "rowsPerSecond": 558877.1,
+    "walBytes": 17792864,
+    "walRecords": 200374,
+    "walFpi": 0
+   }
+  },
+  {
+   "round": 1,
+   "setup": "1",
+   "seconds": 0.907,
+   "rowsPerSecond": 110209.4,
+   "walBytes": 26874640,
+   "walBytesStat": 26530926,
+   "walRecords": 300895,
+   "walFpi": 0,
+   "tableBytes": 8617984,
+   "indexBytes": 6553600,
+   "inside": {
+    "seconds": 0.339,
+    "rowsPerSecond": 294960.3,
+    "walBytes": 26874656,
+    "walRecords": 300895,
+    "walFpi": 0
+   }
+  },
+  {
+   "round": 1,
+   "setup": "3",
+   "seconds": 1.171,
+   "rowsPerSecond": 85394.1,
+   "walBytes": 42958192,
+   "walBytesStat": 42562992,
+   "walRecords": 503647,
+   "walFpi": 0,
+   "tableBytes": 8617984,
+   "indexBytes": 12746752,
+   "inside": {
+    "seconds": 0.581,
+    "rowsPerSecond": 172057.3,
+    "walBytes": 42958208,
+    "walRecords": 503647,
+    "walFpi": 0
+   }
+  },
+  {
+   "round": 1,
+   "setup": "5",
+   "seconds": 1.425,
+   "rowsPerSecond": 70188.9,
+   "walBytes": 58747888,
+   "walBytesStat": 58294280,
+   "walRecords": 709293,
+   "walFpi": 0,
+   "tableBytes": 8617984,
+   "indexBytes": 14647296,
+   "inside": {
+    "seconds": 0.723,
+    "rowsPerSecond": 138316.0,
+    "walBytes": 58747872,
+    "walRecords": 709293,
+    "walFpi": 0
+   }
+  },
+  {
+   "round": 1,
+   "setup": "gin",
+   "seconds": 1.269,
+   "rowsPerSecond": 78810.8,
+   "walBytes": 37816368,
+   "walBytesStat": 37238220,
+   "walRecords": 301379,
+   "walFpi": 69,
+   "tableBytes": 8617984,
+   "indexBytes": 7012352,
+   "inside": {
+    "seconds": 0.586,
+    "rowsPerSecond": 170759.0,
+    "walBytes": 37816384,
+    "walRecords": 301379,
+    "walFpi": 69
+   }
+  },
+  {
+   "round": 2,
+   "setup": "1",
+   "seconds": 1.063,
+   "rowsPerSecond": 94032.5,
+   "walBytes": 26874640,
+   "walBytesStat": 26530926,
+   "walRecords": 300895,
+   "walFpi": 0,
+   "tableBytes": 8617984,
+   "indexBytes": 6553600,
+   "inside": {
+    "seconds": 0.305,
+    "rowsPerSecond": 327944.4,
+    "walBytes": 26874680,
+    "walRecords": 300895,
+    "walFpi": 0
+   }
+  },
+  {
+   "round": 2,
+   "setup": "3",
+   "seconds": 1.092,
+   "rowsPerSecond": 91536.3,
+   "walBytes": 42958192,
+   "walBytesStat": 42562992,
+   "walRecords": 503647,
+   "walFpi": 0,
+   "tableBytes": 8617984,
+   "indexBytes": 12746752,
+   "inside": {
+    "seconds": 0.508,
+    "rowsPerSecond": 196953.9,
+    "walBytes": 42958208,
+    "walRecords": 503647,
+    "walFpi": 0
+   }
+  },
+  {
+   "round": 2,
+   "setup": "5",
+   "seconds": 1.493,
+   "rowsPerSecond": 66964.2,
+   "walBytes": 58747928,
+   "walBytesStat": 58294334,
+   "walRecords": 709294,
+   "walFpi": 0,
+   "tableBytes": 8617984,
+   "indexBytes": 14647296,
+   "inside": {
+    "seconds": 0.817,
+    "rowsPerSecond": 122352.9,
+    "walBytes": 58747912,
+    "walRecords": 709293,
+    "walFpi": 0
+   }
+  },
+  {
+   "round": 2,
+   "setup": "gin",
+   "seconds": 1.301,
+   "rowsPerSecond": 76849.6,
+   "walBytes": 37816368,
+   "walBytesStat": 37238220,
+   "walRecords": 301379,
+   "walFpi": 69,
+   "tableBytes": 8617984,
+   "indexBytes": 7012352,
+   "inside": {
+    "seconds": 0.566,
+    "rowsPerSecond": 176679.7,
+    "walBytes": 37816384,
+    "walRecords": 301379,
+    "walFpi": 69
+   }
+  },
+  {
+   "round": 2,
+   "setup": "0",
+   "seconds": 1.059,
+   "rowsPerSecond": 94465.5,
+   "walBytes": 17792864,
+   "walBytesStat": 17475760,
+   "walRecords": 200374,
+   "walFpi": 0,
+   "tableBytes": 8617984,
+   "indexBytes": 2260992,
+   "inside": {
+    "seconds": 0.2,
+    "rowsPerSecond": 500688.9,
+    "walBytes": 17792864,
+    "walRecords": 200374,
+    "walFpi": 0
+   }
+  },
+  {
+   "round": 3,
+   "setup": "3",
+   "seconds": 1.21,
+   "rowsPerSecond": 82626.7,
+   "walBytes": 42958192,
+   "walBytesStat": 42562992,
+   "walRecords": 503647,
+   "walFpi": 0,
+   "tableBytes": 8617984,
+   "indexBytes": 12746752,
+   "inside": {
+    "seconds": 0.52,
+    "rowsPerSecond": 192426.5,
+    "walBytes": 42958184,
+    "walRecords": 503647,
+    "walFpi": 0
+   }
+  },
+  {
+   "round": 3,
+   "setup": "5",
+   "seconds": 1.607,
+   "rowsPerSecond": 62220.4,
+   "walBytes": 58747872,
+   "walBytesStat": 58294280,
+   "walRecords": 709293,
+   "walFpi": 0,
+   "tableBytes": 8617984,
+   "indexBytes": 14647296,
+   "inside": {
+    "seconds": 1.014,
+    "rowsPerSecond": 98631.8,
+    "walBytes": 58747912,
+    "walRecords": 709293,
+    "walFpi": 0
+   }
+  },
+  {
+   "round": 3,
+   "setup": "gin",
+   "seconds": 1.483,
+   "rowsPerSecond": 67414.7,
+   "walBytes": 37816368,
+   "walBytesStat": 37238220,
+   "walRecords": 301379,
+   "walFpi": 69,
+   "tableBytes": 8617984,
+   "indexBytes": 7012352,
+   "inside": {
+    "seconds": 0.604,
+    "rowsPerSecond": 165664.7,
+    "walBytes": 37816368,
+    "walRecords": 301379,
+    "walFpi": 69
+   }
+  },
+  {
+   "round": 3,
+   "setup": "0",
+   "seconds": 1.254,
+   "rowsPerSecond": 79757.6,
+   "walBytes": 17792864,
+   "walBytesStat": 17475760,
+   "walRecords": 200374,
+   "walFpi": 0,
+   "tableBytes": 8617984,
+   "indexBytes": 2260992,
+   "inside": {
+    "seconds": 0.245,
+    "rowsPerSecond": 408054.6,
+    "walBytes": 17792864,
+    "walRecords": 200374,
+    "walFpi": 0
+   }
+  },
+  {
+   "round": 3,
+   "setup": "1",
+   "seconds": 1.635,
+   "rowsPerSecond": 61174.2,
+   "walBytes": 26874664,
+   "walBytesStat": 26530926,
+   "walRecords": 300895,
+   "walFpi": 0,
+   "tableBytes": 8617984,
+   "indexBytes": 6553600,
+   "inside": {
+    "seconds": 0.421,
+    "rowsPerSecond": 237272.5,
+    "walBytes": 26874680,
+    "walRecords": 300895,
+    "walFpi": 0
+   }
+  }
+ ]
+}

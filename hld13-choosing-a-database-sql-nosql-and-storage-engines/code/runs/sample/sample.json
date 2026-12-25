@@ -1,0 +1,100 @@
+{
+ "bookingId": 831972,
+ "userId": 8707,
+ "postgres": {
+  "bookings": {
+   "id": 831972,
+   "room_id": 328,
+   "user_id": 8707,
+   "during": "[\"2026-10-27 13:00:00\",\"2026-10-27 13:30:00\")",
+   "title": "Legal standup"
+  },
+  "rooms": {
+   "id": 328,
+   "name": "Granite 3.08",
+   "floor": 3,
+   "capacity": 12
+  },
+  "users": {
+   "id": 8707,
+   "name": "Tara Walsh",
+   "team": "Legal"
+  }
+ },
+ "mongo": {
+  "bookings": {
+   "_id": 831972,
+   "room_id": 328,
+   "user_id": 8707,
+   "start": "2026-10-27 13:00:00",
+   "end": "2026-10-27 13:30:00",
+   "title": "Legal standup",
+   "room": {
+    "name": "Granite 3.08",
+    "floor": 3
+   }
+  },
+  "rooms": {
+   "_id": 328,
+   "name": "Granite 3.08",
+   "floor": 3,
+   "capacity": 12
+  },
+  "users": {
+   "_id": 8707,
+   "name": "Tara Walsh",
+   "team": "Legal"
+  }
+ },
+ "redis": {
+  "booking:831972": {
+   "type": "hash",
+   "value": {
+    "room_id": "328",
+    "user_id": "8707",
+    "start": "2026-10-27T13:00:00",
+    "end": "2026-10-27T13:30:00",
+    "title": "Legal standup"
+   }
+  },
+  "user:8707:bookings": {
+   "type": "zset",
+   "size": 44,
+   "first3": [
+    [
+     "1017754",
+     1798732800.0
+    ],
+    [
+     "1010528",
+     1798621200.0
+    ],
+    [
+     "977593",
+     1797510600.0
+    ]
+   ]
+  },
+  "room:328": {
+   "type": "hash",
+   "value": {
+    "name": "Granite 3.08",
+    "floor": "3",
+    "capacity": "12"
+   }
+  },
+  "busy:2026-10-27T13:00": {
+   "type": "set",
+   "size": 498,
+   "hasRoom": 1
+  },
+  "room:names": {
+   "type": "hash",
+   "size": 1000
+  },
+  "rooms": {
+   "type": "set",
+   "size": 1000
+  }
+ }
+}

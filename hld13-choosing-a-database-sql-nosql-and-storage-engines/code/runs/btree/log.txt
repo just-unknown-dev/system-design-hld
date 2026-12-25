@@ -1,0 +1,15 @@
+round 1 indexes   0:   94825.5 rows/s from Python,  558877.1 inside,   177.9 /   177.9 WAL bytes a row
+round 1 indexes   1:  110209.4 rows/s from Python,  294960.3 inside,   268.7 /   268.7 WAL bytes a row
+round 1 indexes   3:   85394.1 rows/s from Python,  172057.3 inside,   429.6 /   429.6 WAL bytes a row
+round 1 indexes   5:   70188.9 rows/s from Python,  138316.0 inside,   587.5 /   587.5 WAL bytes a row
+round 1 indexes gin:   78810.8 rows/s from Python,  170759.0 inside,   378.2 /   378.2 WAL bytes a row
+round 2 indexes   1:   94032.5 rows/s from Python,  327944.4 inside,   268.7 /   268.7 WAL bytes a row
+round 2 indexes   3:   91536.3 rows/s from Python,  196953.9 inside,   429.6 /   429.6 WAL bytes a row
+round 2 indexes   5:   66964.2 rows/s from Python,  122352.9 inside,   587.5 /   587.5 WAL bytes a row
+round 2 indexes gin:   76849.6 rows/s from Python,  176679.7 inside,   378.2 /   378.2 WAL bytes a row
+round 2 indexes   0:   94465.5 rows/s from Python,  500688.9 inside,   177.9 /   177.9 WAL bytes a row
+round 3 indexes   3:   82626.7 rows/s from Python,  192426.5 inside,   429.6 /   429.6 WAL bytes a row
+round 3 indexes   5:   62220.4 rows/s from Python,   98631.8 inside,   587.5 /   587.5 WAL bytes a row
+round 3 indexes gin:   67414.7 rows/s from Python,  165664.7 inside,   378.2 /   378.2 WAL bytes a row
+round 3 indexes   0:   79757.6 rows/s from Python,  408054.6 inside,   177.9 /   177.9 WAL bytes a row
+round 3 indexes   1:   61174.2 rows/s from Python,  237272.5 inside,   268.7 /   268.7 WAL bytes a row

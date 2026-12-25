@@ -1,0 +1,45 @@
+{
+ "badAmount": "25.00",
+ "postgres-transaction": {
+  "error": "InvalidTextRepresentation: invalid input syntax for type integer: \"25.00\"",
+  "bookingSaved": false,
+  "paymentSaved": false,
+  "halfDone": false
+ },
+ "postgres-separate": {
+  "error": "InvalidTextRepresentation: invalid input syntax for type integer: \"25.00\"",
+  "bookingSaved": true,
+  "paymentSaved": false,
+  "halfDone": true
+ },
+ "mongo-transaction": {
+  "error": "WriteError: Document failed validation, full error: {'index': 0, 'code': 121, 'errmsg': 'Document failed validation', 'errInfo': {'failingDocumentId': ObjectId('6b2cf9f3082adbb0d6178c1a'), 'details': {'operatorName': '$jsonSchema', 'schemaRulesNotSatisfied': [{'operatorName': 'properties', 'propertiesNotSatisfied': [{'propertyName': 'cents', 'details': [{'operatorName': 'bsonType', 'specifiedAs': {'bsonType': 'int'}, 'reason': 'type did not match', 'consideredValue': '25.00', 'consideredType': 'string'}]}]}]}}}",
+  "bookingSaved": false,
+  "paymentSaved": false,
+  "halfDone": false
+ },
+ "mongo-separate": {
+  "error": "WriteError: Document failed validation, full error: {'index': 0, 'code': 121, 'errmsg': 'Document failed validation', 'errInfo': {'failingDocumentId': ObjectId('6b2cf9f3082adbb0d6178c1b'), 'details': {'operatorName': '$jsonSchema', 'schemaRulesNotSatisfied': [{'operatorName': 'properties', 'propertiesNotSatisfied': [{'propertyName': 'cents', 'details': [{'operatorName': 'bsonType', 'specifiedAs': {'bsonType': 'int'}, 'reason': 'type did not match', 'consideredValue': '25.00', 'consideredType': 'string'}]}]}]}}}",
+  "bookingSaved": true,
+  "paymentSaved": false,
+  "halfDone": true
+ },
+ "mongo-one-document": {
+  "saved": {
+   "title": "ACID test 4",
+   "payment": {
+    "cents": 2500
+   }
+  }
+ },
+ "redis-multi": {
+  "error": "ResponseError: value is not an integer or out of range",
+  "bookingSaved": true,
+  "paymentSaved": false,
+  "halfDone": true,
+  "replies": [
+   "5",
+   "server:ResponseError"
+  ]
+ }
+}
