@@ -1,0 +1,32 @@
+{
+ "log": {
+  "partitions": {
+   "0": {
+    "first": 0,
+    "end": 640
+   },
+   "1": {
+    "first": 0,
+    "end": 520
+   },
+   "2": {
+    "first": 0,
+    "end": 840
+   }
+  },
+  "inTopic": 2000,
+  "readAgain": 2000,
+  "firstOffsetRead": {
+   "0": 0,
+   "1": 0,
+   "2": 0
+  },
+  "seconds": 0.121
+ },
+ "queue": {
+  "pushed": 2000,
+  "workerTook": 2000,
+  "leftAfter": 0,
+  "analyticsGot": 0
+ }
+}

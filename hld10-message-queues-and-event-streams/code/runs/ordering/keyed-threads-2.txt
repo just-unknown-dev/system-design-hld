@@ -1,0 +1,1 @@
+{"keyed": true, "rooms": 50, "events": 10, "total": 500, "handled": 500, "consumers": 3, "threads": 10, "seed": 2, "pairsOutOfOrder": 634, "pairsPossible": 2250, "eventsAfterNewer": 275, "roomsOutOfOrder": 50, "roomsInOnePartition": 50, "sampleRoom": "room-028"}

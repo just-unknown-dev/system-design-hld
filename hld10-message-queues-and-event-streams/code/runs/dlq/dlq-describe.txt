@@ -1,0 +1,5 @@
+
+GROUP             TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+emails-poison-dlq poison-dlq      2          252             252             0               adc7e499ff27-6a19a3c4-9579-4b55-ad46-26f0ea06c63f /172.20.0.8     rdkafka
+emails-poison-dlq poison-dlq      1          156             156             0               87da83fdffe4-0306c537-4847-42ec-b6df-47a45b8660e4 /172.20.0.7     rdkafka
+emails-poison-dlq poison-dlq      0          192             192             0               734b239df08b-6ae3901f-14f8-41d4-a8f0-59705a9fb756 /172.20.0.9     rdkafka

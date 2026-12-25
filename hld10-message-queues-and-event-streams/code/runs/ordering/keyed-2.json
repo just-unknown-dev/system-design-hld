@@ -1,0 +1,140 @@
+{
+ "keyed": true,
+ "rooms": 50,
+ "events": 10,
+ "total": 500,
+ "handled": 500,
+ "consumers": 3,
+ "threads": 1,
+ "seed": 2,
+ "pairsOutOfOrder": 0,
+ "pairsPossible": 2250,
+ "eventsAfterNewer": 0,
+ "roomsOutOfOrder": 0,
+ "roomsInOnePartition": 50,
+ "sampleRoom": "room-004",
+ "sample": [
+  {
+   "seq": 1,
+   "partition": 1,
+   "offset": 0,
+   "consumer": "consumer-1"
+  },
+  {
+   "seq": 2,
+   "partition": 1,
+   "offset": 1,
+   "consumer": "consumer-1"
+  },
+  {
+   "seq": 3,
+   "partition": 1,
+   "offset": 2,
+   "consumer": "consumer-1"
+  },
+  {
+   "seq": 4,
+   "partition": 1,
+   "offset": 3,
+   "consumer": "consumer-1"
+  },
+  {
+   "seq": 5,
+   "partition": 1,
+   "offset": 4,
+   "consumer": "consumer-1"
+  },
+  {
+   "seq": 6,
+   "partition": 1,
+   "offset": 5,
+   "consumer": "consumer-1"
+  },
+  {
+   "seq": 7,
+   "partition": 1,
+   "offset": 6,
+   "consumer": "consumer-1"
+  },
+  {
+   "seq": 8,
+   "partition": 1,
+   "offset": 7,
+   "consumer": "consumer-1"
+  },
+  {
+   "seq": 9,
+   "partition": 1,
+   "offset": 8,
+   "consumer": "consumer-1"
+  },
+  {
+   "seq": 10,
+   "partition": 1,
+   "offset": 9,
+   "consumer": "consumer-1"
+  }
+ ],
+ "firstRoom": [
+  {
+   "seq": 1,
+   "partition": 2,
+   "offset": 0,
+   "consumer": "consumer-2"
+  },
+  {
+   "seq": 2,
+   "partition": 2,
+   "offset": 1,
+   "consumer": "consumer-2"
+  },
+  {
+   "seq": 3,
+   "partition": 2,
+   "offset": 2,
+   "consumer": "consumer-2"
+  },
+  {
+   "seq": 4,
+   "partition": 2,
+   "offset": 3,
+   "consumer": "consumer-2"
+  },
+  {
+   "seq": 5,
+   "partition": 2,
+   "offset": 4,
+   "consumer": "consumer-2"
+  },
+  {
+   "seq": 6,
+   "partition": 2,
+   "offset": 5,
+   "consumer": "consumer-2"
+  },
+  {
+   "seq": 7,
+   "partition": 2,
+   "offset": 6,
+   "consumer": "consumer-2"
+  },
+  {
+   "seq": 8,
+   "partition": 2,
+   "offset": 7,
+   "consumer": "consumer-2"
+  },
+  {
+   "seq": 9,
+   "partition": 2,
+   "offset": 8,
+   "consumer": "consumer-2"
+  },
+  {
+   "seq": 10,
+   "partition": 2,
+   "offset": 9,
+   "consumer": "consumer-2"
+  }
+ ]
+}

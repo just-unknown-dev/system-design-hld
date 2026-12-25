@@ -1,0 +1,9 @@
+group.consumer.session.timeout.ms=45000
+group.initial.rebalance.delay.ms=0
+log.retention.check.interval.ms=1000
+log.retention.hours=168
+log.retention.ms=null
+log.segment.bytes=1073741824
+num.partitions=3
+offsets.retention.minutes=10080
+process.roles=broker,controller

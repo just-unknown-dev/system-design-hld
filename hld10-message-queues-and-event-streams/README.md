@@ -1,0 +1,7 @@
+# HLD10 · Message Queues & Event Streams
+
+Episode 10 of *System Design: High-Level Design*. The change request, "Send a confirmation email for every booking", done two ways, with a stand-in mail service that is slow and sometimes fails on purpose. The naive way sends the email inside the booking request: how much slower each booking gets, and what happens to bookings when the mail service goes down for 20 seconds. The usual way saves the booking, publishes a small "booking created" event to Apache Kafka (one broker in KRaft mode, a topic with three partitions, keyed by room) and answers at once, while email workers in a consumer group send the emails. Then everything a queue or a log brings with it: a morning burst absorbed while the workers catch up (consumer lag sampled every 250 ms), adding workers to the group (and the fourth that gets no partition), ordering with and without a key, workers killed mid-batch (commit before or after sending, and idempotent emails), a poison message and a dead-letter topic, a new consumer group replaying the whole log against a plain queue (a Redis list), and what retention does to a consumer that falls too far behind. Every number in the video comes from `runs/`.
+
+The code, its runs and every saved output are in [`code/`](code/): start with [`code/README.md`](code/README.md).
+
+The series playlist: https://www.youtube.com/playlist?list=PLDSLKgR7MmOE

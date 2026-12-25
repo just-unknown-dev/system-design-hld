@@ -1,0 +1,9 @@
+Docker engine 29.9.3
+Docker VM: 24 CPUs, 16619593728 bytes of memory
+Host CPU: 13th Gen Intel(R) Core(TM) i7-13700HX
+Python 3.14.10
+confluent-kafka 2.16.2 + librdkafka 2.16.0
+Kafka 4.4.0
+postgres (PostgreSQL) 16.8
+k6 v2.3.0 (commit/e088784614, go1.27.1, linux/amd64)
+mail stand-in: {"MEDIAN_MS": "200", "SIGMA": "0.7", "FAIL_EVERY": "50", "SEED": "10"}

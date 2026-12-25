@@ -1,0 +1,181 @@
+# HLD10: message queues and event streams. The booking service saves a booking in Postgres and, for the confirmation
+# email, either calls the mail service itself (EMAIL=sync) or publishes an event to Kafka (EMAIL=kafka) that email
+# workers pick up. The mail service is a stand-in we wrote (mail/mail.py): slow, and sometimes failing, on purpose.
+#   EMAIL=kafka docker compose up -d --wait db kafka mail app        the stack (then make the topic: see README.md)
+#   docker compose up -d --scale worker=3 worker                     three email workers in one consumer group
+#   docker compose run --rm k6 run book.js                           bookings (load/book.js)
+#   docker compose run --rm driver python lag.py ...                 the drivers (load/*.py)
+# Every image is pinned to the exact build used for the video. Keep the episode folders side by side: the schema comes
+# from HLD01's folder, and the app image builds on HLD03's (Python 3.14 + psycopg + redis-py), + confluent-kafka.
+name: hld10
+
+services:
+  base01:
+    # HLD01's booking service image (hld01-app), which HLD03's builds on: docker compose build base01
+    build: ../../hld01-what-is-high-level-design/code/app
+    image: hld01-app
+    profiles: ["build"]
+
+  base03:
+    # HLD03's image (hld03-app = hld01-app + the Redis client), which ours builds on: docker compose build base03
+    build: ../../hld03-scaling-101-vertical-horizontal-and-stateless/code/app
+    image: hld03-app
+    profiles: ["build"]
+
+  kafka:
+    # Apache Kafka 4.4.0: one broker that is also its own controller (KRaft mode: Kafka keeps its own metadata, no
+    # ZooKeeper). One node, so every replication factor is 1. Fine for a laptop; production runs three or more.
+    image: apache/kafka:4.4.0@sha256:833b867a9585a141da455dc2b57431c65cbccb27f11c91f694444cca9f777e0f
+    hostname: kafka
+    cpus: 2
+    mem_limit: 1g
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller                # one process does both jobs
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092    # clients in this network reach it as kafka:9092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093          # the controller quorum: just this node
+      CLUSTER_ID: 2Mvx5eVBUUWeao7VefS-rg                    # a base64 UUID (kafka-storage.sh random-uuid makes one)
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1             # where consumer groups save their offsets
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_SHARE_COORDINATOR_STATE_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_SHARE_COORDINATOR_STATE_TOPIC_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0             # a new group starts at once (the default waits 3 s)
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"              # topics are made on purpose, with their partitions
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_LOG_RETENTION_CHECK_INTERVAL_MS: 1000           # check retention every second (default 5 min): only so the
+                                                            # retention run is quick; retention itself stays 7 days
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_HEAP_OPTS: -Xmx512m -Xms512m                    # a capped heap: this laptop is shared
+    tmpfs:
+      - /var/lib/kafka/data:mode=1777                       # a fresh, empty log every time it starts (Kafka runs as appuser)
+    healthcheck:
+      # is it listening? (cheap: a JVM tool every few seconds would add noise to the measurements)
+      test: ["CMD", "bash", "-c", "echo > /dev/tcp/localhost/9092"]
+      interval: 1s
+      retries: 60
+
+  db:
+    # PostgreSQL 16.8: HLD01's schema (rooms + bookings; overlapping bookings refused) and 100 more rooms
+    image: postgres:16.8-alpine@sha256:3b057e1c2c6dfee60a30950096f3fab33be141dbb0fdd7af3d477083de94166c
+    cpus: 1
+    mem_limit: 512m
+    environment:
+      POSTGRES_PASSWORD: hld10-local-only
+      POSTGRES_DB: booking
+    volumes:
+      - ../../hld01-what-is-high-level-design/code/db/schema.sql:/docker-entrypoint-initdb.d/1-schema.sql:ro
+      - ./db/rooms.sql:/docker-entrypoint-initdb.d/2-rooms.sql:ro
+    tmpfs:
+      - /var/lib/postgresql/data   # a fresh, empty database every time it starts
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "booking"]
+      interval: 1s
+      retries: 30
+
+  redis:
+    # Redis 8.12.2, only for the "a plain queue" comparison (a Redis list: what's taken is gone)
+    image: redis:alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    cpus: 0.5
+    mem_limit: 128m
+    profiles: ["queue"]
+
+  mail:
+    # The stand-in mail service (mail/mail.py): each send takes a random time (median MEDIAN_MS, spread SIGMA),
+    # 1 in FAIL_EVERY fails with 503. Its log of what it delivered lives on a volume: it survives a stop and start.
+    image: hld10-app
+    hostname: mail
+    cpus: 1
+    mem_limit: 256m
+    volumes:
+      - ./mail:/app/mail:ro
+      - mailbox:/data
+    working_dir: /app/mail
+    command: ["python", "mail.py"]
+    environment:
+      MEDIAN_MS: ${MEDIAN_MS:-200}
+      SIGMA: ${SIGMA:-0.7}
+      FAIL_EVERY: ${FAIL_EVERY:-50}
+      SEED: ${SEED:-10}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8025/health')"]
+      interval: 1s
+      retries: 30
+
+  app:
+    # Our booking service (app/service.py), one copy. EMAIL=none | sync | kafka
+    image: hld10-app
+    build: ./app
+    hostname: app
+    cpus: 2
+    mem_limit: 512m
+    volumes:
+      - ./app:/app/hld10:ro
+    command: ["python", "service.py"]
+    environment:
+      DATABASE_URL: postgresql://postgres:hld10-local-only@db/booking
+      EMAIL: ${EMAIL:-kafka}
+      TOPIC: ${TOPIC:-bookings}
+      DB_POOL: ${DB_POOL:-10}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 1s
+      retries: 30
+    depends_on:
+      db:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+      mail:
+        condition: service_healthy
+
+  worker:
+    # An email worker (app/worker.py): one consumer in the group GROUP. Scale it: --scale worker=3
+    image: hld10-app
+    cpus: 0.5
+    mem_limit: 256m
+    volumes:
+      - ./app:/app/hld10:ro
+      - ./runs/.workers:/logs
+    command: ["python", "worker.py"]
+    environment:
+      TOPIC: ${TOPIC:-bookings}
+      GROUP: ${GROUP:-emails}
+      COMMIT: ${COMMIT:-after}
+      KEYS: ${KEYS:-0}
+      DLQ: ${DLQ:-0}
+      BATCH: ${BATCH:-50}
+      SENDERS: ${SENDERS:-10}
+      LOG_DIR: ${LOG_DIR:-}
+    profiles: ["workers"]
+
+  driver:
+    # Python 3.14 + the Kafka client, for the drivers (load/*.py: lag sampler, producer, ordering, replay, retention)
+    image: hld10-app
+    profiles: ["load"]
+    cpus: 2
+    mem_limit: 512m
+    volumes:
+      - ./load:/load:ro
+      - ./runs:/runs
+    working_dir: /load
+    environment:
+      PYTHONPATH: /load
+
+  k6:
+    # k6 2.3.0, the load generator (only runs when asked: docker compose run --rm k6 ...)
+    image: grafana/k6@sha256:3e4186aea62e11a45560bfc51e19eeafe82fc07ce069c78aff44b7ff893d9a5e
+    profiles: ["load"]
+    mem_limit: 1g
+    volumes:
+      - ./load:/load:ro
+      - ./runs:/runs
+    working_dir: /load
+
+volumes:
+  mailbox:

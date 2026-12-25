@@ -1,0 +1,1 @@
+{"topic": "poison-no-dlq", "produced": 600, "notDelivered": 0, "seconds": 0.528}

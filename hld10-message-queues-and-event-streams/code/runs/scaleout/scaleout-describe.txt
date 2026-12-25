@@ -1,0 +1,5 @@
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+emails-scaleout scaleout        0          640             640             0               092b60f1a937-c6f8f621-2d21-4add-94e1-b0566c122f05 /172.20.0.8     rdkafka
+emails-scaleout scaleout        2          841             841             0               b912f3e8512d-0102a13e-7989-4ec3-a2c6-ef710f1b066a /172.20.0.10    rdkafka
+emails-scaleout scaleout        1          520             520             0               a8fa1a3954e0-cfb9b8a1-342c-44fd-a61e-03fb10bf24f8 /172.20.0.9     rdkafka

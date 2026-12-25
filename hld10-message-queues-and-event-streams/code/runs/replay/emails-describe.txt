@@ -1,0 +1,5 @@
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+emails-replay   replay          0          640             640             0               0de585d84817-4acadba9-d781-4a55-9c73-c9e6950db724 /172.20.0.8     rdkafka
+emails-replay   replay          2          840             840             0               e2488d2c6fc6-5823d6fb-bb74-4a83-a685-d02c2a87a996 /172.20.0.10    rdkafka
+emails-replay   replay          1          520             520             0               49bafa8c558b-dbb81a73-7f73-4105-a5c7-6eb1d5a80075 /172.20.0.9     rdkafka

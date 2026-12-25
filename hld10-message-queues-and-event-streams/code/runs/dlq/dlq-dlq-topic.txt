@@ -1,0 +1,1 @@
+error:HTTP 400: {"error": "invalid address: 'no-at-sign.example.com'"},tries:3,from:poison-dlq/0/11	room-041	{"booking_id": 41, "room": "room-041", "start": "2027-01-04T00:00", "email": "no-at-sign.example.com", "created": 1798092999.4717665}

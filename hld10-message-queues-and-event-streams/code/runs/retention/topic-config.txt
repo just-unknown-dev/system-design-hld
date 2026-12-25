@@ -1,0 +1,3 @@
+Dynamic configs for topic slow are:
+  retention.ms=20000 sensitive=false synonyms={DYNAMIC_TOPIC_CONFIG:retention.ms=20000}
+  segment.ms=2000 sensitive=false synonyms={DYNAMIC_TOPIC_CONFIG:segment.ms=2000}

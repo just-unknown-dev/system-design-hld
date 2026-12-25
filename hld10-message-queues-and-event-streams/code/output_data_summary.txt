@@ -1,0 +1,51 @@
+HLD10 numbers (from runs/):
+
+mail stand-in, settings {'medianMs': 200.0, 'sigma': 0.7, 'failEvery': 50, 'seed': 10}: 4550 sends, med 197.9 p90 470.3 p99 1005.3 max 3819.4 ms, over 1 s 46 (1.01 %), failed 88 (1.93 %)
+latency none (25/s, 30 s, round 2, the fastest by p99): 750 requests, med 1.39 p95 1.84 p99 3.52 p99.9 6.93 max 14.97 ms, failed 0 (all rounds 0 of 2252); emails {'delivered': 0, 'uniqueBookings': 0, 'lost': 750, 'duplicates': 0, 'bookingsTwice': 0, 'replayed': 0, 'failed503': 0, 'down503': 0, 'rejected400': 0}
+    round 1: med 1.37 p99 3.99 max 18.3 ms, failed 0
+    round 2: med 1.39 p99 3.52 max 14.97 ms, failed 0
+    round 3: med 1.38 p99 3.52 max 27.3 ms, failed 0
+latency sync (25/s, 30 s, round 3, the fastest by p99): 751 requests, med 201.66 p95 550.57 p99 908.88 p99.9 1438.78 max 2031.88 ms, failed 15 (all rounds 43 of 2253); emails {'delivered': 736, 'uniqueBookings': 736, 'lost': 0, 'duplicates': 0, 'bookingsTwice': 0, 'replayed': 0, 'failed503': 15, 'down503': 0, 'rejected400': 0}
+    round 1: med 204.78 p99 963.08 max 1484.17 ms, failed 17
+    round 2: med 215.59 p99 1008.57 max 2045.07 ms, failed 11
+    round 3: med 201.66 p99 908.88 max 2031.88 ms, failed 15
+latency kafka (25/s, 30 s, round 3, the fastest by p99): 751 requests, med 3.42 p95 4.14 p99 5.44 p99.9 6.76 max 7.13 ms, failed 0 (all rounds 0 of 2252); emails {'delivered': 751, 'uniqueBookings': 751, 'lost': 0, 'duplicates': 0, 'bookingsTwice': 0, 'replayed': 0, 'failed503': 17, 'down503': 0, 'rejected400': 0}; email after booking {'medMs': 980.0, 'p99Ms': 3201.2, 'maxMs': 3733.6}
+    round 1: med 3.81 p99 6.78 max 23.55 ms, failed 0
+    round 2: med 3.47 p99 5.57 max 37.5 ms, failed 0
+    round 3: med 3.42 p99 5.44 max 7.13 ms, failed 0
+computed: {'syncMedTimes': 145.1, 'kafkaAddedMedMs': 2.03, 'syncFailedPct': 1.91, 'syncOverKafkaMed': 59.0}
+
+outage sync: down 22.78 → 42.78 s; 1501 requests, failed 520 (while down 498 of 498), booked 981 (db 981), med 130.78 p99 884.77 ms; emails {'delivered': 981, 'uniqueBookings': 981, 'lost': 0, 'duplicates': 0, 'bookingsTwice': 0, 'replayed': 0, 'failed503': 22, 'down503': 498, 'rejected400': 0}
+outage kafka: down 22.76 → 42.76 s; 1501 requests, failed 0 (while down 0 of 499), booked 1501 (db 1501), med 3.68 p99 5.58 ms; emails {'delivered': 1501, 'uniqueBookings': 1501, 'lost': 0, 'duplicates': 0, 'bookingsTwice': 0, 'replayed': 0, 'failed503': 23, 'down503': 380, 'rejected400': 0}; max lag 572, caught up at 54.8 s (12.04 s after), longest email wait 23.21 s
+
+burst, 1 worker(s) (round 1, the fastest drain): 2000 bookings in 5.0 s, med 3.04 p99 25.89 ms; peak lag 1850, drained in 69.06 s (29.0 emails/s); partitions [640, 520, 840] ([32.0, 26.0, 42.0] %), per worker {'w1': 2000}; every [(1, 69.06, 1850), (2, 74.59, 1901), (3, 70.53, 1894)]
+    busiest worker per round (batch s = send s + wait s): r1 68.75 = 51.31 + 17.43 (1 sending); r2 73.85 = 52.89 + 20.96 (1 sending); r3 69.74 = 51.88 + 17.86 (1 sending)
+burst, 2 worker(s) (round 3, the fastest drain): 2001 bookings in 5.0 s, med 3.06 p99 54.41 ms; peak lag 1766, drained in 41.1 s (48.7 emails/s); partitions [640, 520, 841] ([32.0, 26.0, 42.0] %), per worker {'w1': 1160, 'w2': 841}; every [(1, 44.83, 1813), (2, 43.06, 1825), (3, 41.1, 1766)]
+    busiest worker per round (batch s = send s + wait s): r1 43.92 = 30.61 + 13.31 (2 sending); r2 42.29 = 29.92 + 12.36 (2 sending); r3 40.25 = 29.69 + 10.56 (2 sending)
+burst, 3 worker(s) (round 1, the fastest drain): 2000 bookings in 5.0 s, med 2.94 p99 30.52 ms; peak lag 1689, drained in 33.03 s (60.6 emails/s); partitions [640, 520, 840] ([32.0, 26.0, 42.0] %), per worker {'w1': 640, 'w2': 520, 'w3': 840}; every [(1, 33.03, 1689), (2, 34.05, 1696), (3, 33.17, 1656)]
+    busiest worker per round (batch s = send s + wait s): r1 32.14 = 22.19 + 9.95 (3 sending); r2 33.23 = 23.65 + 9.58 (3 sending); r3 32.44 = 22.2 + 10.24 (3 sending)
+burst, 4 worker(s) (round 2, the fastest drain): 2001 bookings in 5.0 s, med 2.91 p99 35.08 ms; peak lag 1666, drained in 30.48 s (65.6 emails/s); partitions [640, 520, 841] ([32.0, 26.0, 42.0] %), per worker {'w1': 640, 'w2': 520, 'w3': 841}; every [(1, 31.07, 1675), (2, 30.48, 1666), (3, 31.71, 1679)]
+    busiest worker per round (batch s = send s + wait s): r1 30.15 = 22.4 + 7.74 (3 sending); r2 29.93 = 22.32 + 7.61 (3 sending); r3 30.97 = 22.36 + 8.61 (3 sending)
+computed: {'speedup1': 1.0, 'speedup2': 1.68, 'speedup3': 2.09, 'speedup4': 2.27, 'perWorkerEmailsPerSecond': 29.0}
+scaleout rebalances: -0.77 s {'w4': [0, 1, 2]} paused 0.0 s; 22.27 s {'w1': [0, 1], 'w4': [2]} paused 0.0 s; 35.51 s {'w1': [0], 'w2': [1], 'w4': [2]} paused 2.26 s; 46.52 s {'w1': [0], 'w2': [1], 'w3': [2], 'w4': []} paused 2.01 s
+scaleout: joined at [17.95, 30.67, 43.37] s (every 12.71 s), drained in 48.64 s, peak 1901, members 4, idle 1
+    GROUP           CONSUMER-ID                                       GROUP-INSTANCE-ID HOST            CLIENT-ID       #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT   TARGET-EPOCH    TARGET-ASSIGNMENT
+    emails-scaleout c8812f038822-b846941f-0a77-4012-aab2-bba3f5c26e62 c8812f038822      /172.20.0.6     rdkafka         0               -               -                    -               -
+    emails-scaleout 092b60f1a937-c6f8f621-2d21-4add-94e1-b0566c122f05 092b60f1a937      /172.20.0.8     rdkafka         1               -               scaleout:0           -               -
+    emails-scaleout b912f3e8512d-0102a13e-7989-4ec3-a2c6-ef710f1b066a b912f3e8512d      /172.20.0.10    rdkafka         1               -               scaleout:2           -               -
+    emails-scaleout a8fa1a3954e0-cfb9b8a1-342c-44fd-a61e-03fb10bf24f8 a8fa1a3954e0      /172.20.0.9     rdkafka         1               -               scaleout:1           -               -
+
+ordering keyed: pairs out of order [0, 0, 0] (of 2250 possible), rooms [0, 0, 0], events after a newer one [0, 0, 0], rooms in one partition [50, 50, 50]
+ordering unkeyed: pairs out of order [711, 706, 711] (of 2250 possible), rooms [50, 50, 50], events after a newer one [257, 250, 246], rooms in one partition [0, 0, 0]
+ordering keyed-threads: pairs out of order [639, 634, 656] (of 2250 possible), rooms [50, 50, 50], events after a newer one [267, 275, 275], rooms in one partition [50, 50, 50]
+
+delivery before: lost [130, 151, 85] (total 366), sent twice [0, 0, 0] (total 0), repeats ignored [0, 0, 0] (total 0), kills [8, 8, 8], restart med [0.28, 0.29, 0.28] s
+delivery after: lost [0, 0, 0] (total 0), sent twice [293, 313, 335] (total 941), repeats ignored [0, 0, 0] (total 0), kills [8, 8, 8], restart med [0.29, 0.28, 0.28] s
+delivery keys: lost [0, 0, 0] (total 0), sent twice [0, 0, 0] (total 0), repeats ignored [291, 309, 335] (total 935), kills [8, 8, 8], restart med [0.28, 0.26, 0.29] s
+
+dlq no-dlq: delivered 457 of 600 (not sent 142), poison tries 17, final lag 192 [192, 0, 0], stuck [0], after 30.02 s; batch med 1523.2 ms, parked batch None ms
+dlq dlq: delivered 599 of 600 (not sent 0), poison tries 3, final lag 0 [0, 0, 0], stuck [], after 15.76 s; batch med 1597.9 ms, parked batch 2517.2 ms, waited 919.3 ms; drained in 13.76 s
+
+replay: log 2000 in the topic, read again 2000 from {'0': 0, '1': 0, '2': 0}; queue {'pushed': 2000, 'workerTook': 2000, 'leftAfter': 0, 'analyticsGot': 0}
+retention (20.0 s, 40.0/s for 60.0 s, consumer 20.0/s): produced 2400, read 1528, deleted unread 872 (36.3 %), first passed at 39.16 s, max lag 873
+broker: {'group.consumer.session.timeout.ms': '45000', 'group.initial.rebalance.delay.ms': '0', 'log.retention.check.interval.ms': '1000', 'log.retention.hours': '168', 'log.retention.ms': 'null', 'log.segment.bytes': '1073741824', 'num.partitions': '3', 'offsets.retention.minutes': '10080', 'process.roles': 'broker,controller'}

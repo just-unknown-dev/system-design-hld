@@ -1,0 +1,1 @@
+{"topic": "delivery-1-before", "produced": 600, "notDelivered": 0, "seconds": 0.525}

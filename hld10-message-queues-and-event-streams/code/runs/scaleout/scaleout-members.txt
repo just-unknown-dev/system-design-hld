@@ -1,0 +1,6 @@
+
+GROUP           CONSUMER-ID                                       GROUP-INSTANCE-ID HOST            CLIENT-ID       #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT   TARGET-EPOCH    TARGET-ASSIGNMENT   
+emails-scaleout c8812f038822-b846941f-0a77-4012-aab2-bba3f5c26e62 c8812f038822      /172.20.0.6     rdkafka         0               -               -                    -               -                   
+emails-scaleout 092b60f1a937-c6f8f621-2d21-4add-94e1-b0566c122f05 092b60f1a937      /172.20.0.8     rdkafka         1               -               scaleout:0           -               -                   
+emails-scaleout b912f3e8512d-0102a13e-7989-4ec3-a2c6-ef710f1b066a b912f3e8512d      /172.20.0.10    rdkafka         1               -               scaleout:2           -               -                   
+emails-scaleout a8fa1a3954e0-cfb9b8a1-342c-44fd-a61e-03fb10bf24f8 a8fa1a3954e0      /172.20.0.9     rdkafka         1               -               scaleout:1           -               -                   
